@@ -59,9 +59,13 @@ Die Wissensbasis folgt der [Konvention für Promptotyping Documents](https://dhc
 
 ## Begriffe
 
-### Buchpfad und Buchfassung
+### Kernhandlung und Buchfassung
 
-Ein Buchpfad verbindet eine Erzählwelt, eine Erzählstimme, einen Altersfokus und konkrete Ausführungen der sieben Ritualstationen. Eine Buchfassung verbindet einen der drei Buchpfade mit einer der zwei Covermotivfamilien. Dadurch zeigt das Regal sechs Fassungen bei drei kanonischen Geschichten.
+Die Kernhandlung ist die verbindliche Folge von Floras Beobachtungen, Fragen und eigener Übergangserfahrung. Sie verbindet Alltagsrituale, Jahresrituale und Übergangsrituale in einer Geschichte. Eine Buchfassung übersetzt diese gemeinsame Handlung in eine festgelegte Bildsprache, Erzählstimme und sprachliche Komplexität. Zwei Covermotivfamilien und drei Stilrichtungen ergeben sechs Fassungen desselben Buchkonzepts.
+
+### Erprobungsentwurf
+
+Ein Erprobungsentwurf prüft eine mögliche Erzähl- oder Bildlösung, besitzt jedoch keinen kanonischen Status. Die früheren Handlungen zum Bibliotheksumzug und zur Schließung einer Waschküche bleiben als dokumentierte Versuche erhalten. Sie dürfen nicht als Zielinhalt in neue Buchdaten oder Bilder übernommen werden.
 
 ### Critical Expert
 
@@ -69,7 +73,7 @@ Der Critical Expert ist die menschliche Instanz, die fachliche Angemessenheit, k
 
 ### Ritualstation
 
-Eine Ritualstation ist eine stabile inhaltliche Funktion, die in mehreren Buchvarianten unterschiedlich erzählt und illustriert werden kann.
+Eine Ritualstation ist eine stabile inhaltliche Funktion der gemeinsamen Kernhandlung. Sie bleibt in allen sechs Fassungen in Bedeutung und Handlungsfolge erhalten und wird stilistisch unterschiedlich erzählt und illustriert.
 
 ### Promptotype
 

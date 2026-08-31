@@ -19,15 +19,60 @@ query-topics: [floras-rituale-story, kinderbuch, alltagsrituale, jahreskreis, ue
 
 ## Summary
 
-*Floras Rituale* untersucht, wie Kinder, Familien und Gemeinschaften wiederkehrenden Handlungen Bedeutung geben. Alltagsrituale schaffen Orientierung; der Jahreslauf verbindet persönliche Erfahrung mit der Umwelt; Übergangsrituale machen eine Entwicklung durch konkrete Anerkennung sozial sichtbar. Flora sammelt vorhandene Formen und entwickelt mit anderen neue Rituale.
+*Floras Rituale* untersucht, wie Kinder, Familien und Gemeinschaften wiederkehrenden Handlungen Bedeutung geben. Alltagsrituale schaffen Orientierung; der Jahreslauf verbindet persönliche Erfahrung mit der Umwelt; Übergangsrituale machen eine Entwicklung durch konkrete Anerkennung sozial sichtbar. Flora sammelt vorhandene Formen und entwickelt mit anderen ein Ritual für eine neue Verantwortung.
 
-Die drei Buchpfade verwenden dieselben sieben Ritualstationen und erzählen eigenständige Geschichten. *Flora und der Faden nach draußen* folgt einem ersten selbstständigen Weg an einem Tag. *Floras Ritualwerkstatt* untersucht über mehrere Wochen, wie ein gemeinsam entwickeltes Ritual entsteht. *Sieben Türen für Flora* handelt vom Verlust eines gemeinschaftlich genutzten Raums und der Verlagerung seiner Funktionen. Die Website zeigt jeden Pfad in zwei Covermotiven; daraus entstehen sechs Buchfassungen bei weiterhin drei kanonischen Geschichten.
+Das Projekt besitzt eine kanonische Kernhandlung. Sechs Buchfassungen erproben zwei Covermotive und drei Bild- und Schreibstile. Die Ereignisfolge, Floras zentrale Frage und die Bedeutung der sieben Ritualstationen bleiben in allen Fassungen gleich. Die früheren Handlungen zum Bibliotheksumzug und zur Schließung einer Waschküche sind verworfene Erprobungsentwürfe.
 
 ## Einbindung in die Buchfassungen
 
-Jede der sechs Fassungen enthält innerhalb des Readers dieselben vollständigen Storydaten ihres Buchpfads. Vor den Bildproben erklärt eine Buchseite alle sieben Ritualstationen in kindgerechter Sprache. Auf die beiden bebilderten Doppelseiten folgen die vollständige Leseprobe und die vollständige Doppelseitenfolge. Geschichten und Bilder besitzen keine getrennte Galerie mehr.
+Jede der sechs Fassungen enthält innerhalb des Readers dieselbe Handlungsarchitektur. Drei literarische Register verändern Satzbau, Perspektive und Verdichtung. Die zugehörigen Cover erscheinen jeweils als `Innenwelt` und `Ritualweg`. Vor den Bildproben erklärt eine Buchseite alle sieben Ritualstationen in kindgerechter Sprache. Auf die beiden bebilderten Doppelseiten folgen die vollständige Leseprobe und die vollständige Doppelseitenfolge. Geschichten und Bilder besitzen keine getrennte Galerie mehr.
 
 Die Ritualerklärung darf die Handlung nicht durch eine allgemeine Lehrbuchdefinition ersetzen. Sie benennt zuerst Floras konkrete Handlung, danach ihre wiedererkennbare Form und ihre Bedeutung. Vertraute Beispiele wie Geburtstagslied, erster Schultag oder Abendgeschichte dienen als Verständnishilfe. Religiöse und gemeinschaftlich gebundene Rituale werden auf der belegten Ritualseite kontextualisiert.
+
+## Kanonische Kernhandlung
+
+### Zentrale Frage
+
+Nach dem Geburtstagslied für ein befreundetes Kind fragt Flora, weshalb genau diese Folge aus Lied, Kerzen und guten Wünschen als Ritual erlebt wird. Sie vergleicht das Geburtstagslied mit dem täglichen Zähneputzen. Beide Handlungen wiederholen sich. Das Lied markiert zusätzlich einen besonderen Zeitpunkt, wird gemeinsam erwartet und drückt Zugehörigkeit aus. Zähneputzen bleibt meist eine Routine. Es kann Teil eines Abendrituals werden, wenn eine Familie ihm eine verlässliche Form und eine gemeinsam verstandene Bedeutung gibt.
+
+### Floras Vorhaben
+
+Flora beginnt ein Ritualheft. Über ein Jahr sammelt sie eigene Beobachtungen zu Morgen und Abend, Geburtstagen, Jahreszeiten und Übergängen. Familienmitglieder und vertraute Menschen zeigen ihr Beispiele aus ihren tatsächlichen Lebenszusammenhängen. Die Geschichte benennt Einschulung und Taufe als mögliche Übergänge. Weitere religiöse oder kulturell gebundene Beispiele erscheinen nur mit konkret benannter Tradition, Quelle und gegenwärtigem Kontext. Flora betrachtet diese Beispiele als Wissen über andere Lebensformen. Sie führt sie nicht nach und verwendet ihre Symbole nicht für das eigene Ritual.
+
+Während des Sammelns bereitet Flora einen eigenen Entwicklungsschritt vor. Sie möchte am Tag der Garteneröffnung erstmals den bekannten Weg zum Gemeinschaftsgarten selbstständig zurücklegen und Saatgut mitbringen. Die beteiligten Erwachsenen vereinbaren mit ihr Strecke, Hilfepunkte, Umkehrmöglichkeiten und die Art der Begleitung. Eine Baustelle unterbricht den geplanten Weg. Flora wartet, prüft ihre Karte und nutzt den vereinbarten Hilfepunkt. Ihre Entscheidung für Unterstützung gehört zur gezeigten Selbstständigkeit.
+
+Im Garten teilt die Gemeinschaft eine Mahlzeit. Vertraute Menschen benennen konkret, wie Flora vorbereitet, gewartet, entschieden und Hilfe geholt hat. Flora sagt selbst, was sie nun kann und wobei sie Begleitung behalten möchte. Sie wählt ein schlichtes Zeichen für die Erinnerung. Danach entwickelt die Gruppe in der Ritualwerkstatt eine veränderbare Form für künftige neue Verantwortungen. Teilnahme, Worte, Zeichen und Anwesenheit bleiben freiwillig.
+
+### Dramatische Funktion
+
+Flora beginnt mit der Annahme, dass Wiederholung allein ein Ritual erzeugt und Selbstständigkeit ohne Hilfe auskommen müsse. Ihre Sammlung widerlegt beide Annahmen. Bedeutung, gemeinsames Verständnis und ein erkennbarer Anlass unterscheiden das Ritual von der bloßen Wiederholung. Gute Vorbereitung, begründete Entscheidungen und Hilfeholen gehören zu verantwortlicher Selbstständigkeit. Die Anerkennung am Ende gilt diesen beobachteten Handlungen.
+
+### Doppelseitenfolge
+
+| Doppelseite | Szene | Ritualwissen und Handlung |
+|---|---|---|
+| 1 | Das Geburtstagslied | Lied, Kerzen und gute Wünsche führen zu Floras Frage nach Wiederholung und Bedeutung. |
+| 2 | Das Ritualheft | Flora vergleicht Geburtstagslied, Zähneputzen und einen wiederkehrenden Morgengruß. |
+| 3 | Morgen und Abend | Morgenfenster und gemeinsame Abendgeschichte zeigen Anfang, Abschluss und Wahlmöglichkeiten. |
+| 4 | Ein Jahr sammeln | Naturzeichen, ein jährliches Fest und ein freiwilliger Laternenweg machen Wiederkehr sichtbar. |
+| 5 | Übergänge im Leben | Einschulung, Taufe und weitere belegte Beispiele werden mit Anlass, Gemeinschaft und Kontext erklärt. |
+| 6 | Floras nächster Schritt | Flora benennt den eigenen Wunsch nach einem selbstständig vorbereiteten Weg zum Garten. |
+| 7 | Gemeinsam vorbereiten | Flora und ihre Bezugspersonen vereinbaren Route, Hilfepunkte, Umkehr und erreichbare Begleitung. |
+| 8 | Die Baustelle | Flora unterbricht den Weg, prüft den Plan und fordert die vorbereitete Unterstützung an. |
+| 9 | Der Gemeinschaftstisch | Flora kommt mit dem Saatgut an. Die Gruppe isst gemeinsam und hört ihre Erfahrung. |
+| 10 | Anerkennung | Flora und vertraute Menschen benennen Können, Grenzen und weiteren Unterstützungsbedarf. |
+| 11 | Die Ritualwerkstatt | Kinder und Erwachsene entwickeln aus Anlass, Handlung, Bedeutung, Wahl und Abschluss eine veränderbare Form. |
+| 12 | Der nächste Eintrag | Flora dokumentiert die Wirkung und lässt Platz für Änderung und weitere Rituale. |
+
+### Drei Stilrichtungen und zwei Covermotive
+
+| Stilrichtung | Literarische Form | Bildsprache | Geltungsbereich |
+|---|---|---|---|
+| Nähe | warme personale Erzählung mit kurzen sinnlichen Beobachtungen | Graphit, Farbstift und transparente Gouache | Innenwelt und Ritualweg |
+| Werkstatt | Ich-Erzählung aus Floras Heft mit Fragen, Skizzen und überprüften Vermutungen | Papiercollage, sichtbare Kanten und deckende Gouache | Innenwelt und Ritualweg |
+| Verdichtung | reduzierte personale Erzählung mit einzelnen freigegebenen Stimmen | Linolschnitt, Risograph und große Papierflächen | Innenwelt und Ritualweg |
+
+Die drei Stilrichtungen dürfen Wortschatz, Satzlänge und erzählerische Distanz verändern. Floras Motivation, die Baustellenentscheidung, die Anerkennung und die Ritualwerkstatt bleiben unverändert. Die beiden Covermotive verändern ausschließlich die visuelle Metapher des Einstiegs.
 
 ## Kanonische Ritualstationen
 
@@ -52,7 +97,9 @@ Die Ritualerklärung darf die Handlung nicht durch eine allgemeine Lehrbuchdefin
 - Wiederkehrende Figuren bilden vertraute Netze über Haushalts- und Verwandtschaftsgrenzen hinweg.
 - Konflikte, Auslassen und zurückgezogene Einwilligungen gehören zur sozialen Wirklichkeit der Rituale.
 
-## Buchpfad A. Flora und der Faden nach draußen
+## Ausgangsmaterial. Flora und der Faden nach draußen
+
+Dieser Entwurf liefert den konkreten Übergang, den Konflikt und die Anerkennung für die kanonische Kernhandlung. Abweichende Details werden bei der nächsten Datenrevision an die zwölf verbindlichen Doppelseiten angepasst.
 
 ### Profil
 
@@ -187,7 +234,9 @@ Flora strich über die Holzperlen in der Schale. Sie nahm die kleine, auf der ei
 - Die Holzperle bleibt ein schlichtes, von Flora gewähltes Erinnerungszeichen. Sie imitiert keine kulturell gebundene Insignie.
 - Sichtbare Vielfalt entsteht über mehrere wiederkehrende Figuren und ihre alltäglichen Rollen.
 
-## Buchpfad B. Floras Ritualwerkstatt
+## Verworfener Erprobungsentwurf. Floras Ritualwerkstatt
+
+Der folgende Bibliotheksentwurf bleibt als Provenienz für Werkstattfragen, Einwilligung und barrierearme Beteiligung erhalten. Der Umzug von einer alten in eine neue Bibliothek bildet keinen verständlichen Kern des beauftragten Ritualbuchs und darf nicht in neue Buchfassungen übernommen werden.
 
 ### Profil
 
@@ -318,7 +367,9 @@ Das Kind ohne Schuh nahm Tragen. Die eilige Person nahm Auslassen. Ich nahm Zuh�
 - Ausdrucksformen werden keiner Herkunftsgruppe zugeordnet.
 - Die Werkstatt beschreibt kulturell spezifische Rituale nur nach dokumentierter Recherche und Prüfung. Sie lädt nicht zu deren Aufführung ein.
 
-## Buchpfad C. Sieben Türen für Flora
+## Verworfener Erprobungsentwurf. Sieben Türen für Flora
+
+Der folgende Waschküchenentwurf bleibt als Provenienz für Erinnerung, Widerruf und verteilte Verantwortung erhalten. Die Schließung des Raums bildet keinen verständlichen Kern des beauftragten Ritualbuchs und darf nicht in neue Buchfassungen übernommen werden.
 
 ### Profil
 
@@ -460,7 +511,7 @@ Am Abend trug die Nachbarin ein Licht bis zur Bibliothek. Sie sagte unterwegs ni
 
 ## Source of Truth
 
-Dieses Dokument führt Ritualstationen, Erzählarchitektur, Figurenlogik und kanonische Leseproben. `docs/data/stories.json` bildet die vollständigen Buchpfade für die integrierten Readerseiten strukturiert ab. `docs/data/books.json` enthält den publizierten Buch-, Motiv- und Bildbestand. Gestaltungsentscheidungen stehen in [[design]], kulturelle und rechtliche Grenzen in [[governance]].
+Dieses Dokument führt Ritualstationen, kanonische Kernhandlung, Figurenlogik und stilistische Fassungen. Die aktuelle Datei `docs/data/stories.json` bildet noch den verworfenen Stand mit drei Erzählwelten ab. `docs/data/books.json` enthält den dazugehörigen publizierten Buch-, Motiv- und Bildbestand. Beide Dateien werden gemäß `plan.md` auf eine Kernhandlung und sechs Stilfassungen umgestellt. Gestaltungsentscheidungen stehen in [[design]], kulturelle und rechtliche Grenzen in [[governance]].
 
 ## Related
 

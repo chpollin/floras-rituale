@@ -21,15 +21,15 @@ query-topics: [floras-rituale-specification, digitales-kinderbuch, bildergalerie
 
 # specification
 
-Diese Spezifikation beschreibt die bewusst reduzierte öffentliche Website. Das Frontend zeigt sechs Buchfassungen in zwei Motivfamilien sowie einen zusammenhängenden Ritualtext. Geschichten, Handlungsarchitekturen und Illustrationen erscheinen innerhalb der Bücher. Die Promptotyping-Wissensbasis führt Quellen, Entscheidungen, Bildprompts und vertiefte Redaktionsregeln.
+Diese Spezifikation beschreibt die bewusst reduzierte öffentliche Website. Das Frontend zeigt sechs stilistische Fassungen einer gemeinsamen Kernhandlung in zwei Motivfamilien sowie einen zusammenhängenden Ritualtext. Leseproben, Handlungsarchitektur und Illustrationen erscheinen innerhalb der Bücher. Die Promptotyping-Wissensbasis führt Quellen, Entscheidungen, Bildprompts und vertiefte Redaktionsregeln.
 
 ## Anforderungen
 
 ### Funktionale Anforderungen
 
-- **FR-01.** Das System stellt sechs Buchfassungen als zwei Reihen mit je drei Karten dar. Die erste Reihe zeigt das Motiv `Innenwelt`, die zweite das Motiv `Ritualweg`. Jede Reihe enthält die drei Erzählwelten in ihren festgelegten Bildsprachen.
-- **FR-02.** Jede Buchkarte verwendet denselben Coverrahmen. Variante, Altersfokus, Technik und Erzählstimme werden ohne dekorative Trennlinien über kompakte Icons und zugängliche Tooltips vermittelt.
-- **FR-03.** Eine Buchfassung lässt sich vom Cover aus linear durch Ritualerklärung, publizierte Bildproben, vollständige Leseprobe und Handlungsarchitektur blättern. Sichtbare Schaltflächen und Pfeiltasten steuern den Seitenwechsel.
+- **FR-01.** Das System stellt sechs Buchfassungen als zwei Reihen mit je drei Karten dar. Die erste Reihe zeigt das Motiv `Innenwelt`, die zweite das Motiv `Ritualweg`. Jede Reihe enthält drei stilistische Behandlungen derselben Kernhandlung.
+- **FR-02.** Jede Buchkarte verwendet denselben Coverrahmen. Variante, Altersfokus, Technik und Erzählstimme werden ohne dekorative Trennlinien über kompakte Icons und zugängliche Tooltips vermittelt. Altersfokus und Erzählstimme verändern sprachliche Zugänglichkeit und Perspektive. Die Ereignisfolge und die Bedeutung der Ritualstationen bleiben konstant.
+- **FR-03.** Eine Buchfassung lässt sich vom Cover aus linear durch Ritualerklärung, publizierte Bildproben, vollständige Leseprobe und gemeinsame Handlungsarchitektur blättern. Sichtbare Schaltflächen und Pfeiltasten steuern den Seitenwechsel.
 - **FR-04.** Alle publizierten Cover und Doppelseiten sind in den zugehörigen Büchern vergrößerbar. Eine separate Bildergalerie entfällt.
 - **FR-05.** Die vollständigen Leseproben und Doppelseitenfolgen erscheinen in den jeweiligen Büchern. Eine separate Geschichtengalerie entfällt.
 - **FR-06.** Die Ritualseite erklärt Definition, Abgrenzung, Lebenslaufbeispiele, kulturell situierte Beispiele und die sieben Projektprotokolle als strukturierten Fließtext mit Inline-Quellenreferenzen.
@@ -52,11 +52,11 @@ Diese Spezifikation beschreibt die bewusst reduzierte öffentliche Website. Das 
 
 Die Akzeptanzprüfung umfasst Cover, Ritualerklärung, beide Bildproben, vollständige Leseprobe, Handlungsarchitektur sowie Vor- und Zurücknavigation.
 
-### Geschichtenpfade beurteilen
+### Stilfassungen beurteilen
 
-*Als mitarbeitende Person möchte ich drei vollständige Handlungsarchitekturen und Leseproben öffnen, damit ich Konflikt, Altersfokus und Erzählstimme beurteilen kann.*
+*Als mitarbeitende Person möchte ich sechs Fassungen derselben Geschichte öffnen, damit ich Bildtechnik, sprachlichen Stil, Altersfokus und Erzählstimme vergleichen kann.*
 
-Die Akzeptanzprüfung umfasst drei Geschichten, 31 Doppelseitenbeschreibungen und drei vollständige Leseproben innerhalb der sechs Buchfassungen.
+Die Akzeptanzprüfung umfasst eine vollständige Handlungsarchitektur und sechs darauf beruhende Leseproben. Alle Fassungen führen dieselben Ereignisse und sieben Ritualstationen. Abweichungen dienen ausschließlich der stilistischen und altersbezogenen Erprobung.
 
 ### Rituale fachlich einordnen
 
@@ -72,7 +72,7 @@ Das Regal bildet den Einstieg. Zwei benannte Motivfamilien ordnen jeweils drei F
 
 ### Buchansicht
 
-Die Ansicht verbindet Cover, Ritualerklärung, Illustration, vollständige Leseprobe und Handlungsarchitektur in einer linearen Lektüre. Zurück, Weiter und Pfeiltasten navigieren durch die Buchfassung. Die Ritualerklärung benennt alle sieben Stationen, ihre konkrete Handlung in der Erzählwelt und ein vertrautes Vergleichsbeispiel. Bilder öffnen weiterhin in einem nativen Dialog.
+Die Ansicht verbindet Cover, Ritualerklärung, Illustration, vollständige Leseprobe und Handlungsarchitektur in einer linearen Lektüre. Zurück, Weiter und Pfeiltasten navigieren durch die Buchfassung. Die Ritualerklärung benennt alle sieben Stationen, ihre konkrete Handlung in der Kernhandlung und ein vertrautes Vergleichsbeispiel. Bilder öffnen weiterhin in einem nativen Dialog.
 
 ### Ritualwissen
 
@@ -84,15 +84,25 @@ Der öffentliche Prototyp enthält keinen Variantenvergleich, kein Notizbuch, ke
 
 ## Validierungsstand
 
-Die sechs Buchfassungen wurden lokal über einen HTTP-Server beobachtet. Das Regal zeigt zwei Motivfamilien mit je drei Fassungen ohne horizontalen Überlauf. Alle Reader öffnen Cover, kindgerechte Ritualerklärung, zwei Bildproben, vollständige Leseprobe und Handlungsarchitektur. Pfeiltasten, Schaltflächen, Bilddialog, alte Routenweiterleitung und mobile Einspaltenansicht funktionieren. JSON-, JavaScript-, Quellen-, Stations- und Assetprüfungen bestehen. Unabhängige Reviews für Storyverständlichkeit, UI und kulturelle Darstellung meldeten nach den Korrekturen PASS. GitHub Pages meldete Commit `d01847a` als `built`; die öffentliche Fassung zeigte sechs Karten, zwei Motivfamilien, sieben Readerstationen, die Kindererklärung und keine Browserfehler. Fachliche Nutzerabnahme, abschließende Rechteklärung und eine mögliche Wiederverwendungslizenz bleiben eigenständige menschliche Entscheidungen. Die öffentliche Fassung behält deshalb den Status `preview`.
+Die sechs bisher veröffentlichten Buchfassungen wurden lokal über einen HTTP-Server beobachtet. Regal, Reader, Pfeiltasten, Schaltflächen, Bilddialog, alte Routenweiterleitung und mobile Einspaltenansicht funktionieren. JSON-, JavaScript-, Quellen-, Stations- und Assetprüfungen bestehen. GitHub Pages meldete Commit `d01847a` als `built`. Diese Nachweise belegen die technische Ausführung des früheren Konzepts. Die Nutzerprüfung hat dessen drei eigenständige Erzählwelten inhaltlich verworfen. Bibliotheksumzug und Waschküchenabschied sind deshalb keine abgenommenen Buchinhalte. Die fachlich korrigierte Fassung nach FR-01 bis FR-08 ist noch nicht implementiert oder beobachtet. Die öffentliche Fassung behält den Status `preview`.
 
 ## Entscheidungen
+
+### ADR-008 Eine Kernhandlung in sechs Stilfassungen
+
+Kontext. Die drei veröffentlichten Erzählwelten entfernten sich vom Ausgangskonzept. Besonders Bibliotheksumzug und Waschküchenabschied erklärten weder die Bandbreite kindlicher Rituale noch Floras eigene Übergangserfahrung hinreichend.
+
+Wahl. Eine gemeinsame Kernhandlung verbindet Alltagsrituale, Jahresrituale, kulturell situierte Beispiele und einen freiwillig gestalteten Übergang. Sechs Fassungen variieren Bildtechnik, Erzählstimme und sprachliche Komplexität. Die Ereignisfolge und die Bedeutung der sieben Ritualstationen bleiben verbindlich.
+
+Begründung. Die Kollegin kann ästhetische und literarische Möglichkeiten vergleichen, ohne zugleich drei unverbundene Buchkonzepte entschlüsseln zu müssen. Die Ritualfrage bleibt in jeder Fassung der erkennbare Gegenstand.
+
+Effekt. Bibliotheksumzug und Waschküchenabschied werden als Erprobungsentwürfe archiviert. `docs/data/books.json`, `docs/data/stories.json`, Cover und Doppelseiten werden gemäß `plan.md` auf die gemeinsame Kernhandlung umgestellt. Diese Entscheidung ersetzt den inhaltlichen Teil von ADR-007.
 
 ### ADR-007 Inhalte in den Büchern und zwei Motivfamilien
 
 Kontext. Separate Geschichten- und Bilderseiten wiederholten Inhalte aus den Büchern. Drei Cover machten die bereits bearbeitete Motivvariation unvollständig sichtbar.
 
-Wahl. Sechs Buchfassungen werden als drei Erzählwelten in zwei Motivfamilien dargestellt. Vollständige Leseproben, Handlungsarchitekturen, Ritualerklärungen und Illustrationen liegen direkt im Reader. Die Hauptnavigation führt zu Bücher und Rituale.
+Wahl. Sechs Buchfassungen werden in zwei Motivfamilien dargestellt. Vollständige Leseproben, Handlungsarchitekturen, Ritualerklärungen und Illustrationen liegen direkt im Reader. Die Hauptnavigation führt zu Bücher und Rituale. Die frühere Festlegung auf drei Erzählwelten ist durch ADR-008 ersetzt.
 
 Begründung. Die Buchmetapher wird zur verbindlichen Informationsarchitektur. Bild, Text und Ritualbedeutung bleiben in ihrem erzählerischen Zusammenhang.
 

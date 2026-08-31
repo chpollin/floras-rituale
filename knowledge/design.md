@@ -140,7 +140,7 @@ Die revidierte Stationsfolge ergänzt deshalb eine vorbereitete Anerkennungsszen
 
 ![[Writing/Floras Rituale/assets/covers/cover-d-stationen-aquarell.png]]
 
-Die Aquarellfassung besitzt die größte emotionale Nähe und die feinste mimische Differenzierung. Szenen gehen organisch ineinander über. Sie trägt die Buchvariante *Flora und der Faden durch den Tag*.
+Die Aquarellfassung besitzt die größte emotionale Nähe und die feinste mimische Differenzierung. Szenen gehen organisch ineinander über. Sie bildet die Stilrichtung `Nähe` der kanonischen Kernhandlung.
 
 ![[Writing/Floras Rituale/assets/books/faden/spread-alltag.png]]
 
@@ -150,7 +150,7 @@ Die Aquarellfassung besitzt die größte emotionale Nähe und die feinste mimisc
 
 ![[Writing/Floras Rituale/assets/books/ritualwerkstatt/cover.png]]
 
-Die Collagefassung folgt dem Umzug einer Nachbarschaftsbibliothek. Präzise Papierkanten, deckende Gouacheflächen und sichtbare Konstruktionslinien unterscheiden Gegenstände, Wege und Wahlkarten. Bibliotheksfassaden, Umzugskisten, Katalogkarten und eine verzweigte Aktivitätskarte machen das gemeinsame Prüfen und Verändern eines Eröffnungsrituals sichtbar. Die beiden Doppelseiten zeigen Flora und eine befreundete Person bei der Werkstatt sowie Flora, `CARE_B` und `FRIEND_01` nach dem veränderbaren Lichtweg.
+Papierkanten, deckende Gouacheflächen und sichtbare Konstruktionslinien eignen sich für Floras Ritualheft, Vergleichskarten und die gemeinsam entwickelte Werkstatt. Die Bildsprache bleibt für die Stilrichtung `Werkstatt` verbindlich. Das vorhandene Cover und die beiden Doppelseiten zeigen noch den verworfenen Bibliotheksentwurf. Sie dienen als Technikreferenz und werden für die öffentliche Zielfassung durch Szenen der kanonischen Kernhandlung ersetzt.
 
 ![[Writing/Floras Rituale/assets/books/ritualwerkstatt/spread-alltag.png]]
 
@@ -160,7 +160,7 @@ Die Collagefassung folgt dem Umzug einer Nachbarschaftsbibliothek. Präzise Papi
 
 ![[Writing/Floras Rituale/assets/books/sieben-tueren/cover.png]]
 
-Die Druckgrafik folgt dem Abschied von einer gemeinschaftlich genutzten Waschküche. Handgeschnittene Linolformen, ein begrenztes Risografie-Farbsystem und große Papierflächen ordnen sieben konkrete Türen: Schließung, leerer Raum, Jahreszeitenarchiv, Zustimmung zu Aufnahmen, verteilte Orte, Abschiedsweg und mobiler Gemeinschaftsraum. Die Innenbilder zeigen den Widerruf einer Aufnahme und die anschließende Verteilung von Aufgaben auf Bibliothek, Gemeinschaftsraum und Werkstatt.
+Handgeschnittene Linolformen, ein begrenztes Risografie-Farbsystem und große Papierflächen eignen sich für die Stilrichtung `Verdichtung`. Die Druckgrafik muss dieselben zwölf Handlungsschritte und sieben Ritualstationen wie die beiden anderen Bildsprachen zeigen. Das vorhandene Cover und die beiden Doppelseiten zeigen noch den verworfenen Waschküchenentwurf. Sie dienen als Technikreferenz und werden für die öffentliche Zielfassung durch Szenen der kanonischen Kernhandlung ersetzt.
 
 ![[Writing/Floras Rituale/assets/books/sieben-tueren/spread-alltag.png]]
 
@@ -184,7 +184,7 @@ Eine frühere Ritualatlas-Fassung ist verworfen. Ihr unterer Bildrand zeigte ano
 
 ## Designhaltung
 
-Das Frontend behandelt jede Variante als eigenständiges digitales Kinderbuch. Große Cover, eine ruhige Buchbühne und großzügiger Weißraum tragen die Lektüre. Die gemeinsame Navigation bleibt zurückhaltend, während Farbe, Typografie und Bildmaterial der geöffneten Buchwelt folgen.
+Das Frontend behandelt jede Variante als stilistische Ausgabe desselben digitalen Kinderbuchs. Große Cover, eine ruhige Buchbühne und großzügiger Weißraum tragen die Lektüre. Die gemeinsame Navigation bleibt zurückhaltend, während Farbe, Typografie und Bildmaterial der geöffneten Fassung folgen. Unterschiede müssen als Entscheidungen über Darstellung und Erzählton erkennbar sein. Sie dürfen keine neue Handlung oder ein anderes Ritualthema einführen.
 
 ## Designsystem
 
@@ -192,11 +192,15 @@ Die konkreten Farb-, Typografie-, Abstands- und Schattenwerte liegen in `docs/as
 
 Das Layout arbeitet mit einem responsiven Buchregal und einer zentralen Buchbühne. Große Bildflächen behalten ihre Seitenproportion. Auf schmalen Bildschirmen werden Doppelseiten linear angeordnet. Der Seitenhintergrund bleibt warmweiß und frei von einem Spalten- oder Linienraster. Struktur entsteht über Weißraum, Gruppierung und Größenunterschiede.
 
+## Inhaltliche Konstanz über sechs Fassungen
+
+Alle Innenbilder beziehen sich auf die zwölf Doppelseiten der kanonischen Kernhandlung aus [[story]]. Wiederkehrende Requisiten bleiben über die Bildsprachen hinweg funktional gleich. Dazu gehören Ritualheft, Geburtstagslicht, Jahreszeitenschachtel, Wegkarte, Saatgut, vereinbarter Hilfepunkt und selbst gewähltes Erinnerungszeichen. Die Medien dürfen Form, Textur, Ausschnitt und Grad der Abstraktion verändern. Ereignis, Figurenfunktion und Ritualbedeutung bleiben erhalten.
+
 ## Zwei Covermotive in drei Bildsprachen
 
 Das Regal zeigt sechs Fassungen als zwei Reihen. Jede Reihe verwendet ein gemeinsames kompositorisches Motiv und übersetzt es in die drei festgelegten Bildsprachen.
 
-**Motivfamilie Innenwelt.** Floras angeschnittenes Porträt trägt Orte, Gegenstände und Handlungsfolgen der jeweiligen Erzählwelt. Die drei Cover unterscheiden sich in Erzählstoff und Medium, behalten jedoch die Verbindung von Person und vielteiliger innerer Landschaft.
+**Motivfamilie Innenwelt.** Floras angeschnittenes Porträt trägt Orte, Gegenstände und Handlungsfolgen der gemeinsamen Kernhandlung. Die drei Cover unterscheiden sich im Medium und in der visuellen Verdichtung. Motivfolge und erzählerische Bedeutung bleiben gleich.
 
 **Motivfamilie Ritualweg.** Sieben Stationen bilden einen lesbaren Rundweg. Morgenfenster, gemeinsames Geburtstagsessen, Jahreszeitenzeichen, Laternenweg, gemeinsames Vorlesen, freiwillige Anerkennung und Ritualwerkstatt übersetzen die kanonischen Stations-IDs in vertraute Szenen. Flora steht am Eingang des Weges. Die Bildsprachen bleiben Graphit und Gouache, Papiercollage und Gouache sowie Linolschnitt und Risograph.
 
@@ -206,7 +210,7 @@ Die zweite Motivfamilie wurde mit einer expliziten Figuren- und Handbegrenzung e
 
 Das Buchregal erschließt jede Fassung über einen einheitlichen Coverrahmen. Die Variantenzeichen A bis F liegen kompakt am Cover. Alter, Technik und Erzählstimme erscheinen als drei barrierefrei beschriftete Icons; ihre vollständige Bedeutung wird bei Tastaturfokus oder Zeigerkontakt als Tooltip sichtbar. Die gesamte Karte bildet einen nativen Link. Dekorative horizontale Trennlinien entfallen. Das Cover reagiert auf Tastaturfokus und Zeigerinteraktion.
 
-Die Buchansicht beginnt auf dem Cover und führt mit sichtbaren Schaltflächen durch fünf Inhaltstypen: Ritualerklärung, zwei bebilderte Doppelseiten, vollständige Leseprobe und Handlungsarchitektur. Pfeiltasten ergänzen diese Navigation. Die Ritualerklärung nennt alle sieben Stationen und verbindet die erzählte Handlung mit vertrauten Lebenslaufbeispielen.
+Die Buchansicht beginnt auf dem Cover und führt mit sichtbaren Schaltflächen durch fünf Inhaltstypen. Dazu gehören Ritualerklärung, zwei bebilderte Doppelseiten, vollständige Leseprobe und Handlungsarchitektur. Pfeiltasten ergänzen diese Navigation. Die Ritualerklärung nennt alle sieben Stationen und verbindet die gemeinsame Kernhandlung mit vertrauten Lebenslaufbeispielen.
 
 Eine eigenständige Bildergalerie und eine eigenständige Geschichtengalerie entfallen. Bilder bleiben im Reader vergrößerbar; Leseprobe und vollständige Handlungsfolge liegen im selben Buch. Die Ritualseite verwendet eine zusammenhängende Textspalte mit Zwischenüberschriften und Inline-Quellenreferenzen. Vergleichsmodus, Notizbuch und Bearbeitungsmodus bleiben außerhalb des Produkts.
 

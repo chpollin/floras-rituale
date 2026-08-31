@@ -17,7 +17,7 @@ query-topics: [floras-rituale, alltagsrituale, jahresrituale, uebergangsrituale,
 
 # Rituale
 
-Dieses Dokument führt die praktisch erprobbaren Ritualentwürfe. Die sieben Stationen strukturieren Bilder, Geschichten und Leseproben. [[ritual-theory]] enthält Definition, Taxonomie und fachliche Quellen. Jede Fassung erklärt Anlass, Handlung, Mitbestimmung, Rollen und eine Möglichkeit zum Auslassen oder Verändern.
+Dieses Dokument führt die praktisch erprobbaren Ritualentwürfe. Die sieben Stationen strukturieren die gemeinsame Kernhandlung und alle sechs Stilfassungen. [[ritual-theory]] enthält Definition, Taxonomie und fachliche Quellen. Jede Fassung erklärt Anlass, Handlung, Mitbestimmung, Rollen und eine Möglichkeit zum Auslassen oder Verändern.
 
 ## Qualitätskriterien
 
@@ -71,7 +71,7 @@ Religiöse und kulturell gebundene Vergleichsbeispiele werden in [[ritual-theory
 - Kernhandlung: Eine Gruppe geht einen kurzen Weg mit Lichtern. Jede Person entscheidet, ob sie ein Wort sagt oder schweigt.
 - Mitbestimmung: Flora bestimmt, wofür ihr Licht steht und welchen Teil des Weges sie gehen möchte.
 - Material: sichere Laternen oder elektrische Lichter.
-- Aktuelle Form: Variante A nutzt den Weg zur Garteneröffnung, Variante B die Eröffnung der umgezogenen Bibliothek und Variante C den Abschied von der Waschküche.
+- Aktuelle Form: Flora dokumentiert einen freiwilligen Laternenweg als wiederkehrendes Jahresritual. Der Weg hilft ihr zu verstehen, wie eine Gruppe mit Licht, festgelegter Strecke und freier Beteiligung Erinnerung oder Hoffnung ausdrücken kann.
 
 ### Den Tag beschließen
 
@@ -87,7 +87,7 @@ Religiöse und kulturell gebundene Vergleichsbeispiele werden in [[ritual-theory
 - Kernhandlung: Flora beschreibt, was sie inzwischen kann und wobei sie Begleitung behalten möchte. Vertraute Menschen antworten mit konkreten Beobachtungen. Flora wählt ein Zeichen für diesen Schritt.
 - Mitbestimmung: Zeitpunkt, anwesende Personen, Worte und Zeichen werden mit Flora vereinbart.
 - Material: selbst gewähltes Erinnerungszeichen oder eine dokumentierte Beobachtung; ein Gegenstand ist nicht erforderlich.
-- Aktuelle Form: Variante A anerkennt den ersten vorbereiteten Weg, Variante B die begründete Veränderung eines gemeinsamen Ablaufs und Variante C sorgfältige Zustimmung und begrenzte Verantwortung.
+- Aktuelle Form: Floras vorbereiteter Weg zum Gemeinschaftsgarten bildet den persönlichen Übergang. Die Anerkennung gilt ihrer Planung, ihrem Warten, ihrer Entscheidung und ihrem Hilfeholen.
 
 ### Rituale erfinden
 
@@ -95,7 +95,7 @@ Religiöse und kulturell gebundene Vergleichsbeispiele werden in [[ritual-theory
 - Kernhandlung: Kinder und Erwachsene zeichnen Ritualideen auf Karten, probieren eine Form aus und halten ihre Wirkung fest.
 - Mitbestimmung: Kinder können Vorschläge einbringen, verändern und beenden.
 - Material: Karten, Heft, Glas oder Archivschachtel.
-- Aktuelle Form: Die Werkstatt reagiert auf eine konkrete Aufgabe: einen Weg vorbereiten, eine Bibliothek eröffnen oder Funktionen eines verlorenen Raums neu verteilen.
+- Aktuelle Form: Die Werkstatt entwickelt nach Floras Übergang eine freiwillige und veränderbare Form für künftige neue Verantwortungen. Anlass, Handlung, Bedeutung, Wahlmöglichkeit und Abschluss werden auf eigenen Karten festgehalten.
 
 ## Konkrete Ritualprotokolle
 

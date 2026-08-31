@@ -25,6 +25,12 @@ Dieses Journal ist der kuratierte rückwärtsgerichtete Provenienzindex des Proj
 
 ## Einträge
 
+### 2026-08-31 korrigiert die Variantenlogik auf eine gemeinsame Ritualgeschichte
+
+- Quelle: Nutzerprüfung der Bibliotheks- und Waschküchenhandlungen sowie Rückfrage nach dem Zusammenhang mit dem beauftragten Ritualbuch
+- Ziel: [[project]], [[specification]], [[story]], [[design]], [[rituale]], [[INDEX]], `AGENTS.md`, `README.md` und `plan.md`
+- Ergebnis: Das Projekt besitzt eine kanonische Kernhandlung zu Alltagsritualen, Jahresritualen und Floras eigenem Übergang. Sechs Fassungen erproben zwei Covermotive und drei Bild- und Schreibstile. Bibliotheksumzug und Waschküchenabschied bleiben als verworfene Erprobungsentwürfe dokumentiert. Der aktuelle öffentliche Stand ist technisch geprüft und inhaltlich überholt. `plan.md` führt die erforderliche Umstellung der Storydaten, Bilder und Readerinhalte.
+
 ### 2026-08-31 integriert sechs Buchfassungen und kindgerechte Ritualerklärung
 
 - Quelle: Nutzerfeedback zu sechs Varianten, integrierten Geschichten und Bildern, reduzierter Navigation sowie verständlichen Ritualbeispielen
