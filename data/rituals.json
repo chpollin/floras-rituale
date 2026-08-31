@@ -1,0 +1,252 @@
+{
+  "version": "0.1",
+  "updated": "2026-08-31",
+  "definition": "Ein Ritual ist eine persönlich oder sozial gerahmte, wiedererkennbare Folge von Handlungen und gegebenenfalls Worten. Sie wird in einer bestimmten Situation vollzogen und trägt über ihren unmittelbaren praktischen Zweck hinaus eine persönliche oder gemeinsame Bedeutung.",
+  "childDefinition": "Ein Ritual ist etwas, das wir auf eine wiedererkennbare Weise tun, wenn uns ein Moment wichtig ist. Es kann zeigen, dass etwas beginnt, endet, erinnert wird oder dass Menschen zusammengehören.",
+  "qualification": "Eine einzelne Schale, eine Perle oder eine Laterne bildet noch kein Ritual. Erst Handlung, Wiederholung oder besondere Rahmung, Beteiligung und zugeschriebene Bedeutung machen das Motiv ritualfähig. Die Grenze zwischen Gewohnheit, Routine und Ritual bleibt beweglich.",
+  "distinctions": [
+    {
+      "term": "Gewohnheit",
+      "description": "Eine häufig automatisch ausgeführte persönliche Handlung.",
+      "example": "Morgens zuerst aus dem Fenster sehen."
+    },
+    {
+      "term": "Routine",
+      "description": "Eine wiederholte und vor allem praktisch organisierende Abfolge.",
+      "example": "Waschen, anziehen und frühstücken."
+    },
+    {
+      "term": "Ritual",
+      "description": "Eine erkennbare Form mit persönlicher, sozialer oder symbolischer Bedeutung.",
+      "example": "Beim Frühstück beantwortet jede Person eine gemeinsam gewählte Frage."
+    },
+    {
+      "term": "Tradition",
+      "description": "Eine über längere Zeit oder mehrere Generationen weitergegebene Praxis.",
+      "example": "Das erste Herbstblatt jedes Jahres kommt in ein Familienbuch."
+    },
+    {
+      "term": "Zeremonie",
+      "description": "Eine besonders formalisierte, häufig öffentliche Ausführung eines Rituals.",
+      "example": "Eine Einschulungsfeier mit festgelegtem Ablauf."
+    }
+  ],
+  "types": [
+    {
+      "name": "Übergang und Anerkennung",
+      "function": "Ein Wechsel von Lebensphase, Rolle, Ort oder Verantwortung wird vorbereitet und sozial benannt.",
+      "examples": "Einschulung, Umzug, erster eigener Weg, Abschied, neue Verantwortung"
+    },
+    {
+      "name": "Kalender und Erinnerung",
+      "function": "Tagesrhythmus, Jahreslauf oder gemeinsame Vergangenheit erhalten eine wiederkehrende Form.",
+      "examples": "Morgenritual, Geburtstag, erstes Frühlingszeichen, Jahreszeitenarchiv"
+    },
+    {
+      "name": "Austausch und Gemeinschaft",
+      "function": "Zugehörigkeit, Gegenseitigkeit und Aufmerksamkeit werden praktisch bestätigt.",
+      "examples": "Begrüßung, gemeinsames Essen, Dankesrunde, Willkommenskreis"
+    },
+    {
+      "name": "Fürsorge, Belastung und Verlust",
+      "function": "Trost, Schutz, Versöhnung oder Neuordnung werden wahrnehmbar gestaltet.",
+      "examples": "Trosttee, Erinnerungslicht, Sorgekarte, Versöhnungsgeste"
+    },
+    {
+      "name": "Fest und gemeinsamer Weg",
+      "function": "Gemeinsame Zeit wird durch Essen, Licht, Musik, Bewegung oder einen besonderen Ort verdichtet.",
+      "examples": "Laternenweg, Eröffnungsessen, Erntefest, gemeinsames Backen"
+    },
+    {
+      "name": "Institution und Öffentlichkeit",
+      "function": "Mitgliedschaft, Aufgabe, Rang oder kollektive Ordnung werden öffentlich dargestellt.",
+      "examples": "Bibliotheksausweis, Schulversammlung, öffentliches Gedenken"
+    }
+  ],
+  "dimensions": [
+    "Rhythmus: täglich, wöchentlich, jährlich, anlassbezogen oder einmalig",
+    "Beteiligung: allein, zu zweit, als Familie, in einer Gemeinschaft oder öffentlich",
+    "Wirkung: Orientierung, Verbindung, Übergang, Erinnerung, Anerkennung, Trost oder Schutz",
+    "Herkunft: selbst entwickelt, in einer Familie gewachsen, öffentlich überliefert, religiös oder gemeinschaftlich beschränkt",
+    "Ausdruck: Geste, Worte, Essen, Objekt, Weg, Musik, Licht oder Ort",
+    "Zugang: offen, freiwillig, rollenbezogen oder nach den Regeln einer Gemeinschaft beschränkt"
+  ],
+  "coverMotifs": [
+    {
+      "motif": "Fenster, Morgenlicht und Hörzeichen",
+      "action": "Flora öffnet das Fenster, wird still und nimmt drei Geräusche wahr.",
+      "classification": "Alltagsritual und kleines Kalenderritual",
+      "meaning": "Ankommen, Aufmerksamkeit und Tagesbeginn"
+    },
+    {
+      "motif": "Frühstücksschale und Becher",
+      "action": "Vertraute Menschen teilen Essen und eine gewählte Frage.",
+      "classification": "Austausch- und Gemeinschaftsritual",
+      "meaning": "Versorgung, Gespräch und Zugehörigkeit"
+    },
+    {
+      "motif": "Wegkarte mit Umweg und Hilfspunkten",
+      "action": "Flora hält an, prüft den Weg und wählt bei Bedarf einen vereinbarten Hilfepunkt.",
+      "classification": "Weg-, Schutz- und Übergangsritual",
+      "meaning": "Orientierung, erreichbare Hilfe und wachsende Selbstständigkeit"
+    },
+    {
+      "motif": "Stoffbeutel mit Blüte, Samenstand, Blatt und Baumzeichnung",
+      "action": "Flora sammelt zu jeder Jahreszeit ein Zeichen oder eine Erinnerung.",
+      "classification": "Kalender- und Erinnerungsritual",
+      "meaning": "Naturbeobachtung, Veränderung und Gedächtnis"
+    },
+    {
+      "motif": "Roter Faden mit blauer Holzperle",
+      "action": "Flora wählt nach einer gemeinsam besprochenen Erfahrung eine Perle für ihren Faden.",
+      "classification": "Anerkennungs- und Erinnerungsritual",
+      "meaning": "Verbindung, sichtbare Erfahrung und soziale Würdigung"
+    },
+    {
+      "motif": "Laternenweg und Gartentor",
+      "action": "Eine Gruppe trägt sichere Lichter auf einem gemeinsamen Weg und überschreitet das Gartentor.",
+      "classification": "Festliches Gemeinschafts- und Übergangsritual",
+      "meaning": "Gemeinschaft, Ortswechsel und gemeinsamer Beginn"
+    },
+    {
+      "motif": "Bücher und Katalogkarte",
+      "action": "Flora liest mit einer Bezugsperson und sammelt freigegebene Geschichten.",
+      "classification": "Alltags-, Wissens- und Erinnerungsritual",
+      "meaning": "Weitergabe, geteilte Sprache und geordnetes Erinnern"
+    },
+    {
+      "motif": "Koffer mit Ritualkarten",
+      "action": "Kinder und Erwachsene sammeln, prüfen und verändern eigene Ritualideen.",
+      "classification": "Ritualwerkstatt und Metaritual",
+      "meaning": "Mitgestaltung, Erprobung und Anpassung"
+    }
+  ],
+  "stationProtocols": [
+    {
+      "id": "morgen",
+      "name": "Morgenfenster",
+      "occasion": "Der Wechsel vom Schlafen in den Tag oder die Vorbereitung auf einen anspruchsvollen Weg.",
+      "steps": [
+        "Fenster öffnen oder einen ruhigen Beobachtungsort wählen.",
+        "Bis zu drei Geräusche, Lichtveränderungen oder Körperempfindungen wahrnehmen.",
+        "Ein Wort, eine Zeichnung oder Stille für den kommenden Tag wählen.",
+        "Fenster schließen oder den Beobachtungsort verlassen."
+      ],
+      "choice": "Wahrnehmungsform und Ausdruck werden selbst gewählt.",
+      "exit": "Das Ritual kann nach der ersten Wahrnehmung beendet werden."
+    },
+    {
+      "id": "gemeinschaftstisch",
+      "name": "Die Frage am Tisch",
+      "occasion": "Ein gemeinsames Essen, bei dem Aufmerksamkeit und Zugehörigkeit ausdrücklich werden sollen.",
+      "steps": [
+        "Jede anwesende Person übernimmt eine kleine Aufgabe am Tisch.",
+        "Eine gemeinsam geeignete Frage wählen.",
+        "In freier Reihenfolge antworten, zuhören oder auslassen.",
+        "Die Fragekarte umdrehen und ohne Gesprächspflicht weiteressen."
+      ],
+      "choice": "Kinder können Fragen vorschlagen und ungeeignete Fragen aussortieren.",
+      "exit": "Zuhören oder eine Runde auslassen gilt als vollständige Beteiligung."
+    },
+    {
+      "id": "jahreslauf",
+      "name": "Jahreszeitenbeutel",
+      "occasion": "Ein wahrnehmbarer Wechsel im lokalen Jahreslauf.",
+      "steps": [
+        "Vorhandene Zeichen früherer Jahreszeiten betrachten.",
+        "Eine Beobachtung als Zeichnung, Geräuschnotiz, Foto oder erlaubtes Fundstück wählen.",
+        "Ort, Zeitpunkt und persönliche Bedeutung kurz festhalten.",
+        "Am Jahresende gemeinsam auswählen, zurückgeben oder entfernen."
+      ],
+      "choice": "Persönliche Erinnerungen bleiben veränderbar; Naturmaterial kann durch eine Zeichnung ersetzt werden.",
+      "exit": "Ein Eintrag kann ausgelassen oder später entfernt werden."
+    },
+    {
+      "id": "laternenweg",
+      "name": "Laternenweg",
+      "occasion": "Ein gemeinsamer Beginn, Ortswechsel, Abschied oder eine Erinnerung.",
+      "steps": [
+        "Anlass, sichere Strecke und erreichbare Ausstiege vereinbaren.",
+        "Licht, Weglänge und Beteiligungsform wählen.",
+        "Den vereinbarten Weg gehen; Sprechen und Schweigen besitzen denselben Rang.",
+        "Lichter an einem klaren Ziel ausschalten oder abstellen."
+      ],
+      "choice": "Jede Person bestimmt Licht, Strecke, Nähe zur Gruppe und Ausdruck.",
+      "exit": "Die Strecke kann gekürzt, unterbrochen oder ohne Begründung verlassen werden."
+    },
+    {
+      "id": "vorlesen",
+      "name": "Abwechselnd lesen",
+      "occasion": "Der Tagesabschluss oder die gemeinsame Vorbereitung auf eine Veränderung.",
+      "steps": [
+        "Text, Bildfolge, Hörstück oder eigene Erzählung wählen.",
+        "Rollen und Länge vereinbaren.",
+        "Abwechselnd lesen, erzählen, hören oder betrachten.",
+        "Einen wiederkehrenden Gegenstand an seinen Platz zurücklegen."
+      ],
+      "choice": "Lesen, Bilderlesen, Hören und Erzählen sind gleichwertige Zugänge.",
+      "exit": "Abschnitte können übersprungen und die gemeinsame Zeit kann beendet werden."
+    },
+    {
+      "id": "anerkennung",
+      "name": "Eine Erfahrung anerkennen",
+      "occasion": "Ein vorbereiteter Schritt mit neuer Selbstständigkeit, Urteilsfähigkeit oder Verantwortung.",
+      "steps": [
+        "Die eigene Erfahrung und weiterhin benötigte Unterstützung beschreiben.",
+        "Vertraute Menschen nennen ausschließlich konkrete Beobachtungen.",
+        "Ein Erinnerungszeichen wählen oder darauf verzichten.",
+        "Erreichbare Unterstützung praktisch vereinbaren."
+      ],
+      "choice": "Zeitpunkt, Beteiligte, Worte und ein mögliches Zeichen werden vorher vereinbart.",
+      "exit": "Ablehnung oder Verschiebung verändern Zugehörigkeit und Unterstützung nicht."
+    },
+    {
+      "id": "ritualwerkstatt",
+      "name": "Vier-Felder-Werkstatt",
+      "occasion": "Eine bisherige Form fehlt, schließt aus oder muss geändert werden.",
+      "steps": [
+        "Anlass und gewünschte Wirkung benennen.",
+        "Beginn, Handlung, Beteiligungswahl und Ende auf einer Karte festhalten.",
+        "Die Form in kleinem Rahmen erproben.",
+        "Beobachtete Wirkung benennen und die Karte behalten, ändern oder verwerfen."
+      ],
+      "choice": "Kinder und Erwachsene können Vorschläge machen und begründet widersprechen.",
+      "exit": "Der Versuch kann jederzeit beendet und die Karte verworfen werden."
+    }
+  ],
+  "culturalBoundary": "Kulturell gebundene Rituale gehören zu konkreten lebenden Gemeinschaften. Initiationsrituale können beschränkte, heilige oder geheime Bestandteile besitzen. Eine Veröffentlichung braucht gemeinschaftsnahe Quellen, freie und informierte Zustimmung, klare Nutzungsabsprachen und die Möglichkeit, Inhalte auszusparen oder zurückzunehmen. Das Projekt übernimmt keine Lieder, Muster, Kleidung, Körperzeichen oder Zeremonialgegenstände als Dekoration und lädt Kinder nicht zum Nachspielen fremder Zeremonien ein.",
+  "sources": [
+    {
+      "label": "Roy Rappaport: Ritual and Religion in the Making of Humanity",
+      "url": "https://www.cambridge.org/core/books/ritual-and-religion-in-the-making-of-humanity/99F1AE57E9E2ACFD4019ED9A6DA38036"
+    },
+    {
+      "label": "Catherine Bell: Ritual. Perspectives and Dimensions",
+      "url": "https://academic.oup.com/book/49683"
+    },
+    {
+      "label": "UNESCO: Social Practices, Rituals and Festive Events",
+      "url": "https://ich.unesco.org/en/social-practices-rituals-and-00055"
+    },
+    {
+      "label": "UNESCO: Involvement of Tradition Bearers and Practitioners",
+      "url": "https://ich.unesco.org/en/tradition-bearers-and-practitioners-00259"
+    },
+    {
+      "label": "Arnold van Gennep: The Rites of Passage",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/R/bo38180827.html"
+    },
+    {
+      "label": "Fiese et al.: A Review of 50 Years of Research on Naturally Occurring Family Routines and Rituals",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12561283/"
+    },
+    {
+      "label": "United Nations Declaration on the Rights of Indigenous Peoples",
+      "url": "https://digitallibrary.un.org/record/588759/files/A_61_448-EN.pdf"
+    },
+    {
+      "label": "National Museum of the American Indian: Native American Literature in Your Classroom",
+      "url": "https://americanindian.si.edu/nk360/informational/native-american-literature-in-your-classroom"
+    }
+  ]
+}

@@ -1,16 +1,9 @@
 # Floras Rituale
 
-Diese öffentliche Arbeitsfassung zeigt drei mögliche Kinderbuchvarianten von *Floras Rituale*. Jede Variante verbindet ein eigenes Illustrationssystem mit einer eigenen Erzählstimme und zwei ausgearbeiteten Doppelseiten.
+*Floras Rituale* ist eine statische Kinderbuchwerkstatt mit drei eigenständigen Erzähl- und Bildpfaden. Jede Variante verbindet eine vollständige Handlungsarchitektur, eine Leseprobe, ein Cover und zwei bebilderte Doppelseiten. Eine eigene Wissensseite definiert Rituale, ordnet sie ein und veröffentlicht sieben veränderbare Protokolle.
 
-Die Website enthält ein digitales Buchregal, durchblätterbare Buchseiten und eine Bildergalerie. Die Rituale und Geschichten bleiben inhaltlich in Entwicklung.
-
-## Website
-
-[Floras Rituale öffnen](https://chpollin.github.io/floras-rituale/)
-
-## Inhaltliche Mitarbeit
-
-[RITUALE.md](RITUALE.md) beschreibt den aktuellen Stand der sieben Ritualideen und die noch offenen Fragen. Die Website-Daten liegen in [data/books.json](data/books.json).
+- Website: https://chpollin.github.io/floras-rituale/
+- Repository: https://github.com/chpollin/floras-rituale
 
 ## Lokale Vorschau
 
@@ -18,9 +11,20 @@ Die Website enthält ein digitales Buchregal, durchblätterbare Buchseiten und e
 python -m http.server 8000
 ```
 
-Danach kann `http://localhost:8000` geöffnet werden.
+Danach `http://localhost:8000` öffnen.
 
-## Status und Rechte
+## GitHub Pages
 
-Die Texte und Bilder sind eine öffentliche Arbeitsfassung. Das Repository enthält keine Open-Source- oder Creative-Commons-Lizenz. Eine Weiterverwendung benötigt eine gesonderte Zustimmung der Projektverantwortung.
+GitHub Pages veröffentlicht die Wurzel dieses Repository. Die Anwendung verwendet relative Pfade und keinen Build-Schritt.
 
+## Struktur
+
+- `index.html`, `assets/` und `data/` bilden die statische Anwendung.
+- `data/books.json` führt die Buch- und Bildproben.
+- `data/stories.json` führt die vollständigen Geschichten.
+- `data/rituals.json` führt Definition, Einordnung, Protokolle und Quellen.
+- `knowledge/` enthält die Promptotyping-Wissensbasis.
+- `assets/manifest.json` dokumentiert generierte Bilder, Prompts und Publikationsstatus.
+- `assets/references/` enthält nicht veröffentlichte Arbeitsreferenzen.
+
+Die Bilder und Geschichten bilden eine öffentliche Arbeitsfassung. Das Repository erteilt keine Lizenz zur Weiterverwendung. Rechte- und Kulturbedingungen stehen in `knowledge/governance.md`.

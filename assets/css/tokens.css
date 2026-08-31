@@ -2,7 +2,7 @@
   --color-paper: #fffdf7;
   --color-paper-strong: #ffffff;
   --color-ink: #2d2822;
-  --color-ink-soft: #6d6257;
+  --color-ink-soft: #5a5047;
   --color-line: #ddd3c5;
   --color-line-strong: #b9aa98;
   --color-surface: #f5efe5;
@@ -66,4 +66,3 @@
   --book-accent-soft: var(--color-accent-soft);
   --book-ink: var(--color-ink);
 }
-

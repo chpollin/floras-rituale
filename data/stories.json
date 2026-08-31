@@ -1,0 +1,354 @@
+{
+  "version": "0.1",
+  "updated": "2026-08-31",
+  "ritualStations": [
+    {
+      "id": "morgen",
+      "label": "Den Tag begrüßen",
+      "function": "Aufmerksamkeit und Orientierung",
+      "minimalAction": "Flora öffnet das Fenster, nimmt ihre Umgebung wahr und benennt einen Wunsch für den Tag."
+    },
+    {
+      "id": "gemeinschaftstisch",
+      "label": "Gemeinsam essen",
+      "function": "Zugehörigkeit und wechselseitiges Zuhören",
+      "minimalAction": "Mehrere Generationen oder vertraute Menschen teilen Essen und eine Frage. Auslassen bleibt möglich."
+    },
+    {
+      "id": "jahreslauf",
+      "label": "Den Jahreslauf sammeln",
+      "function": "Zeit, Naturbeobachtung und Wiederkehr",
+      "minimalAction": "Flora ordnet Naturzeichen, Geräusche, Zeichnungen oder Erinnerungen in einen wiederkehrenden Zusammenhang."
+    },
+    {
+      "id": "laternenweg",
+      "label": "Ein Licht tragen",
+      "function": "Hoffnung, Erinnerung oder Loslassen",
+      "minimalAction": "Flora trägt mit anderen ein sicheres Licht. Alle wählen zwischen der ganzen Strecke, einer kürzeren Strecke, Warten und Aussteigen."
+    },
+    {
+      "id": "vorlesen",
+      "label": "Den Tag beschließen",
+      "function": "Nähe, Wiederholung und geteilte Sprache",
+      "minimalAction": "Eine vertraute Person und Flora lesen, erzählen oder hören abwechselnd."
+    },
+    {
+      "id": "anerkennung",
+      "label": "Einen Übergang anerkennen",
+      "function": "Neue Selbstständigkeit sozial anerkennen",
+      "minimalAction": "Flora beschreibt, was sie kann und wobei sie Unterstützung wünscht; vertraute Menschen nennen konkrete Beobachtungen."
+    },
+    {
+      "id": "ritualwerkstatt",
+      "label": "Rituale erfinden",
+      "function": "Reflexion und kindliche Mitgestaltung",
+      "minimalAction": "Kinder und Erwachsene zeichnen Ritualkarten, erproben eine Form und dokumentieren ihre Wirkung."
+    }
+  ],
+  "sharedNarrativeRules": [
+    "Flora handelt, beobachtet und fragt aus einer kindlichen Perspektive.",
+    "Erklärungen entstehen aus konkreten Szenen und wahrnehmbaren Folgen.",
+    "Erwachsene begleiten Übergänge mit Vorbereitung, Zustimmung und klarer Anerkennung.",
+    "Anerkennung benennt beobachtete Handlungen. Unterstützung bleibt erreichbar.",
+    "Flora kann Vorschläge verändern, Formen ablehnen und den eigenen Unterstützungsbedarf festlegen.",
+    "Jede Beteiligung kann verkürzt, unterbrochen oder beendet werden. Aussteigen verlangt keine Begründung.",
+    "Wiederkehrende Figuren bilden vertraute Netze über Haushalts- und Verwandtschaftsgrenzen hinweg.",
+    "Konflikte, Auslassen und zurückgezogene Einwilligungen gehören zur sozialen Wirklichkeit der Rituale."
+  ],
+  "sharedCulturalBoundaries": [
+    "Generische Bezüge auf indigene Kulturen bleiben ausgeschlossen.",
+    "Federn, Traumfänger, Gesichtsbemalung, Zeremonialkleidung, identitätsgebundene Muster und diffuse Naturspiritualität erfüllen keine erzählerische oder dekorative Funktion.",
+    "Hautfarbe, Haarstruktur oder Name einer Figur begründen keine besondere Nähe zu Ritualen, Natur oder Gemeinschaft.",
+    "Vielfalt entsteht über mehrere wiederkehrende Figuren, ihre Beziehungen und ihre alltäglichen Rollen.",
+    "Rituale erlauben Auslassen, Widerspruch und den Rückzug einer Einwilligung.",
+    "Erwachsene tragen praktische Verantwortung. Flora behält Mitsprache über ihre Beteiligung und ihren Unterstützungsbedarf.",
+    "Erinnerungszeichen bleiben schlicht und selbst gewählt. Sie ahmen keine Orden, Amulette oder kulturell gebundenen Insignien nach.",
+    "Übergänge beruhen auf vorbereiteten Alltagsschritten. Mutproben, Überraschungsprüfungen und öffentliche Bloßstellung bleiben ausgeschlossen.",
+    "Kulturell spezifische Rituale erfordern eine konkret benannte Gemeinschaft, gemeinschaftsnahe Quellen, den gegenwärtigen Kontext und dokumentierte fachliche oder gemeinschaftliche Prüfung."
+  ],
+  "stories": [
+    {
+      "id": "faden",
+      "title": "Flora und der Faden nach draußen",
+      "shortTitle": "Der rote Faden",
+      "age": "4–7 Jahre",
+      "floraAge": 8,
+      "ageNote": "Flora ist acht Jahre alt. Die jüngere Zielgruppe erlebt einen etwas älteren Handlungshorizont und erhält keine Aufforderung, den Weg selbst nachzumachen.",
+      "voice": "Warme personale Erzählung dicht an Floras Wahrnehmung.",
+      "dramaturgy": "Vorbereitung, Unterbrechung, selbst gewählte Hilfe und soziale Anerkennung an einem Tag.",
+      "premise": "Flora möchte zum ersten Mal allein den vertrauten Weg von einer ihrer beiden Wohnungen zum Gemeinschaftsgarten gehen. Sie bringt ein Säckchen mit Saatgut zum Eröffnungsessen des Gartenjahrs. Ein kurzer roter Faden am Reißverschluss ihrer Jacke verbindet Vorbereitung, Weg und Anerkennung.",
+      "desire": "Flora will das Saatgut selbstständig zum Garten bringen und dort als verlässliche Beteiligte ankommen.",
+      "resistance": "Eine Baustellenabsperrung blockiert den vereinbarten Weg. Flora hatte Selbstständigkeit zunächst mit einem Weg ohne Hilfe verbunden. Sie muss zwischen Umkehr, Warten und einem vorher vereinbarten Hilfepunkt wählen.",
+      "turningPoint": "Flora bleibt an der Absperrung stehen, nimmt drei Geräusche wahr und betrachtet ihren Plan. Sie entscheidet sich für den Hilfepunkt und legt selbst fest, bis wohin sie begleitet werden möchte.",
+      "consequence": "Flora erreicht den Garten über den sicheren Umweg. Die Gemeinschaft erkennt ihre Vorbereitung, ihre Entscheidung und ihr Hilfeholen als Bestandteile der neuen Selbstständigkeit an. Aus dem Hindernis entsteht eine neue Ritualkarte für spätere Wege.",
+      "ensemble": "Floras Alltag verteilt sich auf zwei Wohnungen im selben Quartier. Wiederkehrende Bezugspersonen, Kinder und ältere Menschen bilden ihr vertrautes Netz. Einzelne Figuren tragen keine kulturelle Repräsentationslast.",
+      "spreads": [
+        {
+          "number": 1,
+          "title": "Der rote Faden",
+          "ritualIds": [],
+          "text": "Flora findet am Reißverschluss ihrer Jacke einen kurzen roten Faden. Heute soll sie das Saatgut allein zum Garten bringen. Sie will sofort los."
+        },
+        {
+          "number": 2,
+          "title": "Der vereinbarte Weg",
+          "ritualIds": [],
+          "text": "Flora zeichnet mit ihren Bezugspersonen den bekannten Weg. Gemeinsam markieren sie zwei Orte, an denen sie warten oder Hilfe holen kann. Flora entscheidet, dass sie den Weg heute versuchen möchte."
+        },
+        {
+          "number": 3,
+          "title": "Drei Geräusche",
+          "ritualIds": ["morgen"],
+          "text": "Flora öffnet das Fenster. Sie hört einen Vogel, eine Straßenbahn und den Wasserkocher. Sie wählt das Wort „ruhig“ für den Tag und berührt dabei den roten Faden."
+        },
+        {
+          "number": 4,
+          "title": "Die Frage am Tisch",
+          "ritualIds": ["gemeinschaftstisch"],
+          "text": "Beim Frühstück stellt jede Person etwas auf den Tisch. Die Frage lautet, woran man merkt, dass man Hilfe braucht. Flora darf zuhören und später antworten."
+        },
+        {
+          "number": 5,
+          "title": "Vier Fächer für das Jahr",
+          "ritualIds": ["jahreslauf"],
+          "text": "In einer Stofftasche liegen eine Zeichnung vom kahlen Winterbaum, eine gepresste Blüte, eine Samenkapsel und ein braunes Blatt. Flora legt das neue Saatgutsäckchen dazu. Die Tasche wird im Garten weitergeführt."
+        },
+        {
+          "number": 6,
+          "title": "Allein bis zur Ecke",
+          "ritualIds": [],
+          "text": "Flora geht los. Bekannte Schaufenster und Pflastersteine markieren den Weg. Der rote Faden erscheint als feine Linie zwischen den Orientierungspunkten."
+        },
+        {
+          "number": 7,
+          "title": "Die unterbrochene Linie",
+          "ritualIds": [],
+          "text": "Die Baustellenabsperrung steht quer über dem Gehweg. Flora bleibt stehen, hört drei Geräusche und betrachtet ihren Plan. Sie entscheidet sich für den nahen Hilfepunkt."
+        },
+        {
+          "number": 8,
+          "title": "Der sichere Umweg",
+          "ritualIds": [],
+          "text": "Eine vertraute Person am Hilfepunkt zeigt Flora den ausgeschilderten Umweg. Flora bestimmt, bis zu welchem Orientierungspunkt sie Begleitung möchte. Den restlichen Weg geht sie selbst und kommt mit dem Saatgut im Garten an."
+        },
+        {
+          "number": 9,
+          "title": "Ein Schritt wird gesehen",
+          "ritualIds": ["anerkennung"],
+          "text": "Flora erzählt, was geschehen ist. Die vertrauten Menschen nennen konkrete Beobachtungen aus der Vorbereitung und aus früheren Wegen. Flora sagt, dass sie Umleitungen weiterhin mit jemandem prüfen möchte. Sie wählt eine Holzperle mit einem blauen Punkt für ihren Faden."
+        },
+        {
+          "number": 10,
+          "title": "Die Wegekarte",
+          "ritualIds": ["ritualwerkstatt"],
+          "text": "Die Kinder zeichnen eine Karte mit vier Feldern. Sie zeigen darauf Anhalten, Hören, Plan ansehen und Hilfe wählen. Die Karte kommt in die Gartenbox und kann bei späteren Wegen verändert werden."
+        },
+        {
+          "number": 11,
+          "title": "Licht und Geschichte",
+          "ritualIds": ["laternenweg", "vorlesen"],
+          "text": "Zum Beginn des Gartenjahrs trägt die Gruppe elektrische Lichter einmal um die neuen Beete. Jede Person kann die Strecke kürzen, am Gartentor warten oder ohne Begründung aussteigen. Ein Vorhaben kann ausgesprochen oder für sich behalten werden. Am Abend wählt Flora eine Geschichte. Sie und eine Bezugsperson lesen abwechselnd. Danach hängt Flora den Faden an den Haken neben dem Bett."
+        }
+      ],
+      "excerpt": "Die Baustelle war gestern noch nicht da.\n\nEin orangefarbenes Gitter stand quer über dem Gehweg. Dahinter hob eine Maschine den Asphalt an. Flora konnte den Garten sehen. Zwischen ihr und dem grünen Tor lag ein Loch.\n\nSie fasste an den roten Faden.\n\nFlora blieb stehen.\n\nZuerst hörte sie die Maschine. Dann einen Löffel in einer Tasse. Dann das Quietschen eines Fahrradreifens.\n\nAuf ihrem Plan war neben der Bäckerei ein blauer Punkt. Dort durfte sie warten. Dort durfte sie fragen.\n\nFlora ging bis zur Bäckereitür. Die vertraute Verkäuferin trat zu ihr heraus und betrachtete den Plan. Gemeinsam fanden sie das Schild mit dem Umweg.\n\n„Bis zu welcher Ecke möchtest du Begleitung?“, fragte sie.\n\nFlora zeigte auf den Briefkasten. Von dort konnte sie das Gartentor wieder sehen.\n\nAls Flora später das Saatgutsäckchen auf den Tisch legte, fragten alle nach ihrem Weg. Sie erzählte auch von dem Moment, in dem sie umkehren wollte.\n\n„Du bist stehen geblieben“, sagte ein Kind.\n\n„Du hast deinen Plan benutzt“, sagte eine ältere Person.\n\nFlora strich über die Holzperlen in der Schale. Sie nahm die kleine, auf der ein blauer Punkt gemalt war.",
+      "writingRules": [
+        "Kurze Hauptsätze tragen Bewegungsszenen; längere Sätze begleiten genaue Beobachtungen.",
+        "Der Satz „Flora bleibt stehen“ bildet das wiederkehrende Motiv und verändert seine Bedeutung.",
+        "Materialien und Handlungen tragen die Bedeutung. Abstrakte Erklärungen entfallen.",
+        "Der rote Faden erscheint sparsam und erhält keine magische Stimme.",
+        "Die Buchfassung umfasst etwa 700 bis 1.000 Wörter."
+      ],
+      "culturalBoundaries": [
+        "Der Gartenweg und seine Rituale sind neu entwickelte Formen der dargestellten Nachbarschaft.",
+        "Naturmaterialien stammen aus dem lokalen Umfeld und werden nur dort entnommen, wo dies erlaubt ist.",
+        "Die Holzperle bleibt ein schlichtes, von Flora gewähltes Erinnerungszeichen. Sie imitiert keine kulturell gebundene Insignie.",
+        "Sichtbare Vielfalt entsteht über mehrere wiederkehrende Figuren und ihre alltäglichen Rollen."
+      ]
+    },
+    {
+      "id": "ritualwerkstatt",
+      "title": "Floras Ritualwerkstatt",
+      "shortTitle": "Die Ritualwerkstatt",
+      "age": "7–10 Jahre",
+      "floraAge": 9,
+      "ageNote": "Flora ist neun Jahre alt. Ihre Werkstattfragen richten sich an Kinder, die erste institutionelle Aufgaben und eigene Ausleihentscheidungen kennenlernen.",
+      "voice": "Ich-Erzählung in Form eines Werkstatthefts mit genauer Beobachtung und leiser Komik.",
+      "dramaturgy": "Hypothese, misslungene Probe, Beobachtung und Überarbeitung über mehrere Wochen.",
+      "premise": "Eine kleine Bibliothek zieht in größere Räume. Flora entwickelt mit anderen Kindern das Eröffnungsritual. Am Eröffnungstag erhält sie zugleich ihren ersten eigenen Bibliotheksausweis.",
+      "desire": "Flora möchte einen perfekten Ablauf entwickeln, der den Umzug bedeutsam macht und ihre eigene neue Rolle als selbstständige Bibliotheksnutzerin anerkennt.",
+      "resistance": "Flora hält ein Ritual zunächst für eine genaue Abfolge, die alle Personen gleich ausführen. Ihre erste Probe überfordert Beteiligte, lässt wenig Zeit und schreibt anderen vor, was sie erzählen sollen.",
+      "turningPoint": "Nach der misslungenen Generalprobe zerlegt die Gruppe den Ablauf in Tätigkeitskarten. Die Karten bieten verschiedene Beteiligungsformen und erlauben das Auslassen. Flora nimmt zum ersten Mal selbst die Karte „Zuhören“.",
+      "consequence": "Der Lichtweg zwischen alter und neuer Bibliothek wird zu einer kurzen, veränderbaren Eröffnung. Floras Bibliotheksausweis markiert beobachtete Fähigkeiten. Das Werkstattheft dokumentiert anschließend die tatsächliche Wirkung des Rituals.",
+      "ensemble": "Kinder, Bibliotheksmitarbeitende, Bezugspersonen und regelmäßige Gäste tragen die Werkstatt. Vorlesen, Zuhören, Bilderlesen, Gebärden, Audio und gemeinsames Entziffern erscheinen als gleichwertige Zugänge zur Bibliothek.",
+      "spreads": [
+        {
+          "number": 1,
+          "title": "Sieben feste Schritte",
+          "ritualIds": [],
+          "text": "Die Bibliothek zieht in größere Räume. Flora erhält die Aufgabe, mit anderen Kindern eine Eröffnung zu entwerfen. In ihr Heft schreibt sie, ein echtes Ritual brauche sieben feste Schritte."
+        },
+        {
+          "number": 2,
+          "title": "Beobachtung am Morgen",
+          "ritualIds": ["morgen"],
+          "text": "Flora beginnt täglich mit einem Werkstattversuch. Sie öffnet das Fenster, notiert drei Wahrnehmungen und zeichnet, was sie heute braucht. Ein anderes Kind verwendet Farben. Flora ergänzt im Heft, dass dieselbe Funktion verschiedene Formen haben kann."
+        },
+        {
+          "number": 3,
+          "title": "Die Pflichtantwort",
+          "ritualIds": ["gemeinschaftstisch"],
+          "text": "Beim Probefrühstück verlangt Flora von allen dieselbe Antwort. Eine Person hat wenig Zeit, eine andere möchte die Frage auslassen. Das Gespräch stockt. Flora streicht die Pflichtantwort aus ihrem Ablauf."
+        },
+        {
+          "number": 4,
+          "title": "Das Jahresarchiv",
+          "ritualIds": ["jahreslauf"],
+          "text": "In der alten Bibliothek finden die Kinder eine Schachtel mit vier Fächern. Darin liegen Zeichnungen, Rückgabezettel, gepresste Blätter und notierte Geräusche aus verschiedenen Jahreszeiten. Sie wählen gemeinsam, was öffentlich gezeigt werden darf."
+        },
+        {
+          "number": 5,
+          "title": "Lesen mit verteilten Rollen",
+          "ritualIds": ["vorlesen"],
+          "text": "Flora übt zu Hause eine Passage. Sie liest schnell und übernimmt auch die Sätze der anderen Person. Beim zweiten Versuch werden die Rollen vorher verteilt. Pausen und Nachfragen erhalten einen festen Platz."
+        },
+        {
+          "number": 6,
+          "title": "Die misslungene Probe",
+          "ritualIds": [],
+          "text": "Die Generalprobe dauert zu lange. Ein jüngeres Kind verlässt den Kreis, eine Person möchte ihre Erinnerung nicht vorgelesen haben, ein elektrisches Licht funktioniert nicht. Flora schließt das Heft."
+        },
+        {
+          "number": 7,
+          "title": "Karten für verschiedene Beteiligungen",
+          "ritualIds": ["ritualwerkstatt"],
+          "text": "Die Beteiligten zerlegen den Ablauf in Karten. Auf den Karten stehen Tätigkeiten wie tragen, sprechen, zeichnen, zuhören und auslassen. Jede Person wählt eine mögliche Beteiligung. Flora dokumentiert Zweck und Wirkung jeder Karte."
+        },
+        {
+          "number": 8,
+          "title": "Der Weg in die neue Bibliothek",
+          "ritualIds": ["laternenweg"],
+          "text": "Am Eröffnungsabend wird ein Buch zusammen mit sicheren Lichtern von der alten zur neuen Bibliothek getragen. Der gemeinsame Ortswechsel bildet den konkreten Anlass. Jede Person kann nur einen Teil der Strecke gehen, an einem vereinbarten Ort warten oder ohne Begründung aussteigen. Einige erzählen eine Erinnerung, andere gehen schweigend mit."
+        },
+        {
+          "number": 9,
+          "title": "Der eigene Ausweis",
+          "ritualIds": ["anerkennung"],
+          "text": "In der neuen Bibliothek nennen die Beteiligten beobachtete Lesefähigkeiten Floras. Sie kann Bücher auswählen, Ausleihfristen beachten, unbekannte Wörter erfragen und eigene Grenzen benennen. Flora sagt, dass sie beim Finden neuer Sachgebiete Unterstützung möchte. Sie wählt ein Lesezeichen aus einer alten Katalogkarte und erhält ihren Ausweis."
+        },
+        {
+          "number": 10,
+          "title": "Der Eintrag nach der Eröffnung",
+          "ritualIds": [],
+          "text": "Am gemeinsamen Eröffnungstisch liegen die Ritualkarten aus. Die Gäste stellen neue Kombinationen zusammen. Flora trägt im Heft ein, welche Karten verwendet wurden, wer ausgesetzt hat und welche Änderung für das nächste Mal nötig ist."
+        }
+      ],
+      "excerpt": "Mein Eröffnungsritual hatte sieben Schritte, zwei Ersatzschritte und einen Notfallplan für Regen.\n\nBeim Probefrühstück stellte ich die Kerze in die Mitte. Dann las ich meine Frage vor.\n\n„Welche Erinnerung an die alte Bibliothek möchtest du für immer behalten?“\n\nDie Person neben mir sah auf die Uhr. Ein Kind nahm die Fragekarte und legte sie mit der Schrift nach unten. Jemand sagte, die eigene Erinnerung gehöre in kein öffentliches Buch.\n\nIn meinem Ablauf stand dafür nichts.\n\nIch klopfte mit dem Löffel an mein Glas. Das war Schritt drei. Niemand hörte zu, weil das jüngste Kind gerade unter dem Tisch nach seinem Schuh suchte.\n\nSpäter schrieb ich in mein Heft.\n\nBeobachtung 14. Eine Kerze erzeugt noch kein Zuhören.\n\nBeobachtung 15. Eine gute Frage kann zur falschen Zeit gestellt werden.\n\nIch zeichnete neben jeden Schritt eine kleine Tür. Neben manche Türen setzte ich einen offenen Ausgang.\n\nBei der zweiten Probe durfte jede Person eine Karte wählen. Tragen. Sprechen. Zeichnen. Zuhören. Auslassen.\n\nDas Kind ohne Schuh nahm Tragen. Die eilige Person nahm Auslassen. Ich nahm Zuhören, obwohl ich dafür zuerst keine Karte vorgesehen hatte.",
+      "writingRules": [
+        "Klare Beobachtungssätze wechseln mit knappen Randnotizen und korrigierten Hypothesen.",
+        "Komik entsteht aus Floras Genauigkeit und aus widerspenstigem Alltag.",
+        "Flora darf sich irren. Die Erzählung kommentiert den Fehler sachlich und ohne Bloßstellung.",
+        "Wiederkehrende Begriffe wie Versuch, Beobachtung und Änderung strukturieren den Text.",
+        "Die Buchfassung umfasst etwa 1.300 bis 1.700 Wörter."
+      ],
+      "culturalBoundaries": [
+        "Der Bibliotheksumzug und seine Eröffnung sind neu entwickelte lokale Formen.",
+        "Erinnerungen werden nur mit Zustimmung aufgenommen und können später entfernt werden.",
+        "Ausdrucksformen werden keiner Herkunftsgruppe zugeordnet.",
+        "Die Werkstatt beschreibt kulturell spezifische Rituale nur nach dokumentierter Recherche und Prüfung. Sie lädt nicht zu deren Aufführung ein."
+      ]
+    },
+    {
+      "id": "sieben-tueren",
+      "title": "Sieben Türen für Flora",
+      "shortTitle": "Sieben Türen",
+      "age": "9–12 Jahre",
+      "floraAge": 10,
+      "ageNote": "Flora ist zehn Jahre alt. Die Zielgruppe kann den Konflikt um Einwilligung, Erinnerung und begrenzte Verantwortung aus unterschiedlichen Alterspositionen lesen.",
+      "voice": "Poetisch reduzierte personale Erzählung mit einzelnen freigegebenen Stimmen aus der Nachbarschaft.",
+      "dramaturgy": "Festhalten, Widerspruch, Abschied und Verlagerung innerhalb der letzten Woche eines gemeinschaftlich genutzten Raums.",
+      "premise": "Die gemeinschaftlich genutzte Waschküche eines Wohnblocks muss innerhalb einer Woche geräumt werden. Flora will den Raum samt seinen Erinnerungen bewahren. Sie zeichnet sieben Türen in ihr Heft und versucht, hinter jeder Tür einen Teil des Orts zu sichern.",
+      "desire": "Flora möchte die Waschküche in ihrer bisherigen Form erhalten und alle Erinnerungen in einem gemeinsamen Archiv festhalten.",
+      "resistance": "Der Raum kann nicht weiter genutzt werden. Die Beteiligten verbinden unterschiedliche Erfahrungen mit ihm. Manche Erinnerungen dürfen aufgenommen werden, andere bleiben privat. Möbel, Tätigkeiten und Gruppen passen in keinen einzelnen Ersatzraum.",
+      "turningPoint": "Eine Person zieht ihre Einwilligung zu einer Aufnahme zurück. Flora löscht die Datei gemeinsam mit ihr. Danach erkennt Flora auf einem Stadtplan, dass die Funktionen der Waschküche an mehreren Orten weitergeführt werden können.",
+      "consequence": "Ein Laternenweg verbindet den alten Raum mit den künftigen Orten. Die Gemeinschaft anerkennt Floras Sorgfalt und ihre Fähigkeit zur Korrektur. Flora übernimmt auf eigenen Wunsch eine begrenzte Aufgabe für eine mobile Ritualbox. Die siebte Tür wird als transportable Markierung eines zeitweiligen gemeinsamen Raums gebaut.",
+      "ensemble": "Die Waschküche wird von einer Nachbarschaft genutzt, deren Beziehungen über Haushalts- und Verwandtschaftsgrenzen hinausgehen. Manche Personen trauern um den Ort, andere begrüßen die Veränderung oder bleiben unentschieden.",
+      "spreads": [
+        {
+          "number": 1,
+          "title": "Die Kündigung unter der Tür",
+          "ritualIds": [],
+          "text": "Unter der Tür der Waschküche liegt die Kündigung. In einer Woche muss der Raum leer sein. Flora zeichnet sieben Türen in ihr Heft und schreibt hinter die letzte Tür das Wort „Bleiben“."
+        },
+        {
+          "number": 2,
+          "title": "Der Wunsch am Fenster",
+          "ritualIds": ["morgen"],
+          "text": "Flora öffnet ihr Fenster. Sie hört einen Bohrer, einen Bus und Geschirr aus einer Nachbarwohnung. Ihr Wunsch für den Tag lautet, dass alles an seinem Platz bleiben soll."
+        },
+        {
+          "number": 3,
+          "title": "Das letzte große Frühstück",
+          "ritualIds": ["gemeinschaftstisch"],
+          "text": "Beim letzten großen Frühstück bringt jede Person etwas mit. Flora fragt nach der wichtigsten Erinnerung an den Raum. Die Antworten widersprechen einander. Eine Person möchte keine Erinnerung teilen."
+        },
+        {
+          "number": 4,
+          "title": "Der Jahresschrank",
+          "ritualIds": ["jahreslauf"],
+          "text": "Flora öffnet den Jahresschrank. Darin liegen eine winterliche Reparaturliste, Frühlingszeichnungen, ein sommerlicher Ventilatorzettel und getrocknete Herbstblätter. Einige Dinge dürfen ins neue Archiv, andere werden ihren Eigentümerinnen und Eigentümern zurückgegeben."
+        },
+        {
+          "number": 5,
+          "title": "Die gelöschte Aufnahme",
+          "ritualIds": [],
+          "text": "Flora nimmt mit einem Aufnahmegerät Erinnerungen auf. Eine Person bittet sie später, eine Aufnahme zu löschen. Flora ist enttäuscht und löscht sie gemeinsam mit der Person. Auf die Archivbox schreibt sie eine Regel für Zustimmung und Rücknahme."
+        },
+        {
+          "number": 6,
+          "title": "Mehrere neue Orte",
+          "ritualIds": [],
+          "text": "Floras erster Erhaltungsplan scheitert. Möbel passen in keinen Ersatzraum, und verschiedene Gruppen brauchen verschiedene Orte. Auf einem Stadtplan erkennt Flora, dass die Funktionen der Waschküche verteilt weitergeführt werden können."
+        },
+        {
+          "number": 7,
+          "title": "Der Weg zu den neuen Orten",
+          "ritualIds": ["laternenweg"],
+          "text": "Am letzten Abend tragen die Beteiligten sichere Lichter von der Waschküche zu den künftigen Orten. Der Weg dient dem Abschied vom Raum. Jede Person kann die Strecke kürzen, an einem vereinbarten Ort warten oder ohne Begründung aussteigen. Sprechen und Schweigen bleiben frei wählbar."
+        },
+        {
+          "number": 8,
+          "title": "Die letzte Geschichte im Raum",
+          "ritualIds": ["vorlesen"],
+          "text": "Zurück im leeren Raum lesen mehrere Personen eine kurze Geschichte. Sie besteht ausschließlich aus Sätzen, deren Veröffentlichung vereinbart wurde. Flora liest den letzten Abschnitt und schließt danach den leeren Jahresschrank."
+        },
+        {
+          "number": 9,
+          "title": "Eine begrenzte Verantwortung",
+          "ritualIds": ["anerkennung"],
+          "text": "Die Gemeinschaft benennt Floras beobachtete Fähigkeiten. Sie hat um Zustimmung gebeten, eine Rücknahme respektiert, Gegenstände zurückgebracht und ihren Plan verändert. Flora übernimmt auf eigenen Wunsch die Betreuung der mobilen Box an einem Termin im Monat. Für Kalender, Schlüssel und schwere Transporte fordert sie Unterstützung ein. Die Absprache wird auf der Innenseite der Box dokumentiert und bleibt veränderbar."
+        },
+        {
+          "number": 10,
+          "title": "Die transportable Tür",
+          "ritualIds": ["ritualwerkstatt"],
+          "text": "Zwei leichte Stäbe und ein vorhandenes Stoffstück bilden eine transportable Tür. Dahinter stehen Ritualkarten, der Jahresschrank in verkleinerter Form und freie Fächer. Beim ersten Termin in einem neuen Raum entwickelt die Gruppe ein Ritual für Regentage. Flora ersetzt in ihrem Heft das Wort „Bleiben“ durch eine Karte mit den neuen Orten."
+        }
+      ],
+      "excerpt": "In der Waschküche standen nur noch der Tisch und der leere Schrank.\n\nFlora hielt das Aufnahmegerät in beiden Händen. Am Vormittag hatte eine Nachbarin erzählt, wie sie hier während eines heißen Sommers mit anderen Menschen bis spät in die Nacht gesessen hatte. Jetzt wollte sie die Aufnahme zurück.\n\n„Auch den Satz mit dem Ventilator?“, fragte Flora.\n\n„Auch den.“\n\nFlora suchte die Datei. Die Nachbarin sah zu, bis der Bildschirm wieder leer war.\n\nAuf der Archivbox klebten bereits vier Regeln. Flora nahm einen breiten Stift und schrieb eine fünfte dazu. Eine Erinnerung kann zurückgenommen werden.\n\nSpäter legte sie den Stadtplan auf den Tisch. Der Lesekreis sollte künftig in der Bibliothek stattfinden. Für das gemeinsame Frühstück gab es einen Raum im Erdgeschoss des nächsten Hauses. Die Reparaturgruppe hatte eine Werkbank in einer Garage angeboten bekommen.\n\nKeiner dieser Orte war die Waschküche.\n\nFlora zeichnete zwischen ihnen Linien. An jede Linie setzte sie eine kleine Tür.\n\nAm Abend trug die Nachbarin ein Licht bis zur Bibliothek. Sie sagte unterwegs nichts. Flora ging neben ihr und fragte nicht nach der gelöschten Geschichte.",
+      "writingRules": [
+        "Räume, Geräusche und gebrauchte Gegenstände tragen die emotionale Ebene.",
+        "Die sieben Türen erscheinen als architektonisches Motiv und erhalten keine übernatürliche Erklärung.",
+        "Die Erzählung lässt widersprüchliche Haltungen nebeneinander stehen.",
+        "Poetische Bilder bleiben an konkrete Materialien gebunden.",
+        "Direkte Rede wird sparsam verwendet und setzt eigenständige Stimmen.",
+        "Die Buchfassung umfasst etwa 2.000 bis 2.600 Wörter."
+      ],
+      "culturalBoundaries": [
+        "Der Abschiedsweg und die mobile Werkstatt sind neu entwickelte Formen der dargestellten Nachbarschaft.",
+        "Erinnerungen werden mit dokumentierter Zustimmung verwendet. Eine Rücknahme bleibt jederzeit möglich.",
+        "Widersprüchliche Beziehungen zum Raum werden sichtbar. Die Gemeinschaft erhält keine einheitliche kulturelle Identität.",
+        "Die transportable Tür verwendet alltägliche Materialien und keine identitätsgebundenen Muster oder zeremoniellen Gegenstände."
+      ]
+    }
+  ]
+}

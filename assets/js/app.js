@@ -1,8 +1,14 @@
-const DATA_URL = "./data/books.json";
+const DATA_URLS = {
+  books: "./data/books.json",
+  stories: "./data/stories.json",
+  rituals: "./data/rituals.json",
+};
 
 const views = {
   shelf: document.querySelector("#shelf-view"),
   book: document.querySelector("#reader-view"),
+  stories: document.querySelector("#stories-view"),
+  rituals: document.querySelector("#rituals-view"),
   gallery: document.querySelector("#gallery-view"),
   error: document.querySelector("#error-view"),
 };
@@ -15,6 +21,9 @@ const elements = {
   previousPage: document.querySelector("#previous-page"),
   nextPage: document.querySelector("#next-page"),
   pagePosition: document.querySelector("#page-position"),
+  storyGallery: document.querySelector("#story-gallery"),
+  ritualDefinition: document.querySelector("#ritual-definition"),
+  ritualContent: document.querySelector("#ritual-content"),
   galleryFilter: document.querySelector("#gallery-filter"),
   galleryGrid: document.querySelector("#gallery-grid"),
   dialog: document.querySelector("#image-dialog"),
@@ -26,7 +35,9 @@ const elements = {
 };
 
 const state = {
-  data: null,
+  booksData: null,
+  storiesData: null,
+  ritualsData: null,
   books: new Map(),
   stations: new Map(),
 };
@@ -62,34 +73,48 @@ function showView(name) {
 }
 
 function renderTags(values) {
-  return values.map((value) => `<span class="tag">${escapeHtml(value)}</span>`).join("");
+  return values
+    .filter(Boolean)
+    .map((value) => `<span class="tag">${escapeHtml(value)}</span>`)
+    .join("");
+}
+
+function renderParagraphs(text) {
+  return String(text)
+    .split(/\n\s*\n/)
+    .filter(Boolean)
+    .map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`)
+    .join("");
 }
 
 function renderShelf() {
   document.body.dataset.bookTheme = "neutral";
-  elements.bookshelf.innerHTML = state.data.books
+  elements.bookshelf.innerHTML = state.booksData.books
     .map(
       (book) => `
         <article class="book-card">
-          <button
-            class="book-card__cover-button"
-            type="button"
-            data-open-book="${escapeHtml(book.id)}"
-            aria-label="${escapeHtml(book.title)} öffnen"
+          <a
+            class="book-card__link"
+            href="#/book/${escapeHtml(book.id)}/cover"
+            aria-labelledby="book-title-${escapeHtml(book.id)}"
+            title="${escapeHtml(book.title)} öffnen"
           >
-            <img class="book-card__cover" src="${escapeHtml(book.cover)}" alt="${escapeHtml(book.coverAlt)}" loading="lazy" decoding="async" />
-          </button>
-          <div class="book-card__body">
-            <div class="book-card__meta">${renderTags([book.age, book.visualStyle])}</div>
-            <h2>${escapeHtml(book.title)}</h2>
-            <p>${escapeHtml(book.description)}</p>
-            <p class="book-card__excerpt">„${escapeHtml(book.excerpt)}“</p>
-            <div class="button-row">
-              <button class="button button--primary" type="button" data-open-book="${escapeHtml(book.id)}">
-                Buch öffnen <span aria-hidden="true">→</span>
-              </button>
+            <span class="book-card__cover-frame">
+              <img class="book-card__cover" src="${escapeHtml(book.cover)}" alt="${escapeHtml(book.coverAlt)}" loading="lazy" decoding="async" />
+            </span>
+            <div class="book-card__body">
+              <p class="book-card__variant">${escapeHtml(book.variantLabel)}</p>
+              <dl class="book-card__facts">
+                <div class="book-card__fact"><dt>Alter</dt><dd>Lesealter ${escapeHtml(book.targetAge || book.age)} · Flora ${escapeHtml(book.floraAge)} Jahre</dd></div>
+                <div class="book-card__fact"><dt>Technik</dt><dd>${escapeHtml(book.visualStyle)}</dd></div>
+                <div class="book-card__fact"><dt>Erzählstimme</dt><dd>${escapeHtml(book.narrativeVoice)}</dd></div>
+              </dl>
+              <h2 id="book-title-${escapeHtml(book.id)}">${escapeHtml(book.shortTitle)}</h2>
+              <span class="book-card__description">${escapeHtml(book.description)}</span>
+              <span class="book-card__excerpt">„${escapeHtml(book.excerpt)}“</span>
+              <span class="book-card__cta">Buch öffnen <span aria-hidden="true">→</span></span>
             </div>
-          </div>
+          </a>
         </article>
       `,
     )
@@ -114,7 +139,7 @@ function renderReader(bookId, requestedItemId = "cover") {
   const item = items[index];
 
   document.body.dataset.bookTheme = book.theme;
-  elements.readerKicker.textContent = `${book.age} · ${book.visualStyle}`;
+  elements.readerKicker.textContent = `${book.variantLabel} · Lesealter ${book.targetAge || book.age} · Flora ${book.floraAge} Jahre`;
   elements.readerTitle.textContent = book.title;
 
   if (item.type === "cover") {
@@ -122,7 +147,7 @@ function renderReader(bookId, requestedItemId = "cover") {
       <div class="cover-stage">
         <img class="cover-stage__image" src="${escapeHtml(book.cover)}" alt="${escapeHtml(book.coverAlt)}" decoding="async" />
         <div class="cover-stage__copy">
-          <div class="book-meta">${renderTags([book.age, book.visualStyle, book.writingStyle])}</div>
+          <div class="book-meta">${renderTags([book.age, book.visualStyle, book.narrativeVoice])}</div>
           <h2>${escapeHtml(book.title)}</h2>
           <p class="cover-stage__description">${escapeHtml(book.description)}</p>
           <p class="book-card__excerpt">„${escapeHtml(book.excerpt)}“</p>
@@ -140,6 +165,7 @@ function renderReader(bookId, requestedItemId = "cover") {
             >
               Cover groß ansehen
             </button>
+            <a class="text-link" href="#/stories">Vollständigen Geschichtenpfad lesen</a>
           </div>
         </div>
       </div>
@@ -187,8 +213,176 @@ function renderReader(bookId, requestedItemId = "cover") {
   showView("book");
 }
 
+function renderStories() {
+  document.body.dataset.bookTheme = "neutral";
+  elements.storyGallery.innerHTML = state.storiesData.stories
+    .map((story) => {
+      const book = state.books.get(story.id);
+      const preview = story.excerpt.split(/\n\s*\n/).slice(0, 2).join("\n\n");
+      return `
+        <article class="story-card">
+          <div class="story-card__summary">
+            <p class="eyebrow">${escapeHtml(book.variantLabel)}</p>
+            <h2>${escapeHtml(story.title)}</h2>
+            <p class="story-card__premise">${escapeHtml(story.premise)}</p>
+            <dl class="story-card__axis">
+              <div><dt>Floras Wunsch</dt><dd>${escapeHtml(story.desire)}</dd></div>
+              <div><dt>Widerstand</dt><dd>${escapeHtml(story.resistance)}</dd></div>
+              <div><dt>Wendepunkt</dt><dd>${escapeHtml(story.turningPoint)}</dd></div>
+              <div><dt>Folge</dt><dd>${escapeHtml(story.consequence)}</dd></div>
+            </dl>
+          </div>
+          <div class="story-card__detail">
+            <div class="book-meta">${renderTags([`Lesealter ${story.age}`, `Flora ${story.floraAge} Jahre`, story.voice])}</div>
+            <div class="story-card__sample">
+              <h3>Leseprobe</h3>
+              ${renderParagraphs(preview)}
+            </div>
+            <details>
+              <summary>Vollständige Leseprobe</summary>
+              <div class="reading-sample">${renderParagraphs(story.excerpt)}</div>
+            </details>
+            <details>
+              <summary>Alle ${story.spreads.length} Doppelseiten</summary>
+              <ol class="beat-list">
+                ${story.spreads
+                  .map(
+                    (spread) => `
+                      <li>
+                        <div>
+                          <h3>${escapeHtml(spread.title)}</h3>
+                          ${spread.ritualIds.length ? `<div class="book-meta">${renderTags(spread.ritualIds.map((id) => state.stations.get(id)?.label || id))}</div>` : ""}
+                          <p>${escapeHtml(spread.text)}</p>
+                        </div>
+                      </li>
+                    `,
+                  )
+                  .join("")}
+              </ol>
+            </details>
+            <details>
+              <summary>Schreibregeln und kulturelle Grenzen</summary>
+              <h3>Schreibregeln</h3>
+              <ul>${story.writingRules.map((rule) => `<li>${escapeHtml(rule)}</li>`).join("")}</ul>
+              <h3>Kulturelle Grenzen</h3>
+              <ul>${story.culturalBoundaries.map((rule) => `<li>${escapeHtml(rule)}</li>`).join("")}</ul>
+            </details>
+            <a class="text-link" href="#/book/${escapeHtml(story.id)}/cover">Zum bebilderten Buch</a>
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+  showView("stories");
+}
+
+function renderRituals() {
+  document.body.dataset.bookTheme = "neutral";
+  const data = state.ritualsData;
+  elements.ritualDefinition.textContent = data.definition;
+  elements.ritualContent.innerHTML = `
+    <div class="ritual-layout">
+      <section class="ritual-section ritual-panel" aria-labelledby="child-definition-title">
+        <h2 id="child-definition-title">Für Kinder erklärt</h2>
+        <p>${escapeHtml(data.childDefinition)}</p>
+        <p><strong>Wichtige Grenze:</strong> ${escapeHtml(data.qualification)}</p>
+      </section>
+      <section class="ritual-section" aria-labelledby="distinction-title">
+        <h2 id="distinction-title">Gewohnheit, Routine, Ritual, Tradition und Zeremonie</h2>
+        <dl class="ritual-table">
+          ${data.distinctions
+            .map(
+              (item) => `
+                <div>
+                  <dt>${escapeHtml(item.term)}</dt>
+                  <dd>${escapeHtml(item.description)}</dd>
+                  <dd><em>${escapeHtml(item.example)}</em></dd>
+                </div>
+              `,
+            )
+            .join("")}
+        </dl>
+      </section>
+      <section class="ritual-section" aria-labelledby="types-title">
+        <h2 id="types-title">Ritualtypen</h2>
+        <p>Die Gruppen überlappen. Ein Laternenweg kann zugleich jahreszeitlich, gemeinschaftlich und ein Übergang sein.</p>
+        <div class="ritual-grid">
+          ${data.types
+            .map(
+              (type) => `
+                <article class="ritual-panel">
+                  <h3>${escapeHtml(type.name)}</h3>
+                  <p>${escapeHtml(type.function)}</p>
+                  <p><strong>Beispiele:</strong> ${escapeHtml(type.examples)}</p>
+                </article>
+              `,
+            )
+            .join("")}
+        </div>
+      </section>
+      <section class="ritual-section" aria-labelledby="dimensions-title">
+        <h2 id="dimensions-title">Sechs zusätzliche Einordnungsachsen</h2>
+        <ul>${data.dimensions.map((dimension) => `<li>${escapeHtml(dimension)}</li>`).join("")}</ul>
+      </section>
+      <section class="ritual-section" aria-labelledby="protocols-title">
+        <h2 id="protocols-title">Sieben ausgearbeitete Ritualprotokolle</h2>
+        <p>Jede Form nennt Anlass, Ablauf, Wahlmöglichkeiten und einen eindeutigen Ausstieg. Sie kann an die beteiligten Menschen und den konkreten Ort angepasst werden.</p>
+        <div class="ritual-grid">
+          ${data.stationProtocols
+            .map(
+              (protocol) => `
+                <article class="ritual-panel">
+                  <p class="eyebrow">${escapeHtml(state.stations.get(protocol.id)?.label || protocol.id)}</p>
+                  <h3>${escapeHtml(protocol.name)}</h3>
+                  <p>${escapeHtml(protocol.occasion)}</p>
+                  <ol>${protocol.steps.map((step) => `<li>${escapeHtml(step)}</li>`).join("")}</ol>
+                  <p><strong>Wahl:</strong> ${escapeHtml(protocol.choice)}</p>
+                  <p><strong>Ausstieg:</strong> ${escapeHtml(protocol.exit)}</p>
+                </article>
+              `,
+            )
+            .join("")}
+        </div>
+      </section>
+      <section class="ritual-section" aria-labelledby="cover-rituals-title">
+        <h2 id="cover-rituals-title">Welche Rituale zeigt das neue Cover?</h2>
+        <p>Die Zuordnung interpretiert sichtbare Motive im Zusammenhang mit den ausgearbeiteten Geschichten.</p>
+        <div class="ritual-grid">
+          ${data.coverMotifs
+            .map(
+              (item) => `
+                <article class="ritual-panel">
+                  <h3>${escapeHtml(item.motif)}</h3>
+                  <p>${escapeHtml(item.action)}</p>
+                  <p><strong>${escapeHtml(item.classification)}</strong></p>
+                  <p>${escapeHtml(item.meaning)}</p>
+                </article>
+              `,
+            )
+            .join("")}
+        </div>
+      </section>
+      <section class="ritual-section ritual-panel" aria-labelledby="cultural-boundary-title">
+        <h2 id="cultural-boundary-title">Kulturell gebundene Rituale</h2>
+        <p>${escapeHtml(data.culturalBoundary)}</p>
+      </section>
+      <section class="ritual-section" aria-labelledby="sources-title">
+        <h2 id="sources-title">Fachliche Quellen</h2>
+        <ul class="source-list">
+          ${data.sources
+            .map(
+              (source) => `<li><a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer">${escapeHtml(source.label)}</a></li>`,
+            )
+            .join("")}
+        </ul>
+      </section>
+    </div>
+  `;
+  showView("rituals");
+}
+
 function galleryAssets() {
-  return state.data.books.flatMap((book) => [
+  return state.booksData.books.flatMap((book) => [
     {
       book,
       id: "cover",
@@ -227,7 +421,7 @@ function renderGallery(filter = elements.galleryFilter.value || "all") {
             <img class="asset-card__image" src="${escapeHtml(asset.image)}" alt="${escapeHtml(asset.alt)}" loading="lazy" decoding="async" />
           </button>
           <div class="asset-card__body">
-            <div class="book-meta">${renderTags([asset.book.visualStyle])}</div>
+            <div class="book-meta">${renderTags([asset.book.variantLabel, asset.book.visualStyle])}</div>
             <h2>${escapeHtml(asset.title)}</h2>
             <p>${escapeHtml(asset.book.title)}</p>
             <a class="text-link" href="#/book/${escapeHtml(asset.book.id)}/${escapeHtml(asset.id)}">Im Buch öffnen</a>
@@ -240,9 +434,11 @@ function renderGallery(filter = elements.galleryFilter.value || "all") {
 }
 
 function renderRoute() {
-  if (!state.data) return;
+  if (!state.booksData) return;
   const [view = "shelf", first, second] = routeParts();
   if (view === "book") renderReader(first, second || "cover");
+  else if (view === "stories") renderStories();
+  else if (view === "rituals") renderRituals();
   else if (view === "gallery") renderGallery();
   else if (view === "shelf") renderShelf();
   else {
@@ -262,18 +458,16 @@ function openImage(trigger) {
 }
 
 function initialiseControls() {
-  state.data.books.forEach((book) => {
-    elements.galleryFilter.add(new Option(book.visualStyle, book.id));
+  state.booksData.books.forEach((book) => {
+    elements.galleryFilter.add(new Option(`${book.variantLabel} · ${book.visualStyle}`, book.id));
   });
 }
 
 function bindEvents() {
   window.addEventListener("hashchange", renderRoute);
   document.addEventListener("click", (event) => {
-    const bookTrigger = event.target.closest("[data-open-book]");
     const imageTrigger = event.target.closest("[data-open-image]");
     const nextTrigger = event.target.closest("[data-reader-next]");
-    if (bookTrigger) navigate(`book/${bookTrigger.dataset.openBook}/cover`);
     if (imageTrigger) openImage(imageTrigger);
     if (nextTrigger && elements.nextPage.dataset.destination) navigate(elements.nextPage.dataset.destination);
   });
@@ -296,18 +490,24 @@ function bindEvents() {
   });
 }
 
+async function fetchJson(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
+  return response.json();
+}
+
 async function initialise() {
   bindEvents();
   try {
-    const response = await fetch(DATA_URL);
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    state.data = await response.json();
-    state.books = new Map(state.data.books.map((book) => [book.id, book]));
-    state.stations = new Map(state.data.stations.map((station) => [station.id, station]));
+    [state.booksData, state.storiesData, state.ritualsData] = await Promise.all(
+      Object.values(DATA_URLS).map(fetchJson),
+    );
+    state.books = new Map(state.booksData.books.map((book) => [book.id, book]));
+    state.stations = new Map(state.booksData.stations.map((station) => [station.id, station]));
     initialiseControls();
     renderRoute();
   } catch (error) {
-    console.error("Book data could not be loaded.", error);
+    console.error("Project data could not be loaded.", error);
     showView("error");
   }
 }

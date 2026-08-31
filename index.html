@@ -17,15 +17,30 @@
 
     <header class="app-header">
       <a class="brand" href="#/shelf" aria-label="Floras Rituale, zum Buchregal">
-        <span class="brand__mark" aria-hidden="true">F</span>
-        <span>
-          <span class="brand__title">Floras Rituale</span>
-          <span class="brand__subtitle">Kinderbuchwerkstatt</span>
-        </span>
+        <svg class="brand__wordmark" viewBox="0 0 166 70" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5">
+            <path d="M4 5v24M4 5l15-1M4 16h12" />
+            <path d="M28 4v25h14" />
+            <path d="M57 4c-7 0-10 5-10 13s3 12 10 12 10-5 10-13S64 4 57 4Z" />
+            <path d="M77 29V5h9c6 0 9 3 9 7s-3 7-9 7h-9M87 19l10 10" />
+            <path d="M103 29l9-25 10 25M107 19h11" />
+            <path d="M148 7c-3-3-12-4-15 1-4 7 14 7 14 14 0 5-9 9-16 4" />
+            <path d="M4 65V41h9c6 0 9 3 9 7s-3 7-9 7H4M14 55l10 10" />
+            <path d="M33 41v24" />
+            <path d="M43 41h20M53 41v24" />
+            <path d="M70 41v16c0 6 3 9 8 9s8-3 8-9V41" />
+            <path d="M92 65l9-25 10 25M96 56h11" />
+            <path d="M119 41v24h14" />
+            <path d="M142 41v24M142 41h17M142 52h14M142 65h18" />
+          </g>
+        </svg>
+        <span class="brand__subtitle">Kinderbuchwerkstatt</span>
       </a>
 
       <nav class="primary-nav" aria-label="Hauptnavigation">
         <a href="#/shelf" data-nav="shelf">Bücher</a>
+        <a href="#/stories" data-nav="stories">Geschichten</a>
+        <a href="#/rituals" data-nav="rituals">Rituale</a>
         <a href="#/gallery" data-nav="gallery">Bilder</a>
       </nav>
     </header>
@@ -35,11 +50,32 @@
         <div class="hero">
           <h1 id="shelf-title">Welche Flora trägt die Geschichte?</h1>
           <p class="hero__lead">
-            Öffne ein Buch und blättere durch zwei ausgearbeitete Doppelseiten.
-            Jede Variante verbindet eine eigene Bildsprache mit einer eigenen Erzählstimme.
+            Drei Buchpfade verbinden ein eigenes Lesealter, eine Bildsprache und eine Erzählstimme.
+            Öffne eine Variante, blättere durch die Bildproben und lies die vollständige Handlungsarchitektur.
           </p>
         </div>
         <div class="bookshelf" id="bookshelf" aria-live="polite"></div>
+      </section>
+
+      <section class="view stories-view" id="stories-view" aria-labelledby="stories-title" hidden>
+        <div class="hero">
+          <p class="eyebrow">Drei literarische Wege</p>
+          <h1 id="stories-title">Geschichten zum Weiterdenken</h1>
+          <p class="hero__lead">
+            Jede Geschichte besitzt einen eigenen Konflikt, eine vollständige Doppelseitenfolge und eine Leseprobe.
+            Die ausführlichen Abläufe bleiben einklappbar, damit die Seite ruhig lesbar bleibt.
+          </p>
+        </div>
+        <div class="story-gallery" id="story-gallery"></div>
+      </section>
+
+      <section class="view rituals-view" id="rituals-view" aria-labelledby="rituals-title" hidden>
+        <div class="hero">
+          <p class="eyebrow">Begriff und Arbeitsordnung</p>
+          <h1 id="rituals-title">Was macht eine Handlung zum Ritual?</h1>
+          <p class="hero__lead" id="ritual-definition"></p>
+        </div>
+        <div id="ritual-content"></div>
       </section>
 
       <section class="view reader-view" id="reader-view" aria-labelledby="reader-title" hidden>
@@ -53,7 +89,7 @@
 
         <article class="book-stage" id="book-stage" aria-live="polite"></article>
 
-        <div class="reader-controls" aria-label="Seitennavigation">
+        <nav class="reader-controls" aria-label="Seitennavigation">
           <button class="button button--quiet" id="previous-page" type="button">
             <span aria-hidden="true">←</span> Zurück
           </button>
@@ -61,7 +97,7 @@
           <button class="button button--primary" id="next-page" type="button">
             Weiter <span aria-hidden="true">→</span>
           </button>
-        </div>
+        </nav>
       </section>
 
       <section class="view gallery-view" id="gallery-view" aria-labelledby="gallery-title" hidden>
@@ -102,10 +138,10 @@
 
     <footer class="app-footer">
       <p>
-        Arbeitsstand · Bilder und Texte sind Entwürfe. Kulturell spezifische Beispiele benötigen eigene Recherche und Prüfung.
+        Öffentliche Arbeitsfassung · Bilder und Texte zeigen Entwicklungsmöglichkeiten. Kulturell gebundene Beispiele benötigen Quellen, Zustimmung und fachliche Prüfung.
       </p>
     </footer>
 
-    <script type="module" src="assets/js/app.js?v=2"></script>
+    <script type="module" src="assets/js/app.js?v=4"></script>
   </body>
 </html>
