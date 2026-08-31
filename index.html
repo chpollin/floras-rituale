@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Floras Rituale ist ein digitales Arbeitstool für mehrere Kinderbuchvarianten, Illustrationsstile und Leseproben."
+    />
+    <title>Floras Rituale · Kinderbuchwerkstatt</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-book-theme="neutral">
+    <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
+    <header class="app-header">
+      <a class="brand" href="#/shelf" aria-label="Floras Rituale, zum Buchregal">
+        <span class="brand__mark" aria-hidden="true">F</span>
+        <span>
+          <span class="brand__title">Floras Rituale</span>
+          <span class="brand__subtitle">Kinderbuchwerkstatt</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Hauptnavigation">
+        <a href="#/shelf" data-nav="shelf">Bücher</a>
+        <a href="#/gallery" data-nav="gallery">Bilder</a>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="view shelf-view" id="shelf-view" aria-labelledby="shelf-title" hidden>
+        <div class="hero">
+          <h1 id="shelf-title">Welche Flora trägt die Geschichte?</h1>
+          <p class="hero__lead">
+            Öffne ein Buch und blättere durch zwei ausgearbeitete Doppelseiten.
+            Jede Variante verbindet eine eigene Bildsprache mit einer eigenen Erzählstimme.
+          </p>
+        </div>
+        <div class="bookshelf" id="bookshelf" aria-live="polite"></div>
+      </section>
+
+      <section class="view reader-view" id="reader-view" aria-labelledby="reader-title" hidden>
+        <div class="reader-heading">
+          <div>
+            <p class="eyebrow" id="reader-kicker">Buchvariante</p>
+            <h1 id="reader-title">Buch wird geladen</h1>
+          </div>
+          <a class="text-link" href="#/shelf">Zurück zum Regal</a>
+        </div>
+
+        <article class="book-stage" id="book-stage" aria-live="polite"></article>
+
+        <div class="reader-controls" aria-label="Seitennavigation">
+          <button class="button button--quiet" id="previous-page" type="button">
+            <span aria-hidden="true">←</span> Zurück
+          </button>
+          <p id="page-position">Cover</p>
+          <button class="button button--primary" id="next-page" type="button">
+            Weiter <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="view gallery-view" id="gallery-view" aria-labelledby="gallery-title" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Bildarchiv</p>
+            <h1 id="gallery-title">Cover und Doppelseiten</h1>
+          </div>
+          <label class="filter-control">
+            Stil filtern
+            <select id="gallery-filter">
+              <option value="all">Alle Stile</option>
+            </select>
+          </label>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </section>
+
+      <section class="view error-view" id="error-view" aria-labelledby="error-title" hidden>
+        <h1 id="error-title">Die Buchdaten konnten nicht geladen werden.</h1>
+        <p>
+          Starte die Website über einen lokalen Webserver oder öffne die veröffentlichte GitHub-Pages-Adresse.
+        </p>
+      </section>
+    </main>
+
+    <dialog class="image-dialog" id="image-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-heading">
+        <div>
+          <p class="eyebrow" id="dialog-kicker">Bildansicht</p>
+          <h2 id="dialog-title">Illustration</h2>
+        </div>
+        <button class="icon-button" id="dialog-close" type="button" aria-label="Bildansicht schließen">×</button>
+      </div>
+      <img id="dialog-image" alt="" />
+      <p id="dialog-caption"></p>
+    </dialog>
+
+    <footer class="app-footer">
+      <p>
+        Arbeitsstand · Bilder und Texte sind Entwürfe. Kulturell spezifische Beispiele benötigen eigene Recherche und Prüfung.
+      </p>
+    </footer>
+
+    <script type="module" src="assets/js/app.js?v=2"></script>
+  </body>
+</html>

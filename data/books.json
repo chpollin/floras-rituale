@@ -1,0 +1,187 @@
+{
+  "version": "0.1",
+  "updated": "2026-08-31",
+  "stations": [
+    {
+      "id": "morgen",
+      "label": "Den Tag begrüßen",
+      "description": "Aufmerksamkeit, Orientierung und ein eigener Wunsch für den Tag."
+    },
+    {
+      "id": "gemeinschaftstisch",
+      "label": "Gemeinsam essen",
+      "description": "Zugehörigkeit entsteht durch Teilen, Fragen und Zuhören."
+    },
+    {
+      "id": "jahreslauf",
+      "label": "Den Jahreslauf sammeln",
+      "description": "Wiederkehr und Veränderung werden an Naturzeichen erfahrbar."
+    },
+    {
+      "id": "laternenweg",
+      "label": "Ein Licht tragen",
+      "description": "Ein gemeinsamer Weg gibt Hoffnung, Erinnerung oder Loslassen eine Form."
+    },
+    {
+      "id": "vorlesen",
+      "label": "Den Tag beschließen",
+      "description": "Wiederholte Geschichten schaffen Nähe und geteilte Sprache."
+    },
+    {
+      "id": "anerkennung",
+      "label": "Einen Übergang anerkennen",
+      "description": "Eine Gemeinschaft benennt konkrete Entwicklung und erhält Unterstützung."
+    },
+    {
+      "id": "ritualwerkstatt",
+      "label": "Rituale erfinden",
+      "description": "Kinder und Erwachsene sammeln Erfahrungen und entwickeln neue Formen."
+    }
+  ],
+  "books": [
+    {
+      "id": "faden",
+      "title": "Flora und der Faden durch den Tag",
+      "shortTitle": "Der rote Faden",
+      "age": "4–7 Jahre",
+      "visualStyle": "Aquarell und Farbstift",
+      "writingStyle": "warm, bildhaft, personale Erzählung",
+      "theme": "thread",
+      "cover": "assets/images/books/faden/cover.png",
+      "coverAlt": "Kinderbuchcover auf weißem Grund. Floras halbes Gesicht füllt den linken Rand. In ihren lockigen Haaren liegen kleine Aquarellszenen mit Morgenfenster, gemeinsamem Essen, Pflanzen, Laterne, Vorlesen, Anerkennung und Ritualkarten. Rechts steht der rote Titel Floras Rituale.",
+      "description": "Ein roter Wollfaden verbindet die wiederkehrenden Augenblicke des Tages. Eine Holzperle markiert einen Übergang, den Flora selbst mitgestaltet.",
+      "excerpt": "Als Flora aufwacht, liegt ein roter Wollfaden auf ihrem Kopfkissen.",
+      "spreads": [
+        {
+          "id": "alltag",
+          "stationIds": ["morgen", "gemeinschaftstisch", "jahreslauf", "laternenweg", "vorlesen"],
+          "heading": "Ein Faden durch den Tag",
+          "stationExcerpts": {
+            "morgen": "Flora begrüßt den Himmel, den Baum und den neuen Tag. Der rote Faden erinnert sie daran, auf wichtige Augenblicke zu achten.",
+            "gemeinschaftstisch": "Vor dem Frühstück nennt jede Person etwas, worüber sie sich freut.",
+            "jahreslauf": "Knospe, Blüte, Blatt und Tannenzweig begleiten den Faden durch das Jahr.",
+            "laternenweg": "Am Abend trägt Flora ein Licht auf einem gemeinsamen Weg.",
+            "vorlesen": "Vor dem Schlafen hört Flora die vertraute Geschichte."
+          },
+          "image": "assets/images/books/faden/spread-alltag.png",
+          "imageAlt": "Aquarellierte Doppelseite. Links steht Flora am geöffneten Morgenfenster und hält einen roten Wollfaden. Rechts teilt sie mit Kindern, Erwachsenen und einer älteren Person Brot an einem Kerzentisch. Der Faden verbindet am unteren Rand Blüte, Sommerblume, Herbstblatt und Tannenzweig.",
+          "leftTitle": "Der Morgen",
+          "leftText": "Als Flora aufwacht, liegt ein roter Wollfaden auf ihrem Kopfkissen. Sie bindet ihn locker um ihr Handgelenk und öffnet das Fenster. Sie begrüßt den Himmel, den Baum und den neuen Tag. Der Faden erinnert sie daran, auf die Augenblicke zu achten, die ihr wichtig werden.",
+          "rightTitle": "Der gemeinsame Tisch",
+          "rightText": "Beim Frühstück stellt jede Person etwas auf den Tisch. Flora bringt die Marmelade, ein anderes Kind die Löffel, die Erwachsenen Brot und Tee. Bevor sie anfangen, nennt jede Person etwas, worüber sie sich freut. Knospe, Blüte, Blatt und Tannenzweig begleiten den Faden durch das Jahr. Am Abend trägt Flora ein Licht und hört die vertraute Geschichte vor dem Schlafen."
+        },
+        {
+          "id": "uebergang",
+          "stationIds": ["anerkennung", "ritualwerkstatt"],
+          "heading": "Ein Schritt wird gesehen",
+          "stationExcerpts": {
+            "anerkennung": "Die Gemeinschaft nennt konkrete Beobachtungen. Flora entscheidet selbst, ob sie die Holzperle auf ihren Faden zieht.",
+            "ritualwerkstatt": "Flora und die anderen zeichnen eigene Ritualideen auf Karten und sammeln sie in einem Glas."
+          },
+          "image": "assets/images/books/faden/spread-uebergang.png",
+          "imageAlt": "Aquarellierte Doppelseite. Links steht Flora in einem Garten vor mehreren vertrauten Menschen und erhält freiwillig eine schlichte Holzperle. Rechts zeichnet die Gruppe Ritualkarten und sammelt sie in einem Glas neben einem offenen Heft.",
+          "leftTitle": "Die Anerkennung",
+          "leftText": "Flora hat einen vereinbarten Weg selbstständig zurückgelegt. Im Garten wartet eine kleine Gemeinschaft. Die Menschen nennen, was sie beobachtet haben. Flora hat gewartet, eine Frage gestellt und den Rückweg gefunden. Sie erklärt auch, wobei sie weiterhin Hilfe möchte. Eine ältere Person reicht ihr eine Holzperle. Flora entscheidet, sie auf den roten Faden zu ziehen.",
+          "rightTitle": "Das Ritualglas",
+          "rightText": "Danach stellen alle ein leeres Glas auf den Tisch. Flora zeichnet das Morgenfenster auf eine Karte. Ein anderes Kind zeichnet eine Laterne. Gemeinsam sammeln sie neue Ideen. Der rote Faden liegt zwischen den Karten und verbindet die Augenblicke, die sie wichtig machen."
+        }
+      ]
+    },
+    {
+      "id": "ritualwerkstatt",
+      "title": "Floras Ritualwerkstatt",
+      "shortTitle": "Die Ritualwerkstatt",
+      "age": "6–9 Jahre",
+      "visualStyle": "Papiercollage und Gouache",
+      "writingStyle": "neugierige Ich-Erzählung mit leiser Komik",
+      "theme": "collage",
+      "cover": "assets/images/books/ritualwerkstatt/cover.png",
+      "coverAlt": "Kinderbuchcover als Papiercollage. Floras halbes Gesicht liegt links. Nummerierte, fadenumrahmte Bildfelder zeigen Morgenfenster, Brot teilen, Pflanzen, Laterne, Vorlesen, Anerkennung und eine Werkstatt mit Karten. Rechts steht der rote Titel Floras Rituale.",
+      "description": "Flora untersucht Rituale wie Werkstattversuche. Sie beobachtet, wer beteiligt ist, was sich wiederholt und welche Wirkung eine Handlung bekommt.",
+      "excerpt": "Ich habe eine Werkstatt gegründet. Sie hat keine Säge und keinen Hammer.",
+      "spreads": [
+        {
+          "id": "alltag",
+          "stationIds": ["morgen", "gemeinschaftstisch", "jahreslauf", "laternenweg", "vorlesen"],
+          "heading": "Versuche mit dem Alltag",
+          "stationExcerpts": {
+            "morgen": "Morgens öffne ich das Fenster, atme dreimal ein und zeichne, was ich heute brauche.",
+            "gemeinschaftstisch": "Beim Essen stellt jede Person eine Frage. Wir hören einander länger zu als sonst.",
+            "jahreslauf": "Für den Jahreslauf bauen wir eine Schachtel mit vier Fächern für Knospen, Geräusche, Samen und Wünsche.",
+            "laternenweg": "Der Laternenweg wird als nächster Werkstattversuch beobachtet und im Heft festgehalten.",
+            "vorlesen": "Auch die wiederholte Abendgeschichte kommt als Versuch in Floras Heft."
+          },
+          "image": "assets/images/books/ritualwerkstatt/spread-alltag.png",
+          "imageAlt": "Doppelseite als Gouache-Papiercollage. Links atmet Flora am geöffneten Fenster und zeichnet in ein kariertes Heft. Rechts teilt eine generationenübergreifende Gruppe Brot an einer Kerze. Unten enthält eine Schachtel Zeichen für vier Jahreszeiten.",
+          "leftTitle": "Versuch eins",
+          "leftText": "Ich habe eine Werkstatt gegründet. Sie passt in ein kariertes Heft. Morgens öffne ich das Fenster, atme dreimal ein und zeichne, was ich heute brauche. Papa behauptet, er brauche Kaffee. Mein erster Befund lautet, dass ein Ritual lustig sein darf und trotzdem etwas bedeuten kann.",
+          "rightTitle": "Versuch zwei",
+          "rightText": "Beim Essen steht eine Kerze in der Mitte. Jede Person stellt eine Frage. Heute frage ich, was überraschend war. Wir hören einander länger zu als sonst. Für den Jahreslauf bauen wir eine Schachtel mit vier Fächern. Im Frühling sammeln wir Knospen, im Sommer Geräusche, im Herbst Samen und im Winter Wünsche. Dinge, die nicht hineinpassen, zeichnen wir."
+        },
+        {
+          "id": "uebergang",
+          "stationIds": ["anerkennung", "ritualwerkstatt"],
+          "heading": "Der größte Versuch",
+          "stationExcerpts": {
+            "anerkennung": "Jede Person nennt eine konkrete Beobachtung. Der Holzanhänger zeigt, dass Floras neuer Schritt gesehen wurde.",
+            "ritualwerkstatt": "In einer Tasche sammelt Flora Ritualkarten. Bei Formen anderer Gemeinschaften prüft sie zuerst Quelle und Öffentlichkeit."
+          },
+          "image": "assets/images/books/ritualwerkstatt/spread-uebergang.png",
+          "imageAlt": "Collagierte Doppelseite. Links erhält Flora in einem ruhigen Kreis vertrauter Menschen einen schlichten runden Holzanhänger. Rechts entwickeln Kinder am Tisch Ritualkarten, während Erwachsene zuhören. Ein Heft und eine verzierte Sammelbox liegen bereit.",
+          "leftTitle": "Ein neuer Schritt",
+          "leftText": "Ich erledige zum ersten Mal allein einen vereinbarten Auftrag. Vorher bespreche ich mit den Erwachsenen, was ich schon kann. Danach nennt jede Person eine konkrete Beobachtung. Ich bekomme einen schlichten Anhänger aus Holz. Er bedeutet, dass mein neuer Schritt gesehen wurde und Unterstützung erreichbar bleibt.",
+          "rightTitle": "Neue Ideen",
+          "rightText": "Hinten im Heft klebt eine Tasche für Ritualkarten. Dort sammeln wir eigene Erinnerungen und neue Ideen. Bei Ritualen anderer Gemeinschaften fragen wir zuerst, wer davon erzählt, was öffentlich gelernt werden darf und welche Teile bei dieser Gemeinschaft bleiben."
+        }
+      ]
+    },
+    {
+      "id": "sieben-tueren",
+      "title": "Sieben Türen für Flora",
+      "shortTitle": "Sieben Türen",
+      "age": "8–11 Jahre",
+      "visualStyle": "Linolschnitt und Risograph",
+      "writingStyle": "poetisch reduziert, symbolisch und konkret",
+      "theme": "print",
+      "cover": "assets/images/books/sieben-tueren/cover.png",
+      "coverAlt": "Kinderbuchcover in blauroter Druckgrafik. Links erscheint Floras halbes Gesicht. In den dunklen Locken liegen sieben helle Szenen mit Morgen, Tisch, Pflanzen, Laterne, Vorlesen, Anerkennung und Ritualarchiv. Rechts steht der rote Titel Floras Rituale.",
+      "description": "Sieben Türen ordnen eine symbolische Reise. Die letzte Tür baut Flora selbst und öffnet dahinter ein Archiv für Erinnerungen und neue Rituale.",
+      "excerpt": "Am Morgen findet Flora eine Kreidelinie vor ihrer Zimmertür.",
+      "spreads": [
+        {
+          "id": "alltag",
+          "stationIds": ["morgen", "gemeinschaftstisch", "jahreslauf", "laternenweg", "vorlesen"],
+          "heading": "Die ersten Türen",
+          "stationExcerpts": {
+            "morgen": "Die erste Tür ist das Fenster. Flora öffnet es und lauscht auf die Geräusche des neuen Tages.",
+            "gemeinschaftstisch": "Am Küchentisch legt jede Person einen gewöhnlichen Gegenstand in eine Schale und erzählt eine Erinnerung.",
+            "jahreslauf": "Ein Kreis aus Steinen nimmt Knospen, Blüten, Früchte, Blätter und kahle Zweige auf.",
+            "laternenweg": "In der Dämmerung trägt Flora mit anderen Menschen eine Laterne. Jede Person entscheidet, ob sie spricht oder schweigt.",
+            "vorlesen": "Die fünfte Tür besteht aus Papier und führt zum gemeinsamen Vorlesen."
+          },
+          "image": "assets/images/books/sieben-tueren/spread-alltag.png",
+          "imageAlt": "Doppelseite als mehrfarbiger Linolschnitt. Vier bogenförmige Türen zeigen Flora am Morgenfenster, eine Familie am Tisch, Flora neben einem steinernen Jahreskreis und eine Gruppe mit Laternen in der Dämmerung.",
+          "leftTitle": "Vom Fenster zum Tisch",
+          "leftText": "Die erste Tür ist das Fenster. Flora öffnet es und lauscht. Ein Fahrrad klingelt. Eine Amsel schimpft. Wasser läuft durch ein Rohr. Die zweite Tür ist der Küchentisch. Jede Person legt einen gewöhnlichen Gegenstand in eine Schale und erzählt, welche Erinnerung damit verbunden ist.",
+          "rightTitle": "Vom Garten ins Licht",
+          "rightText": "Hinter der dritten Tür liegt der Garten. Ein Kreis aus Steinen nimmt Knospen, Blüten, Früchte, Blätter und kahle Zweige auf. Die vierte Tür erscheint in der Dämmerung. Flora trägt eine Laterne. Andere Menschen gehen mit. Jede Person entscheidet selbst, ob sie spricht oder schweigt. Die fünfte Tür besteht aus Papier und führt zum gemeinsamen Vorlesen."
+        },
+        {
+          "id": "uebergang",
+          "stationIds": ["anerkennung", "ritualwerkstatt"],
+          "heading": "Die Türen, die Flora mitbestimmt",
+          "stationExcerpts": {
+            "anerkennung": "Flora erzählt, was sie allein kann und wobei sie Begleitung behalten möchte. Die Erwachsenen antworten mit konkreten Erinnerungen.",
+            "ritualwerkstatt": "Hinter der selbst gebauten Tür sammelt die Familie Erinnerungen, befragt Verwandte und entwickelt eigene Formen."
+          },
+          "image": "assets/images/books/sieben-tueren/spread-uebergang.png",
+          "imageAlt": "Druckgrafische Doppelseite. Links steht Flora in einer ornamentalen Tür vor einer zuhörenden Gemeinschaft und hält ein langes Band. Rechts bauen Kinder und Erwachsene aus zwei Stühlen und einer Decke einen Raum für Karten, Bücher und Erinnerungskisten.",
+          "leftTitle": "Die sechste Tür",
+          "leftText": "Flora erzählt, was sie inzwischen allein kann und wobei sie Begleitung behalten möchte. Die Erwachsenen antworten mit konkreten Erinnerungen. Flora erhält ein Band mit einem freien Stück. Später kann dort ein neues Zeichen hinzukommen.",
+          "rightTitle": "Die siebte Tür",
+          "rightText": "Die letzte Tür baut Flora aus zwei Stühlen und einer Decke. Dahinter eröffnet sie das Archiv der noch unbekannten Rituale. Die Familie sammelt Erinnerungen, befragt Verwandte und entwickelt eigene Formen. Manche Rituale anderer Gemeinschaften können erklärt werden, ohne sie nachzuspielen."
+        }
+      ]
+    }
+  ]
+}
