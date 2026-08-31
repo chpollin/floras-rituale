@@ -1,41 +1,112 @@
 {
-  "version": "0.1",
+  "version": "0.2",
   "updated": "2026-08-31",
   "stations": [
     {
       "id": "morgen",
       "label": "Den Tag begrüßen",
-      "description": "Aufmerksamkeit, Orientierung und ein eigener Wunsch für den Tag."
+      "description": "Aufmerksamkeit, Orientierung und ein eigener Wunsch für den Tag.",
+      "familiarExample": "Ein wiederkehrender Morgengruß oder drei Geräusche vor dem Aufbruch."
     },
     {
       "id": "gemeinschaftstisch",
       "label": "Gemeinsam essen",
-      "description": "Zugehörigkeit entsteht durch Teilen, Fragen und Zuhören."
+      "description": "Zugehörigkeit entsteht durch Teilen, Fragen und Zuhören.",
+      "familiarExample": "Geburtstagslied, Kerzen und Kuchen oder eine freiwillige Frage am Tisch."
     },
     {
       "id": "jahreslauf",
       "label": "Den Jahreslauf sammeln",
-      "description": "Wiederkehr und Veränderung werden an Naturzeichen erfahrbar."
+      "description": "Wiederkehr und Veränderung werden an Naturzeichen erfahrbar.",
+      "familiarExample": "Das erste Frühlingszeichen, ein Jahresfest oder ein jährliches Erinnerungsfoto."
     },
     {
       "id": "laternenweg",
       "label": "Ein Licht tragen",
-      "description": "Ein gemeinsamer Weg gibt Hoffnung, Erinnerung oder Loslassen eine Form."
+      "description": "Ein gemeinsamer Weg gibt Hoffnung, Erinnerung oder Loslassen eine Form.",
+      "familiarExample": "Ein Laternenfest, ein Gedenkweg oder der gemeinsame Weg zu einem neuen Ort."
     },
     {
       "id": "vorlesen",
       "label": "Den Tag beschließen",
-      "description": "Wiederholte Geschichten schaffen Nähe und geteilte Sprache."
+      "description": "Wiederholte Geschichten schaffen Nähe und geteilte Sprache.",
+      "familiarExample": "Dieselbe Abendgeschichte, ein Lied oder ein kurzer Rückblick."
     },
     {
       "id": "anerkennung",
       "label": "Einen Übergang anerkennen",
-      "description": "Eine Gemeinschaft benennt konkrete Entwicklung und erhält Unterstützung."
+      "description": "Eine Gemeinschaft benennt konkrete Entwicklung und erhält Unterstützung.",
+      "familiarExample": "Erster Schultag, ein erster eigener Weg oder eine gemeinsam benannte neue Verantwortung."
     },
     {
       "id": "ritualwerkstatt",
       "label": "Rituale erfinden",
-      "description": "Kinder und Erwachsene sammeln Erfahrungen und entwickeln neue Formen."
+      "description": "Kinder und Erwachsene sammeln Erfahrungen und entwickeln neue Formen.",
+      "familiarExample": "Eine Familie entwickelt nach einem Umzug eine neue Begrüßung oder einen Abschied."
+    }
+  ],
+  "motifs": [
+    {
+      "id": "innenwelt",
+      "label": "Motiv 1 · Innenwelt",
+      "title": "Die Geschichte in Floras Welt",
+      "tooltip": "Orte, Gegenstände und Handlungen der jeweiligen Geschichte bilden eine vielteilige Welt um Flora."
+    },
+    {
+      "id": "ritualweg",
+      "label": "Motiv 2 · Ritualweg",
+      "title": "Sieben Stationen auf einem Weg",
+      "tooltip": "Morgen, gemeinsames Essen, Jahreslauf, Lichtweg, Vorlesen, Anerkennung und Ritualwerkstatt werden als zusammenhängender Weg sichtbar."
+    }
+  ],
+  "editions": [
+    {
+      "id": "faden",
+      "bookId": "faden",
+      "motifId": "innenwelt",
+      "variantLabel": "Variante A",
+      "cover": "assets/images/books/faden/cover.png",
+      "coverAlt": "Kinderbuchcover in Graphit, Farbstift und Gouache. Floras angeschnittenes Porträt verbindet Morgenfenster, Wegekarte, Jahreszeitenbeutel, Gemeinschaftsgarten, Bücher, Ritualkarten und blaue Perle zu einer inneren Landschaft."
+    },
+    {
+      "id": "ritualwerkstatt",
+      "bookId": "ritualwerkstatt",
+      "motifId": "innenwelt",
+      "variantLabel": "Variante B",
+      "cover": "assets/images/books/ritualwerkstatt/cover.png",
+      "coverAlt": "Kinderbuchcover als Papiercollage und Gouache. Floras angeschnittenes Porträt verbindet Bibliothek, Bücherwagen, Beteiligungskarten, Werkstattheft und Archivbox."
+    },
+    {
+      "id": "sieben-tueren",
+      "bookId": "sieben-tueren",
+      "motifId": "innenwelt",
+      "variantLabel": "Variante C",
+      "cover": "assets/images/books/sieben-tueren/cover.png",
+      "coverAlt": "Kinderbuchcover als Linolschnitt und Risograph. Sieben helle Felder in Floras dunklen Locken zeigen Waschküche, Archiv, Zustimmung, Stadtwege, Lichtweg und transportablen Gemeinschaftsraum."
+    },
+    {
+      "id": "faden-ritualweg",
+      "bookId": "faden",
+      "motifId": "ritualweg",
+      "variantLabel": "Variante D",
+      "cover": "assets/images/books/faden/cover-ritualweg.png",
+      "coverAlt": "Alternatives Kinderbuchcover in Graphit, Farbstift und Gouache. Ein Rundweg verbindet sieben nummerierte Stationen: Morgenfenster, gemeinsames Geburtstagsessen, vier Jahreszeitenzeichen, Laternenweg, gemeinsames Vorlesen, freiwillige Anerkennung und eine Ritualwerkstatt. Flora steht als vollständige Figur am Eingang."
+    },
+    {
+      "id": "ritualwerkstatt-ritualweg",
+      "bookId": "ritualwerkstatt",
+      "motifId": "ritualweg",
+      "variantLabel": "Variante E",
+      "cover": "assets/images/books/ritualwerkstatt/cover-ritualweg.png",
+      "coverAlt": "Alternatives Kinderbuchcover als Papiercollage und Gouache. Sieben runde Papierinseln bilden einen Weg durch Morgen, gemeinsames Geburtstagsessen, Jahreslauf, Lichtweg, gemeinsames Vorlesen, freiwillige Anerkennung und eine Ritualwerkstatt. Flora steht am Eingang."
+    },
+    {
+      "id": "sieben-tueren-ritualweg",
+      "bookId": "sieben-tueren",
+      "motifId": "ritualweg",
+      "variantLabel": "Variante F",
+      "cover": "assets/images/books/sieben-tueren/cover-ritualweg.png",
+      "coverAlt": "Alternatives Kinderbuchcover als blaurote Druckgrafik. Sieben nummerierte Torfelder bilden einen Rundweg durch Morgen, gemeinsames Geburtstagsessen, Jahreszeiten, Lichtweg, gemeinsames Vorlesen, freiwillige Anerkennung und eine Ritualwerkstatt. Flora steht als vollständige Figur am Eingang."
     }
   ],
   "books": [

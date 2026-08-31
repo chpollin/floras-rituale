@@ -9,8 +9,8 @@
     />
     <title>Floras Rituale · Kinderbuchwerkstatt</title>
     <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/css/tokens.css" />
-    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/tokens.css?v=6" />
+    <link rel="stylesheet" href="assets/css/styles.css?v=6" />
   </head>
   <body data-book-theme="neutral">
     <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
@@ -38,38 +38,20 @@
       </a>
 
       <nav class="primary-nav" aria-label="Hauptnavigation">
-        <a href="#/shelf" data-nav="shelf">Bücher</a>
-        <a href="#/stories" data-nav="stories">Geschichten</a>
-        <a href="#/rituals" data-nav="rituals">Rituale</a>
-        <a href="#/gallery" data-nav="gallery">Bilder</a>
+        <a href="#/shelf" data-route="shelf">Bücher</a>
+        <a href="#/rituals" data-route="rituals">Rituale</a>
       </nav>
     </header>
 
     <main id="main-content" tabindex="-1">
-      <section class="view shelf-view" id="shelf-view" aria-labelledby="shelf-title" hidden>
+      <section class="view shelf-view" id="shelf-view" data-view="shelf" aria-labelledby="shelf-title" hidden>
         <div class="hero">
-          <h1 id="shelf-title">Welche Flora trägt die Geschichte?</h1>
-          <p class="hero__lead">
-            Drei Buchpfade verbinden ein eigenes Lesealter, eine Bildsprache und eine Erzählstimme.
-            Öffne eine Variante, blättere durch die Bildproben und lies die vollständige Handlungsarchitektur.
-          </p>
+          <h1 id="shelf-title">Floras Rituale</h1>
         </div>
         <div class="bookshelf" id="bookshelf" aria-live="polite"></div>
       </section>
 
-      <section class="view stories-view" id="stories-view" aria-labelledby="stories-title" hidden>
-        <div class="hero">
-          <p class="eyebrow">Drei literarische Wege</p>
-          <h1 id="stories-title">Geschichten zum Weiterdenken</h1>
-          <p class="hero__lead">
-            Jede Geschichte besitzt einen eigenen Konflikt, eine vollständige Doppelseitenfolge und eine Leseprobe.
-            Die ausführlichen Abläufe bleiben einklappbar, damit die Seite ruhig lesbar bleibt.
-          </p>
-        </div>
-        <div class="story-gallery" id="story-gallery"></div>
-      </section>
-
-      <section class="view rituals-view" id="rituals-view" aria-labelledby="rituals-title" hidden>
+      <section class="view rituals-view" id="rituals-view" data-view="rituals" aria-labelledby="rituals-title" hidden>
         <div class="hero">
           <p class="eyebrow">Begriff und Arbeitsordnung</p>
           <h1 id="rituals-title">Was macht eine Handlung zum Ritual?</h1>
@@ -78,7 +60,7 @@
         <div id="ritual-content"></div>
       </section>
 
-      <section class="view reader-view" id="reader-view" aria-labelledby="reader-title" hidden>
+      <section class="view reader-view" id="reader-view" data-view="book" aria-labelledby="reader-title" hidden>
         <div class="reader-heading">
           <div>
             <p class="eyebrow" id="reader-kicker">Buchvariante</p>
@@ -87,36 +69,21 @@
           <a class="text-link" href="#/shelf">Zurück zum Regal</a>
         </div>
 
-        <article class="book-stage" id="book-stage" aria-live="polite"></article>
+        <div class="book-stage" id="book-stage" aria-live="polite"></div>
 
         <nav class="reader-controls" aria-label="Seitennavigation">
-          <button class="button button--quiet" id="previous-page" type="button">
+          <button class="button button--quiet" id="reader-previous" type="button">
             <span aria-hidden="true">←</span> Zurück
           </button>
-          <p id="page-position">Cover</p>
-          <button class="button button--primary" id="next-page" type="button">
+          <p id="reader-progress">Cover</p>
+          <button class="button button--primary" id="reader-next" type="button">
             Weiter <span aria-hidden="true">→</span>
           </button>
         </nav>
       </section>
 
-      <section class="view gallery-view" id="gallery-view" aria-labelledby="gallery-title" hidden>
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Bildarchiv</p>
-            <h1 id="gallery-title">Cover und Doppelseiten</h1>
-          </div>
-          <label class="filter-control">
-            Stil filtern
-            <select id="gallery-filter">
-              <option value="all">Alle Stile</option>
-            </select>
-          </label>
-        </div>
-        <div class="gallery-grid" id="gallery-grid"></div>
-      </section>
 
-      <section class="view error-view" id="error-view" aria-labelledby="error-title" hidden>
+      <section class="view error-view" id="error-view" data-view="error" aria-labelledby="error-title" hidden>
         <h1 id="error-title">Die Buchdaten konnten nicht geladen werden.</h1>
         <p>
           Starte die Website über einen lokalen Webserver oder öffne die veröffentlichte GitHub-Pages-Adresse.
@@ -142,6 +109,6 @@
       </p>
     </footer>
 
-    <script type="module" src="assets/js/app.js?v=4"></script>
+    <script type="module" src="assets/js/app.js?v=6"></script>
   </body>
 </html>

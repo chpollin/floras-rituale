@@ -66,6 +66,22 @@ Der Prompt vermeidet eine aufgereihte Mustergruppe, ethnisch codierte Kleidung, 
 
 Formulierungen wie `culturally neutral` werden nicht verwendet. Sie erzeugen häufig ein unmarkiertes europäisches oder nordamerikanisches Standardmilieu. Der Prompt benennt stattdessen das konkrete Quartier, die wiederkehrenden Beziehungen und alltagspraktische Gegenstände. Keine Person wird allein wegen eines demografischen Merkmals ergänzt.
 
+## Coverfamilie Ritualweg
+
+Die zweite Coverfamilie zeigt dieselben sieben kanonischen Stationen als zusammenhängenden Weg. Dadurch wird die Ritualfolge unmittelbar lesbar, während die erste Coverfamilie die Gegenstände und Orte einer einzelnen Geschichte in Floras Innenwelt bündelt. Die Stationen bleiben über alle drei Techniken konstant: Morgenfenster, gemeinsames Geburtstagsessen, vier Jahreszeitenzeichen, Lichtweg, gemeinsames Vorlesen, freiwillige Anerkennung und Ritualwerkstatt.
+
+Für komplexe Cover gilt eine Zonenbilanz statt einer globalen Handbilanz. Jede Station besitzt eine klar begrenzte Bildinsel mit höchstens einer Handlung. Kleine Gruppen werden über Körperhaltung, Blickrichtung und einen gemeinsamen Gegenstand verbunden. Körperlose Hände, angeschnittene Randfiguren und Reihen gleicher Greifgesten bleiben ausgeschlossen. Beim gemeinsamen Vorlesen betrachten ein Kind und eine erwachsene Person dasselbe Buch. Die Anerkennungsstation zeigt Flora mit zwei vertrauten Erwachsenen, einem unberührten Erinnerungszeichen und einer leeren Wahlkarte. Die Ritualwerkstatt verwendet Karten und Stifte in einer körperteilfreien Aufsicht.
+
+Die drei generierten Fassungen verwenden dieselbe Semantik in verschiedenen visuellen Systemen:
+
+| Fassung | Technik | Kompositionsprinzip |
+|---|---|---|
+| D | Graphit, Farbstift und Gouache | organischer Rundweg mit sieben nummerierten Szenen |
+| E | Papiercollage und Gouache | sieben nummerierte Papierinseln entlang einer Punktspur |
+| F | Linolschnitt und Risograph | sieben nummerierte Torfelder auf einer kreisförmigen Route |
+
+Die Produktionsprompts und Korrekturen stehen mit sichtbaren Prüfkriterien in `assets/manifest.json`. Eine erste Ritualweg-Serie verwechselte vertraute Lebenslaufbeispiele mit den sieben kanonischen Projektstationen und zeigte Vorlesen sowie Mitbestimmung unzureichend. Die ersetzte Serie ordnet jeder Station eine eigene Bildzone zu und macht gemeinsames Lesen, freiwillige Anerkennung und Ritualwerkstatt sichtbar.
+
 ## Basistemplate
 
 ```text
@@ -145,6 +161,9 @@ Der visuelle Abschlussreview der eingebauten V2-Dateien erfolgte am 31. August 2
 | C, `cover.png` | 1 | 0 | Waschküche, Archiv, Aufnahmegerät, Wegekarte und mobile Raumelemente in Floras Locken | pass |
 | C, `spread-alltag.png` | 2 | 4 | Flora hält ein Aufnahmegerät, `NEIGHBOR_01` sitzt mit erreichbarem Stock; freie Falzzone | pass |
 | C, `spread-uebergang.png` | 3 | 6 | Flora zeichnet Wege, `CARE_A` hält ein gerolltes Stoffstück, `NEIGHBOR_01` sitzt mit Stock; freie Falzzone | pass |
+| D, `cover-ritualweg.png` | wiederkehrende Figuren in drei getrennten Szenen | keine anonyme Randhand | sieben kanonische Stationen auf einem organischen Rundweg; gemeinsames Lesen, Anerkennung mit Wahlkarte, körperteilfreie Werkstattaufsicht | pass |
+| E, `cover-ritualweg.png` | wiederkehrende Figuren in drei getrennten Szenen | keine anonyme Randhand | sieben kanonische Papierinseln auf einer Punktspur; gemeinsames Lesen und freiwillige Anerkennung | pass |
+| F, `cover-ritualweg.png` | wiederkehrende Figuren in drei getrennten Torfeldern | keine anonyme Randhand | sieben kanonische Torfelder; gemeinsames Lesen, freiwillige Anerkennung und Werkstatt | pass |
 
 Die V1-Fassungen von B und C bleiben als `superseded` erhalten. Ihre Gruppenszenen und Ritualmontagen entsprechen nicht mehr den eigenständigen Geschichten Bibliotheksumzug und Waschküchen-Abschied. Die vollständigen Produktionsprompts, Kriterien und datierten Ergebnisse stehen in `assets/manifest.json`.
 

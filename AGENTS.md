@@ -8,8 +8,8 @@ Lies vor substanzieller Arbeit `knowledge/INDEX.md`, danach `knowledge/handoff.m
 
 - `knowledge/` enthält gepflegtes Projektwissen. Entscheidungen werden zuerst im zuständigen Dokument integriert und anschließend knapp in `knowledge/journal.md` nachgewiesen.
 - `index.html`, `assets/css/`, `assets/js/` und `data/` bilden die statische, ohne Build-Schritt lauffähige GitHub-Pages-Anwendung.
-- `data/books.json` enthält die Laufzeitdaten der drei Buchvarianten.
-- `data/stories.json` enthält die vollständigen Handlungsarchitekturen und Leseproben.
+- `data/books.json` enthält drei Erzählwelten, zwei Motivfamilien und sechs öffentliche Buchfassungen.
+- `data/stories.json` enthält die vollständigen Handlungsarchitekturen und Leseproben, die innerhalb der Buchreader erscheinen.
 - `data/rituals.json` enthält die öffentliche Fassung von Ritualdefinition, Taxonomie, Coverzuordnung und Quellen.
 - `data/rituals.json` führt zusätzlich die sieben praktischen Ritualprotokolle über dieselben stabilen Stations-IDs wie Geschichten und Bücher.
 - `assets/manifest.json` dokumentiert Bildquellen, Prompts, Rechte- und Freigabestatus.
@@ -32,13 +32,13 @@ Lies vor substanzieller Arbeit `knowledge/INDEX.md`, danach `knowledge/handoff.m
 
 - Dieses Repository enthält die geprüfte öffentliche Kopie. Konzeptionelle Änderungen werden zuerst in `knowledge/` integriert und anschließend mit Laufzeitdaten und Oberfläche abgeglichen.
 - Die öffentliche Anwendung bleibt ein Lese- und Denkwerkzeug. Vergleichsmodus, Notizbuch und Bearbeitungsmodus gehören nicht zum Produktumfang.
-- Jede Buchkarte enthält genau einen nativen Link. Regal, Geschichten, Rituale und Bilder bleiben direkt über Hash-Routen erreichbar.
+- Jede Buchkarte enthält genau einen nativen Link. Die Hauptnavigation enthält ausschließlich Bücher und Rituale. Leseproben, Handlungsarchitekturen und Bilder bleiben innerhalb der jeweiligen Bücher erreichbar.
 
 ## Prüfung
 
 - `data/books.json`, `data/stories.json` und `data/rituals.json` als JSON parsen.
 - `assets/js/app.js` syntaktisch prüfen.
-- Regal, Geschichten, Rituale, Blättern, Galerie und Bilddialog über einen lokalen HTTP-Server beobachten.
+- Regal, sechs Buchfassungen, Ritualtext, integrierte Leseproben, Blättern und Bilddialog über einen lokalen HTTP-Server beobachten.
 - Das Regal bei 1440, 1024, 720 und 390 Pixel Breite prüfen. Coverrahmen, Metadaten, Fokuszustand und horizontaler Überlauf müssen sichtbar korrekt sein.
 - Jedes neue Bild in Gesamtansicht und Detailansicht prüfen. Köpfe, Arme, Hände, Daumen, Fingeransätze, Griffe, Kontaktflächen und Körperverbindungen werden gezählt.
 - Vor der Veröffentlichung prüft ein unabhängiger Review die Storylogik, kulturelle Darstellung, Anatomie und Hauptnavigation. Die Prüfung ersetzt keine Nutzerabnahme.

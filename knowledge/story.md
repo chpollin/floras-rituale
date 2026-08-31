@@ -21,7 +21,13 @@ query-topics: [floras-rituale-story, kinderbuch, alltagsrituale, jahreskreis, ue
 
 *Floras Rituale* untersucht, wie Kinder, Familien und Gemeinschaften wiederkehrenden Handlungen Bedeutung geben. Alltagsrituale schaffen Orientierung; der Jahreslauf verbindet persönliche Erfahrung mit der Umwelt; Übergangsrituale machen eine Entwicklung durch konkrete Anerkennung sozial sichtbar. Flora sammelt vorhandene Formen und entwickelt mit anderen neue Rituale.
 
-Die drei Buchpfade verwenden dieselben sieben Ritualstationen und erzählen eigenständige Geschichten. *Flora und der Faden nach draußen* folgt einem ersten selbstständigen Weg an einem Tag. *Floras Ritualwerkstatt* untersucht über mehrere Wochen, wie ein gemeinsam entwickeltes Ritual entsteht. *Sieben Türen für Flora* handelt vom Verlust eines gemeinschaftlich genutzten Raums und der Verlagerung seiner Funktionen.
+Die drei Buchpfade verwenden dieselben sieben Ritualstationen und erzählen eigenständige Geschichten. *Flora und der Faden nach draußen* folgt einem ersten selbstständigen Weg an einem Tag. *Floras Ritualwerkstatt* untersucht über mehrere Wochen, wie ein gemeinsam entwickeltes Ritual entsteht. *Sieben Türen für Flora* handelt vom Verlust eines gemeinschaftlich genutzten Raums und der Verlagerung seiner Funktionen. Die Website zeigt jeden Pfad in zwei Covermotiven; daraus entstehen sechs Buchfassungen bei weiterhin drei kanonischen Geschichten.
+
+## Einbindung in die Buchfassungen
+
+Jede der sechs Fassungen enthält innerhalb des Readers dieselben vollständigen Storydaten ihres Buchpfads. Vor den Bildproben erklärt eine Buchseite alle sieben Ritualstationen in kindgerechter Sprache. Auf die beiden bebilderten Doppelseiten folgen die vollständige Leseprobe und die vollständige Doppelseitenfolge. Geschichten und Bilder besitzen keine getrennte Galerie mehr.
+
+Die Ritualerklärung darf die Handlung nicht durch eine allgemeine Lehrbuchdefinition ersetzen. Sie benennt zuerst Floras konkrete Handlung, danach ihre wiedererkennbare Form und ihre Bedeutung. Vertraute Beispiele wie Geburtstagslied, erster Schultag oder Abendgeschichte dienen als Verständnishilfe. Religiöse und gemeinschaftlich gebundene Rituale werden auf der belegten Ritualseite kontextualisiert.
 
 ## Kanonische Ritualstationen
 
@@ -454,7 +460,7 @@ Am Abend trug die Nachbarin ein Licht bis zur Bibliothek. Sie sagte unterwegs ni
 
 ## Source of Truth
 
-Dieses Dokument führt Ritualstationen, Erzählarchitektur, Figurenlogik und kanonische Leseproben. `docs/data/stories.json` bildet die vollständigen Buchpfade für die öffentliche Geschichtengalerie strukturiert ab. `docs/data/books.json` enthält weiterhin den publizierten Buch- und Bildbestand. Gestaltungsentscheidungen stehen in [[design]], kulturelle und rechtliche Grenzen in [[governance]].
+Dieses Dokument führt Ritualstationen, Erzählarchitektur, Figurenlogik und kanonische Leseproben. `docs/data/stories.json` bildet die vollständigen Buchpfade für die integrierten Readerseiten strukturiert ab. `docs/data/books.json` enthält den publizierten Buch-, Motiv- und Bildbestand. Gestaltungsentscheidungen stehen in [[design]], kulturelle und rechtliche Grenzen in [[governance]].
 
 ## Related
 

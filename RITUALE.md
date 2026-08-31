@@ -23,6 +23,22 @@ Dieses Dokument führt die praktisch erprobbaren Ritualentwürfe. Die sieben Sta
 
 Ein tragfähiges Ritual besitzt eine verständliche Funktion, eine wiederholbare Handlung und einen wahrnehmbaren Anfang oder Abschluss. Das Kind kann zustimmen, mitgestalten oder eine angebotene Form ablehnen. Materialien bleiben einfach und im Familienalltag verfügbar. Gemeinschaftliche Anerkennung benennt konkrete Beobachtungen und hält Unterstützung weiterhin offen.
 
+## Verständnisebene im Buch
+
+Jede Buchfassung erklärt die Stationen über drei Angaben: Floras konkrete Handlung, die dadurch markierte Bedeutung und ein vertrautes Vergleichsbeispiel. Die Beispiele dienen dem Verstehen und schreiben keine Familienform vor.
+
+| Station | Vertrautes Vergleichsbeispiel |
+|---|---|
+| Den Tag begrüßen | ein wiederkehrender Morgengruß oder drei Geräusche vor dem Aufbruch |
+| Gemeinsam essen | Geburtstagslied, Kerzen und Kuchen oder eine freiwillige Frage am Tisch |
+| Den Jahreslauf sammeln | das erste Frühlingszeichen, ein Jahresfest oder ein jährliches Erinnerungsfoto |
+| Ein Licht tragen | Laternenfest, Gedenkweg oder gemeinsamer Weg zu einem neuen Ort |
+| Den Tag beschließen | dieselbe Abendgeschichte, ein Lied oder ein kurzer Rückblick |
+| Einen Übergang anerkennen | erster Schultag, ein erster eigener Weg oder eine gemeinschaftlich benannte neue Verantwortung |
+| Rituale erfinden | ein selbst entwickelter Abschied, eine Begrüßung oder eine neue Familienform nach einem Umzug |
+
+Religiöse und kulturell gebundene Vergleichsbeispiele werden in [[ritual-theory]] mit konkretem Kontext und Quellen erläutert. Im Reader erscheinen alltagsnahe Beispiele und ein Verweis auf die belegte Ritualseite.
+
 ## Sieben ausgearbeitete Rituale
 
 ### Den Tag begrüßen

@@ -21,19 +21,20 @@ query-topics: [floras-rituale-specification, digitales-kinderbuch, bildergalerie
 
 # specification
 
-Diese Spezifikation beschreibt die bewusst reduzierte öffentliche Website. Das Frontend zeigt Buchvarianten, vollständige Geschichtenpfade, Ritualwissen und publizierte Bilder. Die Promptotyping-Wissensbasis führt Quellen, Entscheidungen, Bildprompts und vertiefte Redaktionsregeln.
+Diese Spezifikation beschreibt die bewusst reduzierte öffentliche Website. Das Frontend zeigt sechs Buchfassungen in zwei Motivfamilien sowie einen zusammenhängenden Ritualtext. Geschichten, Handlungsarchitekturen und Illustrationen erscheinen innerhalb der Bücher. Die Promptotyping-Wissensbasis führt Quellen, Entscheidungen, Bildprompts und vertiefte Redaktionsregeln.
 
 ## Anforderungen
 
 ### Funktionale Anforderungen
 
-- **FR-01.** Das System stellt drei Buchvarianten in einem digitalen Buchregal dar. Jede Karte verwendet denselben Coverrahmen und zeigt Variantenbezeichnung, Altersfokus, Technik, Erzählstimme, Kurztitel, Beschreibung und Leseprobenanfang.
-- **FR-02.** Eine Buchvariante lässt sich vom Cover aus durch ihre Doppelseiten blättern. Sichtbare Schaltflächen und Pfeiltasten steuern den Seitenwechsel.
-- **FR-03.** Eine Bildergalerie erschließt Cover und Innenillustrationen unabhängig von der Buchnavigation. Ein Stilfilter und eine vergrößerte Bildansicht bleiben verfügbar.
-- **FR-04.** Eine Geschichtengalerie zeigt pro Variante Prämisse, Floras Wunsch, Widerstand, Wendepunkt, Konsequenz, vollständige Doppelseitenfolge, Leseprobe, Schreibregeln und kulturelle Grenzen.
-- **FR-05.** Eine Ritualseite erklärt den Ritualbegriff, grenzt verwandte Begriffe ab, ordnet Ritualtypen und Covermotive ein und verlinkt fachliche Quellen.
-- **FR-06.** Die Anwendung bildet Regal, Buch, Geschichten, Rituale und Galerie in der URL ab. Hash-Routen erhalten direkt teilbare Ansichten.
-- **FR-07.** Bücher, Geschichten und Ritualwissen werden aus statischen JSON-Daten geladen. Inhaltliche Ergänzungen benötigen keine Änderung der Renderlogik.
+- **FR-01.** Das System stellt sechs Buchfassungen als zwei Reihen mit je drei Karten dar. Die erste Reihe zeigt das Motiv `Innenwelt`, die zweite das Motiv `Ritualweg`. Jede Reihe enthält die drei Erzählwelten in ihren festgelegten Bildsprachen.
+- **FR-02.** Jede Buchkarte verwendet denselben Coverrahmen. Variante, Altersfokus, Technik und Erzählstimme werden ohne dekorative Trennlinien über kompakte Icons und zugängliche Tooltips vermittelt.
+- **FR-03.** Eine Buchfassung lässt sich vom Cover aus linear durch Ritualerklärung, publizierte Bildproben, vollständige Leseprobe und Handlungsarchitektur blättern. Sichtbare Schaltflächen und Pfeiltasten steuern den Seitenwechsel.
+- **FR-04.** Alle publizierten Cover und Doppelseiten sind in den zugehörigen Büchern vergrößerbar. Eine separate Bildergalerie entfällt.
+- **FR-05.** Die vollständigen Leseproben und Doppelseitenfolgen erscheinen in den jeweiligen Büchern. Eine separate Geschichtengalerie entfällt.
+- **FR-06.** Die Ritualseite erklärt Definition, Abgrenzung, Lebenslaufbeispiele, kulturell situierte Beispiele und die sieben Projektprotokolle als strukturierten Fließtext mit Inline-Quellenreferenzen.
+- **FR-07.** Die Anwendung bildet Regal, Buch und Rituale in der URL ab. Frühere Routen zu Geschichten und Galerie führen zum Regal.
+- **FR-08.** Bücher, Geschichten und Ritualwissen werden aus statischen JSON-Daten geladen. Inhaltliche Ergänzungen benötigen keine Änderung der Renderlogik.
 
 ### Nicht-funktionale Anforderungen
 
@@ -49,65 +50,59 @@ Diese Spezifikation beschreibt die bewusst reduzierte öffentliche Website. Das 
 
 *Als lesende Person möchte ich ein Buch vom Cover aus durchblättern, damit Bildrhythmus und Textwirkung zusammen erfahrbar werden.*
 
-Die Akzeptanzprüfung umfasst Cover, beide Doppelseiten sowie Vor- und Zurücknavigation.
-
-### Bilder frei betrachten
-
-*Als mitarbeitende Person möchte ich Cover und Innenillustrationen nach Stil filtern und vergrößern, damit ich über die Bildsprache sprechen kann.*
-
-Die Akzeptanzprüfung umfasst alle neun publizierten Bilder, drei Filteroptionen und den Bilddialog.
+Die Akzeptanzprüfung umfasst Cover, Ritualerklärung, beide Bildproben, vollständige Leseprobe, Handlungsarchitektur sowie Vor- und Zurücknavigation.
 
 ### Geschichtenpfade beurteilen
 
 *Als mitarbeitende Person möchte ich drei vollständige Handlungsarchitekturen und Leseproben öffnen, damit ich Konflikt, Altersfokus und Erzählstimme beurteilen kann.*
 
-Die Akzeptanzprüfung umfasst drei Geschichten, 31 Doppelseitenbeschreibungen und drei vollständige Leseproben.
+Die Akzeptanzprüfung umfasst drei Geschichten, 31 Doppelseitenbeschreibungen und drei vollständige Leseproben innerhalb der sechs Buchfassungen.
 
 ### Rituale fachlich einordnen
 
 *Als mitarbeitende Person möchte ich erkennen, was im Projekt als Ritual gilt und wie die Covermotive eingeordnet werden, damit ich Bild und Inhalt fachlich weiterentwickeln kann.*
 
-Die Akzeptanzprüfung umfasst Definition, Begriffsabgrenzung, sechs Ritualgruppen, sechs Einordnungsachsen, acht Covermotive und verlinkte Quellen.
+Die Akzeptanzprüfung umfasst Definition, Begriffsabgrenzung, Lebenslaufbeispiele, sechs Ritualgruppen, sieben Projektprotokolle, kulturell situierte Beispiele und verlinkte Quellenreferenzen.
 
 ## Funktionsumfang
 
 ### Buchregal
 
-Das Regal bildet den Einstieg und macht die Varianten als eigenständige Bücher erkennbar. Eine Karte öffnet das Cover; die dortige Schaltfläche führt in die erste Doppelseite.
+Das Regal bildet den Einstieg. Zwei benannte Motivfamilien ordnen jeweils drei Fassungen. Die Karten enthalten Cover, Kurztitel, Variantenzeichen und drei Metadaten-Icons. Längere Erklärungen erscheinen als Tooltips und in der Buchansicht.
 
 ### Buchansicht
 
-Die Ansicht verbindet Cover, Illustration und Text in einer linearen Lektüre. Zurück, Weiter und Pfeiltasten navigieren durch die Buchvariante. Die sichtbaren Ritualbezeichnungen beschreiben den vorläufigen Inhaltsstand und lösen keine weitere Analyseansicht aus.
-
-### Bildergalerie
-
-Die Galerie löst Cover und Doppelseiten aus der Buchfolge. Sie filtert nach Buchstil, öffnet Bilder in einem nativen Dialog und führt von jedem Asset zurück zur zugehörigen Buchseite.
-
-### Geschichtengalerie
-
-Die Geschichtengalerie zeigt die dramaturgischen Achsen dauerhaft. Umfangreiche Doppelseitenfolgen, Leseproben und Redaktionsregeln verwenden native einklappbare Bereiche. Dieser Aufbau hält die Informationsdichte auf der ersten Ebene gering.
+Die Ansicht verbindet Cover, Ritualerklärung, Illustration, vollständige Leseprobe und Handlungsarchitektur in einer linearen Lektüre. Zurück, Weiter und Pfeiltasten navigieren durch die Buchfassung. Die Ritualerklärung benennt alle sieben Stationen, ihre konkrete Handlung in der Erzählwelt und ein vertrautes Vergleichsbeispiel. Bilder öffnen weiterhin in einem nativen Dialog.
 
 ### Ritualwissen
 
-Die Ritualseite veröffentlicht die fachliche Kurzfassung aus [[ritual-theory]], sieben praktische Protokolle aus [[rituale]] und die Zuordnung des aktuellen Ritualatlas-Covers. Jedes Protokoll zeigt Anlass, vier Schritte, Wahlmöglichkeiten und Ausstieg. Quellen öffnen als externe Links. Kulturell gebundene Beispiele bleiben an die Bedingungen aus [[governance]] gebunden.
+Die Ritualseite veröffentlicht die fachliche Kurzfassung aus [[ritual-theory]] und sieben praktische Protokolle aus [[rituale]]. Sie führt von vertrauten Formen wie Geburtstagslied, Einschulung und Vorlesen zu religiösen oder gemeinschaftlich gebundenen Übergängen. Quellen erscheinen am jeweiligen Absatz und gesammelt am Textende. Kulturell gebundene Beispiele bleiben an die Bedingungen aus [[governance]] gebunden.
 
 ## Ausdrücklich entfernter Umfang
 
-Der öffentliche Prototyp enthält keinen Variantenvergleich, kein Notizbuch und keinen Bearbeitungsmodus. Die Website speichert keine Rückmeldungen und erzeugt keine redaktionellen Exporte.
+Der öffentliche Prototyp enthält keinen Variantenvergleich, kein Notizbuch, keinen Bearbeitungsmodus, keine Geschichtengalerie und keine Bildergalerie. Die Website speichert keine Rückmeldungen und erzeugt keine redaktionellen Exporte.
 
 ## Validierungsstand
 
-Die erweiterte Fassung ist technisch validiert und als öffentliche Arbeitsfassung beobachtet. JSON-Daten und JavaScript sind formal gültig. Buchregal, drei Geschichten, sieben Ritualprotokolle, drei Readerpfade und die Galerie mit neun Bildern wurden lokal sowie unter der GitHub-Pages-Adresse geladen. Die Readerbilder behalten ihre natürlichen Seitenverhältnisse; das beobachtete Layout besitzt keinen horizontalen Überlauf. Ein unabhängiger Story-, UI- und Bildreview hat die integrierte Fassung nach den Korrekturen erneut mit `PASS` bewertet.
-
-Der GitHub-Pages-Build für Commit `407140c` besitzt den Status `built`. Fachliche Nutzerabnahme, abschließende Rechteklärung und eine mögliche Wiederverwendungslizenz bleiben eigenständige menschliche Entscheidungen. Die öffentliche Fassung behält deshalb den Status `preview`.
+Der Validierungsstand wird nach Umsetzung der sechs Buchfassungen neu erhoben. Die vorherige Fassung mit drei Readerpfaden, separater Geschichten- und Bildergalerie war unter GitHub Pages beobachtet und technisch funktionsfähig. Fachliche Nutzerabnahme, abschließende Rechteklärung und eine mögliche Wiederverwendungslizenz bleiben eigenständige menschliche Entscheidungen. Die öffentliche Fassung behält deshalb den Status `preview`.
 
 ## Entscheidungen
+
+### ADR-007 Inhalte in den Büchern und zwei Motivfamilien
+
+Kontext. Separate Geschichten- und Bilderseiten wiederholten Inhalte aus den Büchern. Drei Cover machten die bereits bearbeitete Motivvariation unvollständig sichtbar.
+
+Wahl. Sechs Buchfassungen werden als drei Erzählwelten in zwei Motivfamilien dargestellt. Vollständige Leseproben, Handlungsarchitekturen, Ritualerklärungen und Illustrationen liegen direkt im Reader. Die Hauptnavigation führt zu Bücher und Rituale.
+
+Begründung. Die Buchmetapher wird zur verbindlichen Informationsarchitektur. Bild, Text und Ritualbedeutung bleiben in ihrem erzählerischen Zusammenhang.
+
+Effekt. Geschichten- und Bildergalerie entfallen. Das Regal erhält zwei Reihen mit je drei Fassungen; die Ritualseite bleibt als belegter Fachtext bestehen.
 
 ### ADR-006 Reduzierte öffentliche Leseansicht
 
 Kontext. Vergleich, Notizbuch und Bearbeitungsmodus überlagerten die Kinderbuchmetapher mit redaktionellen Werkzeugen.
 
-Wahl. Die öffentliche Website beschränkt sich auf Buchregal, Buchansicht, Geschichtengalerie, Ritualwissen und Bildergalerie.
+Wahl. Die öffentliche Website beschränkt sich auf Buchregal, Buchansicht und Ritualwissen.
 
 Begründung. Die Kollegin kann die Varianten unmittelbar lesen und über konkrete Seiten sprechen. Analytische Arbeit bleibt in den Promptotyping-Dokumenten.
 

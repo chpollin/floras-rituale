@@ -59,9 +59,9 @@ Die Wissensbasis folgt der [Konvention für Promptotyping Documents](https://dhc
 
 ## Begriffe
 
-### Buchvariante
+### Buchpfad und Buchfassung
 
-Eine Buchvariante verbindet einen Bildstil, eine Erzählstimme, einen Altersfokus und konkrete Ausführungen derselben Ritualstationen.
+Ein Buchpfad verbindet eine Erzählwelt, eine Erzählstimme, einen Altersfokus und konkrete Ausführungen der sieben Ritualstationen. Eine Buchfassung verbindet einen der drei Buchpfade mit einer der zwei Covermotivfamilien. Dadurch zeigt das Regal sechs Fassungen bei drei kanonischen Geschichten.
 
 ### Critical Expert
 

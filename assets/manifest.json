@@ -420,6 +420,82 @@
         "result": "pass",
         "observed": ["three visible people", "Flora draws on the map with one hand and rests the other on it", "CARE_A holds the rolled fabric with two hands", "NEIGHBOR_01 has two clasped hands", "six visible hands are connected to their owners", "the cane and curtained doorway are visible", "the center gutter is free of a person, hand and key object"]
       }
+    },
+    {
+      "id": "cover-faden-ritualweg-v1",
+      "file": "assets/images/books/faden/cover-ritualweg.png",
+      "role": "book-cover-alternative",
+      "bookId": "faden",
+      "motifId": "ritualweg",
+      "creator": "AI-assisted project workflow",
+      "creationMethod": "Codex built-in image generator",
+      "created": "2026-08-31",
+      "sourceAssets": ["assets/images/books/faden/cover.png"],
+      "rightsHolder": "undetermined",
+      "licenseOrPermission": "pending review",
+      "consentStatus": "fictional characters",
+      "depictedCulturalContext": "newly designed path through familiar childhood and family rituals",
+      "publicationStatus": "preview",
+      "promptSpecification": "knowledge/image-prompts.md",
+      "prompt": "Use case: precise-scene-edit. Preserve the exact title, graphite, dry colored pencil and gouache technique, warm-white paper and full Flora figure. Rebuild the path as exactly seven numbered scenes: 1 morning window; 2 shared birthday meal with three recurring neighbors; 3 four seasonal signs; 4 safe lantern path; 5 one adult and one child reading together; 6 Flora with two familiar adults, one untouched blue bead and one blank choice card, no handoff; 7 top-down ritual workshop with four picture cards, one face-down blank card and two pencils, no body parts. Use recurring named figures and contemporary everyday clothing. No school-door station, generic crowd, ceremonial pedestal, cultural shorthand, sacred regalia, extra text, anonymous edge hand, detached limb, duplicate thumb or extra finger.",
+      "revisionPrompt": "Replace the earlier life-course montage with the seven canonical project stations. Make shared reading, voluntary recognition and the ritual workshop visually explicit while preserving medium, title and full Flora figure.",
+      "qualityCriteriaDate": "2026-08-31",
+      "qualityCriteria": ["title appears once", "seven numbered canonical stations", "Flora appears as a complete figure", "adult and child read together", "recognition contains Flora, two adults, one bead and one blank card without handoff", "ritual workshop contains picture cards, blank card and pencils", "no anonymous hand or detached body part"],
+      "qualityReview": {
+        "date": "2026-08-31",
+        "result": "pass",
+        "observed": ["title reads FLORAS RITUALE once", "seven numbered canonical stations are visible", "Flora appears as a complete figure at the path entrance", "an adult and child read one open book together", "Flora and two adults sit around one untouched bead and a blank choice card", "four picture cards, one face-down blank card and two pencils form the ritual workshop", "no detached hand or duplicated thumb is visible"]
+      }
+    },
+    {
+      "id": "cover-ritualwerkstatt-ritualweg-v1",
+      "file": "assets/images/books/ritualwerkstatt/cover-ritualweg.png",
+      "role": "book-cover-alternative",
+      "bookId": "ritualwerkstatt",
+      "motifId": "ritualweg",
+      "creator": "AI-assisted project workflow",
+      "creationMethod": "Codex built-in image generator",
+      "created": "2026-08-31",
+      "sourceAssets": ["assets/images/books/ritualwerkstatt/cover.png"],
+      "rightsHolder": "undetermined",
+      "licenseOrPermission": "pending review",
+      "consentStatus": "fictional characters",
+      "depictedCulturalContext": "newly designed path through familiar childhood and family rituals",
+      "publicationStatus": "preview",
+      "promptSpecification": "knowledge/image-prompts.md",
+      "prompt": "Use case: precise-scene-edit. Preserve the exact title, cut-paper and gouache collage, warm-white paper and full Flora figure. Rebuild the dotted path as exactly seven numbered paper islands: 1 morning window; 2 shared birthday meal with three recurring neighbors; 3 four seasonal signs; 4 safe lantern path; 5 one adult and one child reading together; 6 Flora with two familiar adults, one untouched blue bead and one blank choice card, no handoff; 7 top-down ritual workshop with four picture cards, one face-down blank card and two pencils, no body parts. Use recurring named figures and contemporary everyday clothing. No school-door station, empty bed, generic crowd, ceremonial pedestal, cultural shorthand, sacred regalia, extra text, anonymous edge hand, detached limb, duplicate thumb or extra finger.",
+      "qualityCriteriaDate": "2026-08-31",
+      "qualityCriteria": ["title appears once", "seven numbered canonical collage stations", "Flora appears as a complete figure", "adult and child read together", "recognition contains Flora, two adults, one bead and one blank card without handoff", "ritual workshop contains picture cards, blank card and pencils", "no costume shorthand", "no anonymous hand or detached body part"],
+      "qualityReview": {
+        "date": "2026-08-31",
+        "result": "pass",
+        "observed": ["title reads FLORAS RITUALE once", "seven numbered canonical collage stations are visible", "Flora appears as a complete figure", "an adult and child read one open book together", "Flora and two adults sit around one untouched bead and a blank choice card", "four picture cards, one blank card and two pencils form the ritual workshop", "no detached hand or duplicated thumb is visible"]
+      }
+    },
+    {
+      "id": "cover-sieben-tueren-ritualweg-v1",
+      "file": "assets/images/books/sieben-tueren/cover-ritualweg.png",
+      "role": "book-cover-alternative",
+      "bookId": "sieben-tueren",
+      "motifId": "ritualweg",
+      "creator": "AI-assisted project workflow",
+      "creationMethod": "Codex built-in image generator",
+      "created": "2026-08-31",
+      "sourceAssets": ["assets/images/books/sieben-tueren/cover.png"],
+      "rightsHolder": "undetermined",
+      "licenseOrPermission": "pending review",
+      "consentStatus": "fictional characters",
+      "depictedCulturalContext": "newly designed path through familiar childhood and family rituals",
+      "publicationStatus": "preview",
+      "promptSpecification": "knowledge/image-prompts.md",
+      "prompt": "Use case: precise-scene-edit. Preserve the exact title, linocut and risograph language, warm-white negative space, limited palette and full Flora figure. Rebuild the route as exactly seven numbered doorway fields: 1 morning window; 2 shared birthday meal with three recurring neighbors; 3 four seasonal signs; 4 safe lantern path; 5 one adult and one child reading together; 6 Flora with two familiar adults, one untouched blue bead and one blank choice card, no handoff; 7 top-down ritual workshop with four picture cards, one face-down blank card and two pencils, no body parts. Use recurring named figures and contemporary everyday clothing. No school-door station, empty bed, generic crowd, ceremonial pedestal, cultural shorthand, sacred regalia, extra text, anonymous edge hand, detached limb, duplicate thumb or extra finger.",
+      "qualityCriteriaDate": "2026-08-31",
+      "qualityCriteria": ["title appears once", "seven numbered canonical doorway fields", "Flora appears as a complete figure", "adult and child read together", "recognition contains Flora, two adults, one bead and one blank card without handoff", "ritual workshop contains picture cards, blank card and pencils", "limited print palette", "no anonymous hand or detached body part"],
+      "qualityReview": {
+        "date": "2026-08-31",
+        "result": "pass",
+        "observed": ["title reads FLORAS RITUALE once", "seven numbered canonical doorway fields are visible", "Flora appears as a complete figure", "an adult and child read one open book together", "Flora and two adults sit around one untouched bead and a blank choice card", "four picture cards, one blank card and two pencils form the ritual workshop", "no detached hand or duplicated thumb is visible"]
+      }
     }
   ]
 }

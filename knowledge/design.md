@@ -190,15 +190,25 @@ Das Frontend behandelt jede Variante als eigenständiges digitales Kinderbuch. G
 
 Die konkreten Farb-, Typografie-, Abstands- und Schattenwerte liegen in `docs/assets/css/tokens.css`. Jede Buchvariante erhält eine eigene Akzentgruppe, während Navigation und Fokusdarstellung ein gemeinsames Interface-System verwenden.
 
-Das Layout arbeitet mit einem responsiven Buchregal und einer zentralen Buchbühne. Große Bildflächen behalten ihre Seitenproportion. Auf schmalen Bildschirmen werden Doppelseiten linear angeordnet.
+Das Layout arbeitet mit einem responsiven Buchregal und einer zentralen Buchbühne. Große Bildflächen behalten ihre Seitenproportion. Auf schmalen Bildschirmen werden Doppelseiten linear angeordnet. Der Seitenhintergrund bleibt warmweiß und frei von einem Spalten- oder Linienraster. Struktur entsteht über Weißraum, Gruppierung und Größenunterschiede.
+
+## Zwei Covermotive in drei Bildsprachen
+
+Das Regal zeigt sechs Fassungen als zwei Reihen. Jede Reihe verwendet ein gemeinsames kompositorisches Motiv und übersetzt es in die drei festgelegten Bildsprachen.
+
+**Motivfamilie Innenwelt.** Floras angeschnittenes Porträt trägt Orte, Gegenstände und Handlungsfolgen der jeweiligen Erzählwelt. Die drei Cover unterscheiden sich in Erzählstoff und Medium, behalten jedoch die Verbindung von Person und vielteiliger innerer Landschaft.
+
+**Motivfamilie Ritualweg.** Sieben Stationen bilden einen lesbaren Rundweg. Morgenfenster, gemeinsames Geburtstagsessen, Jahreszeitenzeichen, Laternenweg, gemeinsames Vorlesen, freiwillige Anerkennung und Ritualwerkstatt übersetzen die kanonischen Stations-IDs in vertraute Szenen. Flora steht am Eingang des Weges. Die Bildsprachen bleiben Graphit und Gouache, Papiercollage und Gouache sowie Linolschnitt und Risograph.
+
+Die zweite Motivfamilie wurde mit einer expliziten Figuren- und Handbegrenzung erzeugt. Flora erscheint als vollständige kleine Figur mit ruhenden Armen. Weitere Personen bleiben vollständige kleine Silhouetten. Übergaben, angeschnittene Randhände und komplexe Greifhandlungen sind ausgeschlossen.
 
 ## Interaktionssystem des Frontends
 
-Das Buchregal erschließt jede Variante über einen einheitlichen Coverrahmen, eine explizite Variantenbezeichnung sowie die Metadaten Alter, Technik und Erzählstimme. Die gesamte Karte bildet einen nativen Link. Cover, Metadaten, Kurztitel und Beschreibung beginnen in allen Spalten auf derselben Höhe. Das Cover reagiert auf Tastaturfokus und Zeigerinteraktion.
+Das Buchregal erschließt jede Fassung über einen einheitlichen Coverrahmen. Die Variantenzeichen A bis F liegen kompakt am Cover. Alter, Technik und Erzählstimme erscheinen als drei barrierefrei beschriftete Icons; ihre vollständige Bedeutung wird bei Tastaturfokus oder Zeigerkontakt als Tooltip sichtbar. Die gesamte Karte bildet einen nativen Link. Dekorative horizontale Trennlinien entfallen. Das Cover reagiert auf Tastaturfokus und Zeigerinteraktion.
 
-Die Buchansicht beginnt auf dem Cover und führt mit sichtbaren Schaltflächen durch die Doppelseiten. Pfeiltasten ergänzen diese Navigation. Ritualbezeichnungen erscheinen als knappe Inhaltsangaben auf der jeweiligen Doppelseite. Eine eigene Geschichtengalerie zeigt Konflikt, Wendepunkt, vollständige Doppelseitenfolge und Leseprobe. Die Ritualseite führt Definition, Einordnung, sieben praktische Protokolle, Covermotive und Fachquellen.
+Die Buchansicht beginnt auf dem Cover und führt mit sichtbaren Schaltflächen durch fünf Inhaltstypen: Ritualerklärung, zwei bebilderte Doppelseiten, vollständige Leseprobe und Handlungsarchitektur. Pfeiltasten ergänzen diese Navigation. Die Ritualerklärung nennt alle sieben Stationen und verbindet die erzählte Handlung mit vertrauten Lebenslaufbeispielen.
 
-Die Bildergalerie löst Cover und Doppelseiten aus der Buchfolge und filtert sie nach Bildstil. Ein nativer Dialog vergrößert einzelne Illustrationen. Von jedem Galerieeintrag führt ein Link zurück zur betreffenden Buchseite. Vergleichsmodus, Notizbuch und Bearbeitungsmodus bleiben außerhalb des Produkts.
+Eine eigenständige Bildergalerie und eine eigenständige Geschichtengalerie entfallen. Bilder bleiben im Reader vergrößerbar; Leseprobe und vollständige Handlungsfolge liegen im selben Buch. Die Ritualseite verwendet eine zusammenhängende Textspalte mit Zwischenüberschriften und Inline-Quellenreferenzen. Vergleichsmodus, Notizbuch und Bearbeitungsmodus bleiben außerhalb des Produkts.
 
 ## Anbindung an den Action-Layer
 

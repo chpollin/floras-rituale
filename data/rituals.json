@@ -1,9 +1,11 @@
 {
-  "version": "0.1",
+  "version": "0.2",
   "updated": "2026-08-31",
   "definition": "Ein Ritual ist eine persönlich oder sozial gerahmte, wiedererkennbare Folge von Handlungen und gegebenenfalls Worten. Sie wird in einer bestimmten Situation vollzogen und trägt über ihren unmittelbaren praktischen Zweck hinaus eine persönliche oder gemeinsame Bedeutung.",
   "childDefinition": "Ein Ritual ist etwas, das wir auf eine wiedererkennbare Weise tun, wenn uns ein Moment wichtig ist. Es kann zeigen, dass etwas beginnt, endet, erinnert wird oder dass Menschen zusammengehören.",
+  "childQualification": "Nicht alles, was sich wiederholt, ist ein Ritual. Zähneputzen hält vor allem die Zähne sauber. Beim Geburtstagslied zeigen Menschen zusätzlich: Heute feiern wir dich. Eine Kerze oder eine Perle wird erst durch die gemeinsame Handlung und ihre Bedeutung Teil eines Rituals.",
   "qualification": "Eine einzelne Schale, eine Perle oder eine Laterne bildet noch kein Ritual. Erst Handlung, Wiederholung oder besondere Rahmung, Beteiligung und zugeschriebene Bedeutung machen das Motiv ritualfähig. Die Grenze zwischen Gewohnheit, Routine und Ritual bleibt beweglich.",
+  "definitionSourceIds": ["rappaport", "bell", "unesco-rituals"],
   "distinctions": [
     {
       "term": "Gewohnheit",
@@ -61,6 +63,45 @@
       "name": "Institution und Öffentlichkeit",
       "function": "Mitgliedschaft, Aufgabe, Rang oder kollektive Ordnung werden öffentlich dargestellt.",
       "examples": "Bibliotheksausweis, Schulversammlung, öffentliches Gedenken"
+    }
+  ],
+  "lifeCourse": [
+    {
+      "title": "Alltag und Tagesrhythmus",
+      "text": "Begrüßung, ein gemeinsamer Tischspruch, eine wiederkehrende Frage oder dieselbe Abendgeschichte können einen Tagesabschnitt markieren. Entscheidend sind die erkennbare Form und die Bedeutung, die Beteiligte ihr geben.",
+      "sourceIds": ["fiese"]
+    },
+    {
+      "title": "Geburtstag und Jahreslauf",
+      "text": "Geburtstagslied, Kerzen, Wunsch, Kuchen und Geschenke können eine wiederkehrende Folge bilden. Familien entscheiden selbst, welche Teile dazugehören. Auch Jahresfeste, das erste Frühlingszeichen oder ein jährliches Erinnerungsfoto ordnen Zeit.",
+      "sourceIds": ["smithsonian-everyday"]
+    },
+    {
+      "title": "Erster Schultag",
+      "text": "Die Schultüte gehört im deutschsprachigen Raum zu einer historisch gewachsenen Form der Einschulung. Erst Schulweg, Begrüßung, Übergabe, Feier und gemeinsam zugeschriebene Bedeutung rahmen den Rollenwechsel zum Schulkind.",
+      "sourceIds": ["jena-school"]
+    },
+    {
+      "title": "Zugehörigkeit und religiöse Übergänge",
+      "text": "Religiöse Rituale können Zugehörigkeit und Verantwortung benennen. In christlichen Kirchen markiert die Taufe die Aufnahme in eine Gemeinschaft. Bar beziehungsweise Bat Mizwa bezeichnet im Judentum religiöse Mündigkeit; konkrete Feiern unterscheiden sich zwischen Gemeinden.",
+      "sourceIds": ["ekd-baptism", "jmf-mitzvah"]
+    },
+    {
+      "title": "Abschied, Verlust und Neubeginn",
+      "text": "Ein Umzug, das Ende einer Gruppe, der Verlust eines Ortes oder der Tod eines nahen Menschen können durch Worte, Wege, Lichter, gemeinsames Essen oder Erinnerungsstücke gerahmt werden. Beteiligung und Rückzug müssen möglich bleiben.",
+      "sourceIds": ["unesco-rituals"]
+    }
+  ],
+  "culturalExamples": [
+    {
+      "title": "Shichi-Go-San in Japan",
+      "text": "Viele Familien besuchen mit Kindern im Alter von drei, fünf oder sieben Jahren einen Shintō-Schrein und beten für gesundes Aufwachsen. Regionale und gegenwärtige Ausführungen unterscheiden sich.",
+      "sourceIds": ["webjapan-shichigosan"]
+    },
+    {
+      "title": "Quinceañera und Quince Años",
+      "text": "In Teilen Lateinamerikas und in Latinx-Gemeinschaften markiert der fünfzehnte Geburtstag einen Übergang. Form, religiöse Bezüge, Geschlechterrollen und Deutungen verändern sich innerhalb der beteiligten Gemeinschaften.",
+      "sourceIds": ["smithsonian-quince"]
     }
   ],
   "dimensions": [
@@ -217,36 +258,74 @@
   "culturalBoundary": "Kulturell gebundene Rituale gehören zu konkreten lebenden Gemeinschaften. Initiationsrituale können beschränkte, heilige oder geheime Bestandteile besitzen. Eine Veröffentlichung braucht gemeinschaftsnahe Quellen, freie und informierte Zustimmung, klare Nutzungsabsprachen und die Möglichkeit, Inhalte auszusparen oder zurückzunehmen. Das Projekt übernimmt keine Lieder, Muster, Kleidung, Körperzeichen oder Zeremonialgegenstände als Dekoration und lädt Kinder nicht zum Nachspielen fremder Zeremonien ein.",
   "sources": [
     {
+      "id": "rappaport",
       "label": "Roy Rappaport: Ritual and Religion in the Making of Humanity",
       "url": "https://www.cambridge.org/core/books/ritual-and-religion-in-the-making-of-humanity/99F1AE57E9E2ACFD4019ED9A6DA38036"
     },
     {
+      "id": "bell",
       "label": "Catherine Bell: Ritual. Perspectives and Dimensions",
       "url": "https://academic.oup.com/book/49683"
     },
     {
+      "id": "unesco-rituals",
       "label": "UNESCO: Social Practices, Rituals and Festive Events",
       "url": "https://ich.unesco.org/en/social-practices-rituals-and-00055"
     },
     {
+      "id": "unesco-bearers",
       "label": "UNESCO: Involvement of Tradition Bearers and Practitioners",
       "url": "https://ich.unesco.org/en/tradition-bearers-and-practitioners-00259"
     },
     {
+      "id": "van-gennep",
       "label": "Arnold van Gennep: The Rites of Passage",
       "url": "https://press.uchicago.edu/ucp/books/book/chicago/R/bo38180827.html"
     },
     {
+      "id": "fiese",
       "label": "Fiese et al.: A Review of 50 Years of Research on Naturally Occurring Family Routines and Rituals",
       "url": "https://pubmed.ncbi.nlm.nih.gov/12561283/"
     },
     {
+      "id": "undrip",
       "label": "United Nations Declaration on the Rights of Indigenous Peoples",
       "url": "https://digitallibrary.un.org/record/588759/files/A_61_448-EN.pdf"
     },
     {
+      "id": "nmai-literature",
       "label": "National Museum of the American Indian: Native American Literature in Your Classroom",
       "url": "https://americanindian.si.edu/nk360/informational/native-american-literature-in-your-classroom"
+    },
+    {
+      "id": "smithsonian-everyday",
+      "label": "Smithsonian Center for Folklife and Cultural Heritage: Borders and Identity, Abschnitt Exploring Everyday Rituals",
+      "url": "https://folklife-media.si.edu/docs/folklife/education_exhibits/resources/borders-identity-english.pdf"
+    },
+    {
+      "id": "jena-school",
+      "label": "Stadtmuseum Jena: Schulanfang und Zuckertüte",
+      "url": "https://www.stadtmuseum-jena.de/de/ausstellungen/archiv_ausstellungen/715020"
+    },
+    {
+      "id": "ekd-baptism",
+      "label": "Evangelische Kirche in Deutschland: Häufige Fragen zur Taufe",
+      "url": "https://www.ekd.de/fragen-zur-taufe-12956.htm"
+    },
+    {
+      "id": "jmf-mitzvah",
+      "label": "Jüdisches Museum Frankfurt: Glossar zu Bar Mizwa und Bat Mizwa",
+      "url": "https://www.juedischesmuseum.de/fileadmin/user_upload/Bilder/lernen/publikationen/david-frankfurter-umschlag.pdf"
+    },
+    {
+      "id": "webjapan-shichigosan",
+      "label": "Web Japan: Shichi-Go-San",
+      "url": "https://web-japan.org/kidsweb/explore/calendar/november/shichigosan.html"
+    },
+    {
+      "id": "smithsonian-quince",
+      "label": "Smithsonian American Art Museum: Quiero Mis Queerce",
+      "url": "https://americanart.si.edu/blog/chicanx-art-julio-salgado-queerce"
     }
   ]
 }

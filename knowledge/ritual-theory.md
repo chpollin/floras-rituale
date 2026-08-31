@@ -29,6 +29,8 @@ Für Kinder gilt eine kürzere Formulierung.
 
 > Ein Ritual ist etwas, das wir auf eine wiedererkennbare Weise tun, wenn uns ein Moment wichtig ist. Es kann zeigen, dass etwas beginnt, endet, erinnert wird oder dass Menschen zusammengehören.
 
+Der Buchreader ergänzt diese Formulierung mit einer kindgerechten Abgrenzung: Nicht alles, was sich wiederholt, ist ein Ritual. Zähneputzen hält vor allem die Zähne sauber. Beim Geburtstagslied zeigen Menschen zusätzlich, dass sie einen Menschen feiern. Eine Kerze oder Perle wird erst durch die gemeinsame Handlung und ihre Bedeutung Teil eines Rituals. Die fachsprachliche Abgrenzung bleibt der Ritualseite vorbehalten.
+
 ## Abgrenzung
 
 | Begriff | Kennzeichen | Beispiel |
@@ -40,6 +42,18 @@ Für Kinder gilt eine kürzere Formulierung.
 | Zeremonie | besonders formalisierte und häufig öffentliche Ritualform | Einschulungsfeier oder öffentliche Würdigung |
 
 Die Grenzen bleiben beweglich. Dieselbe Tätigkeit kann Routine oder Ritual sein. Das gemeinsame Frühstück dient zunächst der Versorgung. Eine wiederkehrende Frage, eine freiwillige Gesprächsrunde und die gemeinsam zugeschriebene Bedeutung können es zu einem Familienritual machen. Die Familienforschung unterscheidet entsprechend zwischen Routinen als beobachtbaren Praktiken und Ritualen als symbolischen Darstellungen gemeinsamer Ereignisse. Einen Überblick bietet [Fiese et al.](https://pubmed.ncbi.nlm.nih.gov/12561283/).
+
+## Rituale im Leben von Kindern
+
+Kinder erleben Rituale in unterschiedlichen sozialen Räumen. Im Alltag können Begrüßung, ein gemeinsamer Tischspruch, eine wiederkehrende Frage oder dieselbe Abendgeschichte einen Tagesabschnitt markieren. Jährliche Formen ordnen Zeit und Erinnerung. Bei einem Geburtstag können Lied, Kerzen, Wunsch, Kuchen und Geschenke eine wiedererkennbare Folge bilden. Das [Smithsonian Center for Folklife and Cultural Heritage](https://folklife-media.si.edu/docs/folklife/education_exhibits/resources/borders-identity-english.pdf) verwendet genau diese Abfolge als Beispiel, weist aber zugleich darauf hin, dass Familien ihre Geburtstage unterschiedlich gestalten.
+
+Institutionelle Übergänge werden häufig öffentlich markiert. Die Schultüte gehört im deutschsprachigen Raum zu einer historisch gewachsenen Form des ersten Schultags. Das [Stadtmuseum Jena](https://www.stadtmuseum-jena.de/de/ausstellungen/archiv_ausstellungen/715020) dokumentiert frühe Belege aus dem 19. Jahrhundert und ihre spätere Verbreitung. Die Schultüte bildet allein noch kein Ritual. Schulweg, Begrüßung, Foto, Feier, Übergabe und die gemeinsam zugeschriebene Bedeutung rahmen den Rollenwechsel zum Schulkind.
+
+Religiöse Rituale können Zugehörigkeit und Verantwortung benennen. In christlichen Kirchen markiert die Taufe die Aufnahme in die Gemeinschaft; Wasser, Namensnennung und weitere Zeichen erhalten ihre Bedeutung innerhalb der jeweiligen Konfession. Die [Evangelische Kirche in Deutschland](https://www.ekd.de/fragen-zur-taufe-12956.htm) beschreibt die evangelische Praxis und verweist auf Unterschiede in der Ausführung. Bar beziehungsweise Bat Mizwa bezeichnet im Judentum die religiöse Mündigkeit; Feier und Beteiligung unterscheiden sich zwischen Gemeinden. Das [Jüdische Museum Frankfurt](https://www.juedischesmuseum.de/fileadmin/user_upload/Bilder/lernen/publikationen/david-frankfurter-umschlag.pdf) erläutert die grundlegenden Begriffe.
+
+Auch altersbezogene Feste sind kulturell situiert. Beim japanischen Shichi-Go-San besuchen viele Familien mit Kindern im Alter von drei, fünf oder sieben Jahren einen Shintō-Schrein und beten für gesundes Aufwachsen; regionale und gegenwärtige Ausführungen variieren. [Web Japan](https://web-japan.org/kidsweb/explore/calendar/november/shichigosan.html) beschreibt die Praxis als japanisches Kulturinformationsangebot. Die Quinceañera beziehungsweise Quince Años markiert in Teilen Lateinamerikas und in Latinx-Gemeinschaften den fünfzehnten Geburtstag als Übergang. Das [Smithsonian American Art Museum](https://americanart.si.edu/blog/chicanx-art-julio-salgado-queerce) zeigt anhand einer künstlerischen Auseinandersetzung, dass sich Form, Geschlechterrollen und Deutungen fortlaufend verändern.
+
+Diese Beispiele bilden keinen universellen Lebenslauf. Ein Kind kann einige, viele oder keines dieser Rituale erleben. Das Projekt beschreibt jede Praxis mit Gemeinschaft, Ort, Funktion und Quelle. Kulturell oder religiös gebundene Formen dienen dem verstehenden Vergleich und werden nicht als Bastelvorlage übernommen.
 
 ## Ritualtypen
 
@@ -110,6 +124,12 @@ Das [National Museum of the American Indian](https://americanindian.si.edu/nk360
 - UNESCO. [*Involvement of Tradition Bearers and Practitioners*](https://ich.unesco.org/en/tradition-bearers-and-practitioners-00259).
 - United Nations. [*Declaration on the Rights of Indigenous Peoples*](https://digitallibrary.un.org/record/588759/files/A_61_448-EN.pdf).
 - National Museum of the American Indian. [*Native American Literature in Your Classroom*](https://americanindian.si.edu/nk360/informational/native-american-literature-in-your-classroom).
+- Smithsonian Center for Folklife and Cultural Heritage. [*Exploring Everyday Rituals*](https://folklife-media.si.edu/docs/folklife/education_exhibits/resources/borders-identity-english.pdf).
+- Stadtmuseum Jena. [*Schulanfang und Zuckertüte*](https://www.stadtmuseum-jena.de/de/ausstellungen/archiv_ausstellungen/715020).
+- Evangelische Kirche in Deutschland. [*Häufige Fragen zur Taufe*](https://www.ekd.de/fragen-zur-taufe-12956.htm).
+- Jüdisches Museum Frankfurt. [*Glossar: Bar Mizwa und Bat Mizwa*](https://www.juedischesmuseum.de/fileadmin/user_upload/Bilder/lernen/publikationen/david-frankfurter-umschlag.pdf).
+- Web Japan. [*Shichi-go-san*](https://web-japan.org/kidsweb/explore/calendar/november/shichigosan.html).
+- Smithsonian American Art Museum. [*Chicanx Graphic Arts in Focus: Quiero Mis Queerce*](https://americanart.si.edu/blog/chicanx-art-julio-salgado-queerce).
 
 ## Source of Truth
 
