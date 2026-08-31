@@ -47,4 +47,4 @@ Die veröffentlichten Bildentwürfe tragen den Publikationsstatus `preview`. Die
 
 ## Lizenz
 
-Eine Repository- und Publikationslizenz ist noch festzulegen. Bis zu dieser Entscheidung gelten Texte, Bilder und Daten als interne Entwürfe. [[governance]] führt die Bedingungen für Freigabe und Veröffentlichung.
+Eine Wiederverwendungslizenz ist noch festzulegen. Texte, Bilder und Daten sind als öffentliche Arbeitsentwürfe freigegeben; daraus entsteht keine Erlaubnis zur Weiterverwendung. [[governance]] führt die Bedingungen für Freigabe und Veröffentlichung.

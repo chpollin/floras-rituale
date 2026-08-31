@@ -97,7 +97,9 @@ Der öffentliche Prototyp enthält keinen Variantenvergleich, kein Notizbuch und
 
 ## Validierungsstand
 
-Die erweiterte Fassung befindet sich vor der abschließenden Browser- und Pages-Prüfung. Die nachgewiesenen Prüfstufen werden nach der Veröffentlichung aktualisiert. Fachliche Nutzerabnahme und Rechtefreigabe bleiben eigenständige Schritte.
+Die erweiterte Fassung ist technisch validiert und als öffentliche Arbeitsfassung beobachtet. JSON-Daten und JavaScript sind formal gültig. Buchregal, drei Geschichten, sieben Ritualprotokolle, drei Readerpfade und die Galerie mit neun Bildern wurden lokal sowie unter der GitHub-Pages-Adresse geladen. Die Readerbilder behalten ihre natürlichen Seitenverhältnisse; das beobachtete Layout besitzt keinen horizontalen Überlauf. Ein unabhängiger Story-, UI- und Bildreview hat die integrierte Fassung nach den Korrekturen erneut mit `PASS` bewertet.
+
+Der GitHub-Pages-Build für Commit `407140c` besitzt den Status `built`. Fachliche Nutzerabnahme, abschließende Rechteklärung und eine mögliche Wiederverwendungslizenz bleiben eigenständige menschliche Entscheidungen. Die öffentliche Fassung behält deshalb den Status `preview`.
 
 ## Entscheidungen
 

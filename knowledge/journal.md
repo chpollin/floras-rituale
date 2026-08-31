@@ -25,6 +25,12 @@ Dieses Journal ist der kuratierte rückwärtsgerichtete Provenienzindex des Proj
 
 ## Einträge
 
+### 2026-08-31 veröffentlicht die subagent-geprüfte Arbeitsfassung
+
+- Quelle: Nutzerauftrag zur vollständigen Optimierung und erneuten GitHub-Pages-Veröffentlichung nach unabhängiger Prüfung
+- Ziel: [chpollin/floras-rituale](https://github.com/chpollin/floras-rituale) und [GitHub Pages](https://chpollin.github.io/floras-rituale/)
+- Ergebnis: Commit `407140c` veröffentlicht drei überarbeitete Buchvarianten, 31 Story-Doppelseiten, sieben Ritualprotokolle, neun anatomisch geprüfte Bilder, die vollständige Wissensbasis und `AGENTS.md`. GitHub Pages meldet den Build als `built`; Buchregal, Geschichten, Rituale, Reader und Galerie wurden auf der öffentlichen Adresse beobachtet.
+
 ### 2026-08-31 korrigiert die Bildbedeutung von Auslassen
 
 - Quelle: unabhängiger Bildreview der drei Bibliotheksbilder
