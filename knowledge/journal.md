@@ -25,6 +25,12 @@ Dieses Journal ist der kuratierte rückwärtsgerichtete Provenienzindex des Proj
 
 ## Einträge
 
+### 2026-08-31 integriert sechs Buchfassungen und kindgerechte Ritualerklärung
+
+- Quelle: Nutzerfeedback zu sechs Varianten, integrierten Geschichten und Bildern, reduzierter Navigation sowie verständlichen Ritualbeispielen
+- Ziel: [[project]], [[specification]], [[story]], [[design]], [[ritual-theory]], [[rituale]], [[image-prompts]], `docs/` und `assets/manifest.json`
+- Ergebnis: Drei Erzählwelten erscheinen in zwei Coverfamilien als sechs Buchfassungen. Jede Fassung enthält Ritualerklärung, sieben erzählte Stationen, zwei Bildproben, vollständige Leseprobe und Handlungsarchitektur. Der Ritualartikel führt Definition, Lebenslaufbeispiele, kulturell situierte Beispiele und 14 Quellen als fortlaufenden Text. Geschichten- und Bildergalerie, Raster, dekorative Trennlinien und lange Einführungstexte sind entfernt. Drei korrigierte Ritualweg-Cover zeigen die kanonischen Stationen und bestanden den abschließenden Story-, UI- und Repräsentationsreview.
+
 ### 2026-08-31 veröffentlicht die subagent-geprüfte Arbeitsfassung
 
 - Quelle: Nutzerauftrag zur vollständigen Optimierung und erneuten GitHub-Pages-Veröffentlichung nach unabhängiger Prüfung

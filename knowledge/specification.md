@@ -84,7 +84,7 @@ Der öffentliche Prototyp enthält keinen Variantenvergleich, kein Notizbuch, ke
 
 ## Validierungsstand
 
-Der Validierungsstand wird nach Umsetzung der sechs Buchfassungen neu erhoben. Die vorherige Fassung mit drei Readerpfaden, separater Geschichten- und Bildergalerie war unter GitHub Pages beobachtet und technisch funktionsfähig. Fachliche Nutzerabnahme, abschließende Rechteklärung und eine mögliche Wiederverwendungslizenz bleiben eigenständige menschliche Entscheidungen. Die öffentliche Fassung behält deshalb den Status `preview`.
+Die sechs Buchfassungen wurden lokal über einen HTTP-Server beobachtet. Das Regal zeigt zwei Motivfamilien mit je drei Fassungen ohne horizontalen Überlauf. Alle Reader öffnen Cover, kindgerechte Ritualerklärung, zwei Bildproben, vollständige Leseprobe und Handlungsarchitektur. Pfeiltasten, Schaltflächen, Bilddialog, alte Routenweiterleitung und mobile Einspaltenansicht funktionieren. JSON-, JavaScript-, Quellen-, Stations- und Assetprüfungen bestehen. Unabhängige Reviews für Storyverständlichkeit, UI und kulturelle Darstellung meldeten nach den Korrekturen PASS. Die GitHub-Pages-Beobachtung wird nach dem folgenden Push ergänzt. Fachliche Nutzerabnahme, abschließende Rechteklärung und eine mögliche Wiederverwendungslizenz bleiben eigenständige menschliche Entscheidungen. Die öffentliche Fassung behält deshalb den Status `preview`.
 
 ## Entscheidungen
 
