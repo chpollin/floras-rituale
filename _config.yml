@@ -1,0 +1,6 @@
+# Keep the static reader, its illustrations and runtime data public.
+exclude:
+  - "*.md"
+  - knowledge
+  - assets/manifest.json
+  - assets/references
